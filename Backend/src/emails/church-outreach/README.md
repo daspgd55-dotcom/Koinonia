@@ -12,18 +12,18 @@ Los mensajes ya preparados contienen una copia del contenido. Después de editar
 
 ## Fases
 
-| Clave | Uso | Integración actual |
-| --- | --- | --- |
-| `initial` | Invitación al contacto institucional | Lote institucional confirmado por admin |
-| `renewal` | Nuevo enlace solicitado por el contacto institucional | Cola de renovaciones de Make |
-| `clarification` | Solicitud de aclaración con el mensaje del admin | Nuevo envío institucional al pedir aclaraciones |
-| `institutional-reminder` | Recordatorio al contacto | Lote de recordatorio seleccionado por admin |
-| `member` | Invitación individual con rol aprobado | Envío de representantes aprobados |
-| `member-reminder` | Recordatorio de aceptación | Lote de recordatorio seleccionado por admin |
-| `activated` | Confirmación de función activa | Aceptación individual completada |
-| `received` | Recepción de propuesta | Redactada y disponible para integrar un envío futuro |
-| `approved` | Resultado de revisión dirigido al contacto | Redactada y disponible para integrar un envío futuro |
-| `rejected` | Rechazo de propuesta dirigido al contacto | Redactada y disponible para integrar un envío futuro |
+| Clave                    | Uso                                                   | Integración actual                                   |
+| ------------------------ | ----------------------------------------------------- | ---------------------------------------------------- |
+| `initial`                | Invitación al contacto institucional                  | Lote institucional confirmado por admin              |
+| `renewal`                | Nuevo enlace solicitado por el contacto institucional | Cola de renovaciones de Make                         |
+| `clarification`          | Solicitud de aclaración con el mensaje del admin      | Nuevo envío institucional al pedir aclaraciones      |
+| `institutional-reminder` | Recordatorio al contacto                              | Lote de recordatorio seleccionado por admin          |
+| `member`                 | Invitación individual con rol aprobado                | Envío de representantes aprobados                    |
+| `member-reminder`        | Recordatorio de aceptación                            | Lote de recordatorio seleccionado por admin          |
+| `activated`              | Confirmación de función activa                        | Aceptación individual completada                     |
+| `received`               | Recepción de propuesta                                | Redactada y disponible para integrar un envío futuro |
+| `approved`               | Resultado de revisión dirigido al contacto            | Redactada y disponible para integrar un envío futuro |
+| `rejected`               | Rechazo de propuesta dirigido al contacto             | Redactada y disponible para integrar un envío futuro |
 
 Los textos de recepción y resolución son plantillas preparadas. La solicitud actual incorpora diseño y contenido a los envíos ya existentes. La aceptación, el rechazo y el no contacto también tienen confirmación en pantalla. El no contacto no genera un correo adicional.
 

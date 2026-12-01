@@ -1,0 +1,649 @@
+[
+  {
+    "query": "¿Conoces una iglesia luterana ubicada en La Reina?",
+    "expected": [
+      "Luterana",
+      "La Reina"
+    ],
+    "partial": false,
+    "current": {
+      "ms": 41,
+      "review": {
+        "requirementsText": "Busco una iglesia luterana en La Reina?",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "christianIdentity.denomination",
+          "value": "Luterana",
+          "polarity": "include"
+        },
+        {
+          "field": "location.commune",
+          "value": "La Reina",
+          "polarity": "include"
+        }
+      ],
+      "trace": [
+        {
+          "id": 0,
+          "source": "¿Conoces una iglesia luterana ubicada en La Reina?",
+          "start": 0,
+          "end": 50,
+          "kind": "requirement",
+          "normalized": "Busco una iglesia luterana en La Reina?",
+          "criteria": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Luterana",
+              "polarity": "include"
+            },
+            {
+              "field": "location.commune",
+              "value": "La Reina",
+              "polarity": "include"
+            }
+          ]
+        }
+      ]
+    },
+    "previous": {
+      "ms": 10289,
+      "review": {
+        "requirementsText": "¿Conoces una iglesia luterana ubicada en La Reina?",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [],
+      "model": "proposal"
+    }
+  },
+  {
+    "query": "Iglesia bautista en Cerrillos",
+    "expected": [
+      "Bautista",
+      "Cerrillos"
+    ],
+    "partial": false,
+    "current": {
+      "ms": 14,
+      "review": {
+        "requirementsText": "Iglesia bautista en Cerrillos",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "christianIdentity.denomination",
+          "value": "Bautista",
+          "polarity": "include"
+        },
+        {
+          "field": "location.commune",
+          "value": "Cerrillos",
+          "polarity": "include"
+        }
+      ],
+      "trace": [
+        {
+          "id": 0,
+          "source": "Iglesia bautista en Cerrillos",
+          "start": 0,
+          "end": 29,
+          "kind": "requirement",
+          "normalized": "Iglesia bautista en Cerrillos",
+          "criteria": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Bautista",
+              "polarity": "include"
+            },
+            {
+              "field": "location.commune",
+              "value": "Cerrillos",
+              "polarity": "include"
+            }
+          ]
+        }
+      ]
+    },
+    "previous": {
+      "ms": 5162,
+      "review": {
+        "requirementsText": "Iglesia bautista en Cerrillos",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "christianIdentity.denomination",
+          "value": "Bautista",
+          "polarity": "include"
+        },
+        {
+          "field": "location.commune",
+          "value": "Cerrillos",
+          "polarity": "include"
+        }
+      ],
+      "model": "proposal"
+    }
+  },
+  {
+    "query": "Busco iglesia en Macul o Maipú",
+    "expected": [
+      "Macul",
+      "Maipú"
+    ],
+    "partial": false,
+    "current": {
+      "ms": 33,
+      "review": {
+        "requirementsText": "Busco iglesia en Macul o Maipú",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": [
+            "Macul",
+            "Maipú"
+          ],
+          "polarity": "include"
+        }
+      ],
+      "trace": [
+        {
+          "id": 0,
+          "source": "Busco iglesia en Macul o Maipú",
+          "start": 0,
+          "end": 30,
+          "kind": "requirement",
+          "normalized": "Busco iglesia en Macul o Maipú",
+          "criteria": [
+            {
+              "field": "location.commune",
+              "value": [
+                "Macul",
+                "Maipú"
+              ],
+              "polarity": "include"
+            }
+          ]
+        }
+      ]
+    },
+    "previous": {
+      "ms": 5123,
+      "review": {
+        "requirementsText": "Busco iglesia en Macul o Maipú",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": [
+            "Macul",
+            "Maipú"
+          ],
+          "polarity": "include"
+        }
+      ],
+      "model": "proposal"
+    }
+  },
+  {
+    "query": "Busco iglesia sin campamentos",
+    "expected": [
+      "Campamentos"
+    ],
+    "partial": false,
+    "current": {
+      "ms": 30,
+      "review": {
+        "requirementsText": "Busco iglesia sin campamentos",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "community.activities",
+          "value": "Campamentos",
+          "polarity": "exclude"
+        }
+      ],
+      "trace": [
+        {
+          "id": 0,
+          "source": "Busco iglesia sin campamentos",
+          "start": 0,
+          "end": 29,
+          "kind": "requirement",
+          "normalized": "Busco iglesia sin campamentos",
+          "criteria": [
+            {
+              "field": "community.activities",
+              "value": "Campamentos",
+              "polarity": "exclude"
+            }
+          ]
+        }
+      ]
+    },
+    "previous": {
+      "ms": 5432,
+      "review": {
+        "requirementsText": "Busco iglesia sin campamentos",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "community.activities",
+          "value": "Campamentos",
+          "polarity": "exclude"
+        }
+      ],
+      "model": "proposal"
+    }
+  },
+  {
+    "query": "Busco iglesia con ascensor",
+    "expected": [
+      "Ascensor"
+    ],
+    "partial": false,
+    "current": {
+      "ms": 19,
+      "review": {
+        "requirementsText": "Busco iglesia con ascensor",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "location.accessibilityDetails.elevator",
+          "value": "yes",
+          "polarity": "include"
+        }
+      ],
+      "trace": [
+        {
+          "id": 0,
+          "source": "Busco iglesia con ascensor",
+          "start": 0,
+          "end": 26,
+          "kind": "requirement",
+          "normalized": "Busco iglesia con ascensor",
+          "criteria": [
+            {
+              "field": "location.accessibilityDetails.elevator",
+              "value": "yes",
+              "polarity": "include"
+            }
+          ]
+        }
+      ]
+    },
+    "previous": {
+      "ms": 4122,
+      "review": {
+        "requirementsText": "Busco iglesia con ascensor",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "location.accessibilityDetails.elevator",
+          "value": "yes",
+          "polarity": "include"
+        }
+      ],
+      "model": "proposal"
+    }
+  },
+  {
+    "query": "Iglesia en Providencia; me interesa colaborar con familias",
+    "expected": [
+      "Providencia"
+    ],
+    "partial": false,
+    "current": {
+      "ms": 20,
+      "review": {
+        "requirementsText": "Iglesia en Providencia",
+        "interestText": "colaborar con familias"
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Providencia",
+          "polarity": "include"
+        }
+      ],
+      "trace": [
+        {
+          "id": 0,
+          "source": "Iglesia en Providencia",
+          "start": 0,
+          "end": 22,
+          "kind": "requirement",
+          "normalized": "Iglesia en Providencia",
+          "criteria": [
+            {
+              "field": "location.commune",
+              "value": "Providencia",
+              "polarity": "include"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "source": "me interesa colaborar con familias",
+          "start": 24,
+          "end": 58,
+          "kind": "interest",
+          "normalized": "colaborar con familias",
+          "criteria": []
+        }
+      ]
+    },
+    "previous": {
+      "ms": 7241,
+      "review": {
+        "requirementsText": "Iglesia en Providencia",
+        "interestText": "colaborar con familias"
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Providencia",
+          "polarity": "include"
+        }
+      ],
+      "model": "proposal"
+    }
+  },
+  {
+    "query": "Me interesa conocer la música del barrio",
+    "expected": [],
+    "partial": false,
+    "current": {
+      "ms": 26,
+      "review": {
+        "requirementsText": "",
+        "interestText": "conocer la música del barrio"
+      },
+      "pending": false,
+      "criteria": [],
+      "trace": [
+        {
+          "id": 0,
+          "source": "Me interesa conocer la música del barrio",
+          "start": 0,
+          "end": 40,
+          "kind": "interest",
+          "normalized": "conocer la música del barrio",
+          "criteria": []
+        }
+      ]
+    },
+    "previous": {
+      "ms": 5161,
+      "review": {
+        "requirementsText": "",
+        "interestText": "conocer la música del barrio"
+      },
+      "pending": false,
+      "criteria": [],
+      "model": "proposal"
+    }
+  },
+  {
+    "query": "Busco iglesia con ministerio de Oración",
+    "expected": [
+      "Oración"
+    ],
+    "partial": false,
+    "current": {
+      "ms": 26,
+      "review": {
+        "requirementsText": "Busco iglesia con ministerio de Oración",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "community.ministries",
+          "value": "Oración",
+          "polarity": "include"
+        }
+      ],
+      "trace": [
+        {
+          "id": 0,
+          "source": "Busco iglesia con ministerio de Oración",
+          "start": 0,
+          "end": 39,
+          "kind": "requirement",
+          "normalized": "Busco iglesia con ministerio de Oración",
+          "criteria": [
+            {
+              "field": "community.ministries",
+              "value": "Oración",
+              "polarity": "include"
+            }
+          ]
+        }
+      ]
+    },
+    "previous": {
+      "ms": 6064,
+      "review": {
+        "requirementsText": "Busco iglesia con ministerio de Oración",
+        "interestText": ""
+      },
+      "pending": false,
+      "criteria": [
+        {
+          "field": "community.ministries",
+          "value": "Oración",
+          "polarity": "include"
+        }
+      ],
+      "model": "proposal"
+    }
+  },
+  {
+    "query": "Necesito iglesia con rampa y guardería nocturna",
+    "expected": [
+      "rampa"
+    ],
+    "partial": true,
+    "current": {
+      "ms": 26,
+      "review": {
+        "requirementsText": "Necesito iglesia con rampa y guardería nocturna",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [],
+      "trace": [
+        {
+          "kind": "requirement",
+          "source": "Necesito iglesia con rampa",
+          "criteria": [
+            {
+              "field": "location.accessibilityDetails.ramp",
+              "value": "yes",
+              "polarity": "include"
+            }
+          ]
+        },
+        {
+          "kind": "ambiguous",
+          "source": "guardería nocturna"
+        }
+      ]
+    },
+    "previous": {
+      "ms": 12229,
+      "review": {
+        "requirementsText": "Necesito iglesia con rampa y guardería nocturna",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [],
+      "model": "unavailable"
+    }
+  },
+  {
+    "query": "Busco iglesia en Macul; necesito traslado privado",
+    "expected": [
+      "Macul"
+    ],
+    "partial": true,
+    "current": {
+      "ms": 20,
+      "review": {
+        "requirementsText": "Busco iglesia en Macul; necesito traslado privado",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Macul",
+          "polarity": "include"
+        }
+      ],
+      "trace": [
+        {
+          "text": "Busco iglesia en Macul",
+          "start": 0,
+          "end": 22,
+          "kind": "requirement",
+          "criteria": [
+            {
+              "field": "location.commune",
+              "value": "Macul",
+              "polarity": "include"
+            }
+          ]
+        },
+        {
+          "kind": "ambiguous",
+          "source": "necesito traslado privado"
+        }
+      ]
+    },
+    "previous": {
+      "ms": 8840,
+      "review": {
+        "requirementsText": "Busco iglesia en Macul; necesito traslado privado",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Macul",
+          "polarity": "include"
+        }
+      ],
+      "model": "unavailable"
+    }
+  },
+  {
+    "query": "Iglesia en Cerrillos; busco piscina climatizada",
+    "expected": [
+      "Cerrillos"
+    ],
+    "partial": true,
+    "current": {
+      "ms": 26,
+      "review": {
+        "requirementsText": "Iglesia en Cerrillos; busco piscina climatizada",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Cerrillos",
+          "polarity": "include"
+        }
+      ],
+      "trace": [
+        {
+          "text": "Iglesia en Cerrillos",
+          "start": 0,
+          "end": 20,
+          "kind": "requirement",
+          "criteria": [
+            {
+              "field": "location.commune",
+              "value": "Cerrillos",
+              "polarity": "include"
+            }
+          ]
+        },
+        {
+          "kind": "ambiguous",
+          "source": "busco piscina climatizada"
+        }
+      ]
+    },
+    "previous": {
+      "ms": 9227,
+      "review": {
+        "requirementsText": "Iglesia en Cerrillos; busco piscina climatizada",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Cerrillos",
+          "polarity": "include"
+        }
+      ],
+      "model": "unavailable"
+    }
+  },
+  {
+    "query": "Necesito iglesia con acompañamiento jurídico",
+    "expected": [],
+    "partial": true,
+    "current": {
+      "ms": 20,
+      "review": {
+        "requirementsText": "Necesito iglesia con acompañamiento jurídico",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [],
+      "trace": [
+        {
+          "kind": "ambiguous",
+          "source": "Necesito iglesia con acompañamiento jurídico"
+        }
+      ]
+    },
+    "previous": {
+      "ms": 6773,
+      "review": {
+        "requirementsText": "Necesito iglesia con acompañamiento jurídico",
+        "interestText": ""
+      },
+      "pending": true,
+      "criteria": [],
+      "model": "unavailable"
+    }
+  }
+]

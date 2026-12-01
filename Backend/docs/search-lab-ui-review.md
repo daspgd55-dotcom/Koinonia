@@ -3,6 +3,7 @@
 Cambios locales: importación JSON con límite de 10 MB y 500 registros, validación previa y combinación sin sobrescribir claves existentes; exportación conserva metadatos; lector de diagnósticos conserva procedencia, grupo visible, correcciones y evidencia. Bloqueo de controles durante solicitudes, foco en errores y mensajes de conexión comprensibles. Ajustes de separación y adaptación de botones.
 
 Ejecutado:
+
 - `node Backend/scripts/check-search-feedback.cjs`: correcto. Conservación completa exportar/importar; conservación en lector diagnóstico; correcciones; conflicto sin sobrescritura; rechazo de JSON inválido, claves duplicadas, consulta vacía y exceso de registros.
 - `node --check Backend/scripts/search-lab-ui/lab.js`: correcto.
 - `node --check Backend/scripts/search-diagnostics.cjs`: correcto.

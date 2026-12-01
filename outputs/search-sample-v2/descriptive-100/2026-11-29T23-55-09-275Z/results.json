@@ -1,0 +1,998 @@
+[
+  {
+    "id": "servicio-3",
+    "category": "servicio",
+    "query": "Me interesa ayudar a familias necesitadas",
+    "review": {
+      "requirementsText": "",
+      "interestText": "ayudar a familias necesitadas"
+    },
+    "reviewMs": 22.76929999999993,
+    "humanUtility": null,
+    "byRules": {
+      "criteria": [],
+      "interests": [
+        "ayudar a familias necesitadas"
+      ],
+      "pending": []
+    },
+    "optionalModel": {
+      "status": "proposal",
+      "review": {
+        "requirementsText": "",
+        "interestText": "ayudar a familias necesitadas"
+      },
+      "needsClarification": false
+    },
+    "retrievalMs": 2861.748800000001,
+    "ragMs": 0.7093999999997322,
+    "intent": {
+      "version": "search-intent-v1",
+      "kind": "descriptive",
+      "requirements": {
+        "criteria": [],
+        "unresolved": []
+      },
+      "interests": [
+        {
+          "text": "ayudar a familias necesitadas",
+          "purpose": "retrieval_only",
+          "provesCompliance": false
+        }
+      ],
+      "needsClarification": false,
+      "retrievalText": "ayudar a familias necesitadas"
+    },
+    "counts": {
+      "accepted": 0,
+      "exploratory": 100,
+      "held": 0
+    },
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "5c7104f4cd95346e76d1e1ea",
+        "title": "Intergral Vida",
+        "field": "community.activities",
+        "fragment": "Iglesia: Intergral Vida · Santiago · Santiago\nActividades: Ayuda social",
+        "score": 0.24957013295677938,
+        "validation": {
+          "churchId": "5c7104f4cd95346e76d1e1ea",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "ayudar a familias necesitadas",
+              "terms": [
+                "apoyosocial",
+                "familia",
+                "necesitada"
+              ],
+              "matched": [
+                "apoyosocial"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "familia",
+                "necesitada"
+              ],
+              "partialSource": {
+                "field": "community.ministries",
+                "text": "Ayuda comunitaria"
+              },
+              "aliases": [
+                {
+                  "concept": "apoyo_social",
+                  "label": "apoyo social",
+                  "expression": "ayudar "
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      },
+      {
+        "churchId": "15c22edbae05e5f8feba94bf",
+        "title": "Fundacion Esperanza De Vida",
+        "field": "community.targetGroups",
+        "fragment": "Iglesia: Fundacion Esperanza De Vida · Santiago · Santiago\nGrupos: Adolescentes, Jóvenes, Familias intergeneracionales, Adultos mayores",
+        "score": 0.24812760987622787,
+        "validation": {
+          "churchId": "15c22edbae05e5f8feba94bf",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "ayudar a familias necesitadas",
+              "terms": [
+                "apoyosocial",
+                "familia",
+                "necesitada"
+              ],
+              "matched": [
+                "familia"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "apoyosocial",
+                "necesitada"
+              ],
+              "partialSource": {
+                "field": "community.targetGroups",
+                "text": "Familias intergeneracionales"
+              },
+              "aliases": [
+                {
+                  "concept": "apoyo_social",
+                  "label": "apoyo social",
+                  "expression": "ayudar "
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      },
+      {
+        "churchId": "00cdd861c45a77a672bba28d",
+        "title": "Iglesia San Miguel Arcángel",
+        "field": "community.activities",
+        "fragment": "Iglesia: Iglesia San Miguel Arcángel · Santiago · Santiago\nActividades: Voluntariado, Ayuda social, Eventos familiares, Obras Audiovisuales, Confraternidades",
+        "score": 0.24389830653019967,
+        "validation": {
+          "churchId": "00cdd861c45a77a672bba28d",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "ayudar a familias necesitadas",
+              "terms": [
+                "apoyosocial",
+                "familia",
+                "necesitada"
+              ],
+              "matched": [
+                "familia"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "apoyosocial",
+                "necesitada"
+              ],
+              "partialSource": {
+                "field": "community.targetGroups",
+                "text": "Familias intergeneracionales"
+              },
+              "aliases": [
+                {
+                  "concept": "apoyo_social",
+                  "label": "apoyo social",
+                  "expression": "ayudar "
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      }
+    ],
+    "held": [],
+    "excluded": []
+  },
+  {
+    "id": "aprendizaje-9",
+    "category": "aprendizaje",
+    "query": "Quisiera conocer encuentros de formación para matrimonios",
+    "review": {
+      "requirementsText": "",
+      "interestText": "encuentros de formación para matrimonios"
+    },
+    "reviewMs": 1.5717999999997119,
+    "humanUtility": null,
+    "byRules": {
+      "criteria": [],
+      "interests": [
+        "encuentros de formación para matrimonios"
+      ],
+      "pending": []
+    },
+    "optionalModel": {
+      "status": "proposal",
+      "review": {
+        "requirementsText": "",
+        "interestText": "encuentros de formación para matrimonios"
+      },
+      "source": "rules",
+      "needsClarification": false
+    },
+    "retrievalMs": 1382.2083999999995,
+    "ragMs": 0.09990000000107102,
+    "intent": {
+      "version": "search-intent-v1",
+      "kind": "descriptive",
+      "requirements": {
+        "criteria": [],
+        "unresolved": []
+      },
+      "interests": [
+        {
+          "text": "encuentros de formación para matrimonios",
+          "purpose": "retrieval_only",
+          "provesCompliance": false
+        }
+      ],
+      "needsClarification": false,
+      "retrievalText": "encuentros de formación para matrimonios"
+    },
+    "counts": {
+      "accepted": 0,
+      "exploratory": 100,
+      "held": 0
+    },
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "00e256bfdb4df05e5765c871",
+        "title": "Primera Iglesia Metodista",
+        "field": "community.ministries",
+        "fragment": "Iglesia: Primera Iglesia Metodista · Santiago · Santiago\nMinisterios: Misiones, Jóvenes, Oración, Formación bíblica",
+        "score": 0.27942664643022386,
+        "validation": {
+          "churchId": "00e256bfdb4df05e5765c871",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "encuentros de formación para matrimonios",
+              "terms": [
+                "formacion",
+                "matrimonio"
+              ],
+              "matched": [
+                "formacion"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "matrimonio"
+              ],
+              "partialSource": {
+                "field": "community.ministries",
+                "text": "Formación bíblica"
+              },
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "community.ministries",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nMinisterios: Jóvenes, Ayuda comunitaria, Matrimonios, Formación bíblica, Evangelismo",
+        "score": 0.27450333747644323,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "encuentros de formación para matrimonios",
+              "terms": [
+                "formacion",
+                "matrimonio"
+              ],
+              "matched": [
+                "matrimonio"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "formacion"
+              ],
+              "partialSource": {
+                "field": "community.ministries",
+                "text": "Matrimonios"
+              },
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      },
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "community.ministries",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nMinisterios: Jóvenes, Matrimonios, Adultos mayores, Misiones, Acción social, Formación bíblica, Deportes, Oración, Niños, Familias, Evangelismo, Música / alabanza, Ayuda comunitaria, Consejería, Streaming, Estacionamientos, Mujeres",
+        "score": 0.25123064532906636,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "encuentros de formación para matrimonios",
+              "terms": [
+                "formacion",
+                "matrimonio"
+              ],
+              "matched": [
+                "formacion"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "matrimonio"
+              ],
+              "partialSource": {
+                "field": "doctrine.characteristics",
+                "text": "Formación bíblica"
+              },
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      }
+    ],
+    "held": [],
+    "excluded": []
+  },
+  {
+    "id": "lenguaje natural-1",
+    "category": "lenguaje natural",
+    "query": "¿Dónde podría ir a cantar en familia cerca de Macul?",
+    "reviewMs": 3.828700000001845,
+    "humanUtility": null,
+    "byRules": {
+      "criteria": [],
+      "interests": [
+        "cantar en familia"
+      ],
+      "pending": [
+        "cerca de Macul?"
+      ]
+    },
+    "optionalModel": {
+      "status": "unavailable",
+      "code": "LLM_UNSUPPORTED_REQUIREMENT"
+    },
+    "status": "clarification"
+  },
+  {
+    "id": "lenguaje natural-5",
+    "category": "lenguaje natural",
+    "query": "En Ñuñoa quisiera aprender más sobre la Biblia",
+    "review": {
+      "requirementsText": "En Ñuñoa",
+      "interestText": "aprender más sobre la Biblia"
+    },
+    "reviewMs": 5.447800000001735,
+    "humanUtility": null,
+    "byRules": {
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Ñuñoa",
+          "polarity": "include"
+        }
+      ],
+      "interests": [
+        "aprender más sobre la Biblia"
+      ],
+      "pending": []
+    },
+    "optionalModel": {
+      "status": "proposal",
+      "review": {
+        "requirementsText": "Busco una iglesia en Ñuñoa",
+        "interestText": "aprender más sobre la Biblia"
+      },
+      "needsClarification": false
+    },
+    "retrievalMs": 1343.8718999999983,
+    "ragMs": 0.046699999998963904,
+    "intent": {
+      "version": "search-intent-v1",
+      "kind": "mixed",
+      "requirements": {
+        "criteria": [
+          {
+            "field": "location.commune",
+            "value": "Ñuñoa",
+            "polarity": "include"
+          }
+        ],
+        "unresolved": []
+      },
+      "interests": [
+        {
+          "text": "aprender más sobre la Biblia",
+          "purpose": "retrieval_only",
+          "provesCompliance": false
+        }
+      ],
+      "needsClarification": false,
+      "retrievalText": "En Ñuñoa\naprender más sobre la Biblia"
+    },
+    "counts": {
+      "accepted": 0,
+      "exploratory": 5,
+      "held": 95
+    },
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "1298af8033c6eb4a402bf5a3",
+        "title": "Iglesia Cristiana AR chile",
+        "field": "doctrine.characteristics",
+        "fragment": "Iglesia: Iglesia Cristiana AR chile · Ñuñoa · Santiago\nDoctrinas y prácticas: Formación bíblica, Sacramentos / ordenanzas",
+        "score": 0.22886071371440458,
+        "validation": {
+          "churchId": "1298af8033c6eb4a402bf5a3",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Ñuñoa",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Ñuñoa",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "aprender más sobre la Biblia",
+              "terms": [
+                "aprender",
+                "mas",
+                "biblia"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "aprender",
+                "mas",
+                "biblia"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      },
+      {
+        "churchId": "6929f24fbc5d1ab14dacaf7d",
+        "title": "Congregacion Padres Pasionistas",
+        "field": "doctrine.characteristics",
+        "fragment": "Iglesia: Congregacion Padres Pasionistas · Ñuñoa · Santiago\nDoctrinas y prácticas: Santa Cena, Formación bíblica, Culto contemporáneo, Predicación, Misiones",
+        "score": 0.19507818436946014,
+        "validation": {
+          "churchId": "6929f24fbc5d1ab14dacaf7d",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Ñuñoa",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Ñuñoa",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "aprender más sobre la Biblia",
+              "terms": [
+                "aprender",
+                "mas",
+                "biblia"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "aprender",
+                "mas",
+                "biblia"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      },
+      {
+        "churchId": "495446dcdd84fdaf0d4f4fa9",
+        "title": "Hnas Terciarias Misioneras Franciscanas",
+        "field": "doctrine.characteristics",
+        "fragment": "Iglesia: Hnas Terciarias Misioneras Franciscanas · Ñuñoa · Santiago\nDoctrinas y prácticas: Predicación, Autoridad de las Escrituras, Culto contemporáneo, Santa Cena",
+        "score": 0.1711819463861839,
+        "validation": {
+          "churchId": "495446dcdd84fdaf0d4f4fa9",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Ñuñoa",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Ñuñoa",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "aprender más sobre la Biblia",
+              "terms": [
+                "aprender",
+                "mas",
+                "biblia"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "aprender",
+                "mas",
+                "biblia"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      }
+    ],
+    "held": [
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "identification.description",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nSobre la iglesia: A: Amar a otros como Cristo nos ama L: Liderando hacia la madurez Espiritual M: Movernos hacia los de afuera, para que juntos A: Adoremos a Dios con nuestras vidas Una comunidad que busca crear una revolución de amor. Con el amor que Dios ha derramado para todo el mundo.",
+        "score": 0,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Ñuñoa",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": "2026-11-15T19:14:26.208Z",
+                "churchVersion": 64
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "28f6ea99cc25a2cd1462203d",
+        "title": "Church of the Blessed Sacrament",
+        "field": "identification.description",
+        "fragment": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+        "score": 0,
+        "validation": {
+          "churchId": "28f6ea99cc25a2cd1462203d",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Ñuñoa",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "identification.description",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+        "score": 0,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Ñuñoa",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": "2026-10-21T17:52:49.384Z",
+                "churchVersion": 2
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "id": "lenguaje natural-9",
+    "category": "lenguaje natural",
+    "query": "Me interesa cantar y me gustaría ayudar a familias necesitadas",
+    "review": {
+      "requirementsText": "",
+      "interestText": "cantar; ayudar a familias necesitadas"
+    },
+    "reviewMs": 0.6656999999977415,
+    "humanUtility": null,
+    "byRules": {
+      "criteria": [],
+      "interests": [
+        "cantar",
+        "ayudar a familias necesitadas"
+      ],
+      "pending": []
+    },
+    "optionalModel": {
+      "status": "proposal",
+      "review": {
+        "requirementsText": "",
+        "interestText": "cantar; ayudar a familias necesitadas"
+      },
+      "needsClarification": false
+    },
+    "retrievalMs": 1256.408000000003,
+    "ragMs": 0.049299999998766,
+    "intent": {
+      "version": "search-intent-v1",
+      "kind": "descriptive",
+      "requirements": {
+        "criteria": [],
+        "unresolved": []
+      },
+      "interests": [
+        {
+          "text": "cantar",
+          "purpose": "retrieval_only",
+          "provesCompliance": false
+        },
+        {
+          "text": "ayudar a familias necesitadas",
+          "purpose": "retrieval_only",
+          "provesCompliance": false
+        }
+      ],
+      "needsClarification": false,
+      "retrievalText": "cantar; ayudar a familias necesitadas"
+    },
+    "counts": {
+      "accepted": 0,
+      "exploratory": 100,
+      "held": 0
+    },
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "00cdd861c45a77a672bba28d",
+        "title": "Iglesia San Miguel Arcángel",
+        "field": "community.activities",
+        "fragment": "Iglesia: Iglesia San Miguel Arcángel · Santiago · Santiago\nActividades: Voluntariado, Ayuda social, Eventos familiares, Obras Audiovisuales, Confraternidades",
+        "score": 0.26405251620951914,
+        "validation": {
+          "churchId": "00cdd861c45a77a672bba28d",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "cantar",
+              "terms": [
+                "cantar"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "cantar"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            },
+            {
+              "interest": "ayudar a familias necesitadas",
+              "terms": [
+                "apoyosocial",
+                "familia",
+                "necesitada"
+              ],
+              "matched": [
+                "familia"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "apoyosocial",
+                "necesitada"
+              ],
+              "partialSource": {
+                "field": "community.targetGroups",
+                "text": "Familias intergeneracionales"
+              },
+              "aliases": [
+                {
+                  "concept": "apoyo_social",
+                  "label": "apoyo social",
+                  "expression": "ayudar "
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      },
+      {
+        "churchId": "bdf3e30b6d86b7deb95138e2",
+        "title": "Gratitud nacional",
+        "field": "community.activities",
+        "fragment": "Iglesia: Gratitud nacional · Pedro Aguirre Cerda · Santiago\nActividades: Evangelismo, Voluntariado, Ayuda social",
+        "score": 0.26024243824362164,
+        "validation": {
+          "churchId": "bdf3e30b6d86b7deb95138e2",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "cantar",
+              "terms": [
+                "cantar"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "cantar"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            },
+            {
+              "interest": "ayudar a familias necesitadas",
+              "terms": [
+                "apoyosocial",
+                "familia",
+                "necesitada"
+              ],
+              "matched": [
+                "apoyosocial"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "familia",
+                "necesitada"
+              ],
+              "partialSource": {
+                "field": "community.activities",
+                "text": "Ayuda social"
+              },
+              "aliases": [
+                {
+                  "concept": "apoyo_social",
+                  "label": "apoyo social",
+                  "expression": "ayudar "
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      },
+      {
+        "churchId": "306c02d8ba5fde003056f434",
+        "title": "Capilla",
+        "field": "community.ministries",
+        "fragment": "Iglesia: Capilla · Ñuñoa · Santiago\nMinisterios: Acción social, Niños, Música / alabanza",
+        "score": 0.2440954588905906,
+        "validation": {
+          "churchId": "306c02d8ba5fde003056f434",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "cantar",
+              "terms": [
+                "cantar"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "cantar"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            },
+            {
+              "interest": "ayudar a familias necesitadas",
+              "terms": [
+                "apoyosocial",
+                "familia",
+                "necesitada"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "apoyosocial",
+                "familia",
+                "necesitada"
+              ],
+              "partialSource": null,
+              "aliases": [
+                {
+                  "concept": "apoyo_social",
+                  "label": "apoyo social",
+                  "expression": "ayudar "
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v5"
+        }
+      }
+    ],
+    "held": [],
+    "excluded": []
+  },
+  {
+    "id": "lenguaje natural-10",
+    "category": "lenguaje natural",
+    "query": "Necesito una iglesia en Macul y fuera de Macul",
+    "reviewMs": 1.3394000000043889,
+    "humanUtility": null,
+    "byRules": {
+      "criteria": [],
+      "interests": [],
+      "pending": [
+        "Necesito una iglesia en Macul y fuera de Macul"
+      ]
+    },
+    "optionalModel": {
+      "status": "unavailable",
+      "code": "LLM_CLAUSE_COVERAGE"
+    },
+    "status": "clarification"
+  }
+]

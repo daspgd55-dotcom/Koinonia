@@ -1,7 +1,10 @@
-const {createHash}=require('node:crypto');
-const version='3.0', footer='Versión '+version+' · 11 de noviembre de 2026';
-const documents={
- terms:{version,text:`Condiciones de participación
+const { createHash } = require('node:crypto');
+const version = '3.0',
+  footer = 'Versión ' + version + ' · 11 de noviembre de 2026';
+const documents = {
+  terms: {
+    version,
+    text: `Condiciones de participación
 
 Koinonía es un proyecto en desarrollo temprano que busca facilitar el encuentro entre personas, iglesias y comunidades cristianas. Nació de una iniciativa personal y encontró en un proyecto académico de titulación una oportunidad para formalizar y avanzar en su desarrollo. Hoy invita a las iglesias a colaborar en su lanzamiento piloto, aportando información que ayude a las personas a conocerlas y acercarse a ellas.
 
@@ -33,8 +36,11 @@ Incidencias y continuidad
 
 Si detectas información incorrecta, uso indebido de permisos o contenido que vulnera estas condiciones, comunícalo al equipo de Koinonía por el canal que te hizo llegar la invitación. El equipo podrá revisar la situación, solicitar correcciones y limitar o retirar accesos cuando corresponda. Puedes comunicar que no deseas continuar participando o solicitar la revisión de tu asignación.
 
-${footer}`},
- privacy:{version,text:`Política de privacidad de la invitación
+${footer}`,
+  },
+  privacy: {
+    version,
+    text: `Política de privacidad de la invitación
 
 Alcance de esta política
 
@@ -62,8 +68,11 @@ Puedes solicitar acceso, corrección o eliminación de tus datos mediante el can
 
 Si eliges «No contactar más este correo por esta iglesia», Koinonía conserva el registro necesario para respetar tu decisión. Si además deseas solicitar la eliminación de tus datos, puedes indicarlo al equipo por el mismo canal.
 
-${footer}`}
+${footer}`,
+  },
 };
-const revision=createHash('sha256').update(JSON.stringify(documents)).digest('hex');
-function current(){return {enabled:true,...documents,revision};}
-module.exports={current};
+const revision = createHash('sha256').update(JSON.stringify(documents)).digest('hex');
+function current() {
+  return { enabled: true, ...documents, revision };
+}
+module.exports = { current };

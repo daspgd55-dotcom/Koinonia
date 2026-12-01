@@ -43,11 +43,11 @@ Si no hay candidatos, se devuelve la consulta completa como no resuelta **sin ll
 
 Se ejecutó `node Backend/scripts/evaluate-semantic-local.cjs` tres veces contra el servidor local, con las seis consultas originales y seis adicionales. Las expectativas se fijaron antes de las ejecuciones. Los casos nuevos son diagnósticos ya observados después de esta iteración, no un conjunto de evaluación reservado para el futuro.
 
-| Versión | Controles locales | Consultas aprobadas | Informe en outputs/semantic-local |
-|---|---|---|---|
-| v2, copiar fragmentos | 4/4 | 6/12 con criterio inicial de no resuelto | evaluation-2026-11-17T03-50-01-897Z.json |
-| v3, clasificar candidatos con esquema en Ollama | 7/7 | 4/12 | evaluation-2026-11-17T03-51-27-121Z.json |
-| v4, clasificar candidatos con JSON simple | 7/7 | 7/12 | evaluation-2026-11-17T03-52-31-175Z.json |
+| Versión                                         | Controles locales | Consultas aprobadas                      | Informe en outputs/semantic-local        |
+| ----------------------------------------------- | ----------------- | ---------------------------------------- | ---------------------------------------- |
+| v2, copiar fragmentos                           | 4/4               | 6/12 con criterio inicial de no resuelto | evaluation-2026-11-17T03-50-01-897Z.json |
+| v3, clasificar candidatos con esquema en Ollama | 7/7               | 4/12                                     | evaluation-2026-11-17T03-51-27-121Z.json |
+| v4, clasificar candidatos con JSON simple       | 7/7               | 7/12                                     | evaluation-2026-11-17T03-52-31-175Z.json |
 
 En v2 bastaba cualquier cita no resuelta: incluso «iglesia» podía pasar ante «iglesia tranquila». Se endureció esa evaluación en v3/v4 para exigir conservar la consulta completa cuando se espera aclaración. No comparar las cifras como si fueran un benchmark con idénticas condiciones.
 

@@ -1,0 +1,272 @@
+{
+  "mode": "offline re-evaluation of saved real results; no fresh retrieval or live visibility check",
+  "rows": [
+    {
+      "id": "location",
+      "clarificationBefore": false,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": {
+        "before": 6,
+        "after": 6,
+        "titles": [
+          "Local Guillermo El Conquistador IEP La Florida",
+          "Iglesia Pentecostal",
+          "Iglesia Pentecostal Apostolica",
+          "Iglesia Bíblica Alma",
+          "Décima Iglesia Presbiteriana La Paz de Cristo",
+          "IGLESIA CRISTIANA PENTECOSTAL DE CHILE"
+        ],
+        "evidence": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "id": "outreach",
+      "clarificationBefore": false,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": {
+        "before": 0,
+        "after": 1,
+        "titles": [
+          "Iglesia Bíblica Alma"
+        ],
+        "evidence": [
+          {
+            "status": "textual_support",
+            "checks": [
+              {
+                "interest": "que se muevan hacia los de afuera",
+                "terms": [
+                  "moverhaciaafuera"
+                ],
+                "matched": [
+                  "moverhaciaafuera"
+                ],
+                "supported": true,
+                "aliases": [
+                  {
+                    "concept": "mover_hacia_afuera",
+                    "label": "moverse hacia los de afuera",
+                    "expression": "muevan hacia los de afuera"
+                  }
+                ],
+                "sources": [
+                  {
+                    "field": "identification.description",
+                    "text": "A: Amar a otros como Cristo nos ama L: Liderando hacia la madurez Espiritual M: Movernos hacia los de afuera, para que juntos A: Adoremos a Dios con nuestras vidas Una comunidad que busca crear una revolución de amor",
+                    "aliases": [
+                      {
+                        "concept": "mover_hacia_afuera",
+                        "label": "moverse hacia los de afuera",
+                        "expression": "movernos hacia los de afuera"
+                      }
+                    ]
+                  }
+                ],
+                "reason": "single_passage_support"
+              }
+            ],
+            "method": "controlled-concepts-v3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "or",
+      "clarificationBefore": false,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": {
+        "before": 6,
+        "after": 6,
+        "titles": [
+          "Capilla",
+          "Iglesia Cristiana AR chile",
+          "Hnas Terciarias Misioneras Franciscanas",
+          "ARM Santiago",
+          "Congregacion Padres Pasionistas",
+          "Iglesia Evangelica"
+        ],
+        "evidence": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "id": "social",
+      "clarificationBefore": false,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": {
+        "before": 1,
+        "after": 1,
+        "titles": [
+          "Iglesia Bíblica Alma"
+        ],
+        "evidence": [
+          {
+            "status": "textual_support",
+            "checks": [
+              {
+                "interest": "ayudar a familias necesitadas",
+                "terms": [
+                  "apoyosocial"
+                ],
+                "matched": [
+                  "apoyosocial"
+                ],
+                "supported": true,
+                "aliases": [
+                  {
+                    "concept": "apoyo_social",
+                    "label": "apoyo social",
+                    "expression": "ayudar a familias necesitadas"
+                  }
+                ],
+                "sources": [
+                  {
+                    "field": "community.ministries",
+                    "text": "Jóvenes, Matrimonios, Adultos mayores, Misiones, Acción social, Formación bíblica, Deportes, Oración, Niños, Familias, Evangelismo, Música / alabanza, Ayuda comunitaria, Consejería, Streaming, Estacionamientos, Mujeres",
+                    "aliases": [
+                      {
+                        "concept": "apoyo_social",
+                        "label": "apoyo social",
+                        "expression": "ayuda comunitaria"
+                      },
+                      {
+                        "concept": "actividad_deportiva",
+                        "label": "actividad deportiva",
+                        "expression": "deportes"
+                      }
+                    ]
+                  },
+                  {
+                    "field": "community.activities",
+                    "text": "Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+                    "aliases": [
+                      {
+                        "concept": "apoyo_social",
+                        "label": "apoyo social",
+                        "expression": "ayuda social"
+                      },
+                      {
+                        "concept": "actividad_deportiva",
+                        "label": "actividad deportiva",
+                        "expression": "actividades deportivas"
+                      }
+                    ]
+                  }
+                ],
+                "reason": "single_passage_support"
+              }
+            ],
+            "method": "controlled-concepts-v3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sports",
+      "clarificationBefore": true,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": null
+    },
+    {
+      "id": "sports-equivalent",
+      "clarificationBefore": true,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": null
+    },
+    {
+      "id": "ramp",
+      "clarificationBefore": false,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": {
+        "before": 0,
+        "after": 0,
+        "titles": [],
+        "evidence": []
+      }
+    },
+    {
+      "id": "negation",
+      "clarificationBefore": false,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": {
+        "before": 0,
+        "after": 0,
+        "titles": [],
+        "evidence": []
+      }
+    },
+    {
+      "id": "contradiction",
+      "clarificationBefore": true,
+      "clarificationAfter": true,
+      "requirementsUnchanged": true,
+      "topic": null
+    },
+    {
+      "id": "unsupported",
+      "clarificationBefore": false,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": {
+        "before": 0,
+        "after": 0,
+        "titles": [],
+        "evidence": []
+      }
+    },
+    {
+      "id": "unknown",
+      "clarificationBefore": true,
+      "clarificationAfter": true,
+      "requirementsUnchanged": true,
+      "topic": null
+    },
+    {
+      "id": "location-repeat",
+      "clarificationBefore": false,
+      "clarificationAfter": false,
+      "requirementsUnchanged": true,
+      "topic": {
+        "before": 6,
+        "after": 6,
+        "titles": [
+          "Local Guillermo El Conquistador IEP La Florida",
+          "Iglesia Pentecostal",
+          "Iglesia Pentecostal Apostolica",
+          "Iglesia Bíblica Alma",
+          "Décima Iglesia Presbiteriana La Paz de Cristo",
+          "IGLESIA CRISTIANA PENTECOSTAL DE CHILE"
+        ],
+        "evidence": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  ]
+}

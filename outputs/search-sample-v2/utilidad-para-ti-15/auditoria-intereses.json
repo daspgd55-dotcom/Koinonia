@@ -1,0 +1,734 @@
+{
+  "date": "2026-12-01T00:21:34.619Z",
+  "previousPlan": "6afb4c45e5f13f8321eb658a1294682cad96cdb5977ae54770da14f89531a866",
+  "currentPlan": "6afb4c45e5f13f8321eb658a1294682cad96cdb5977ae54770da14f89531a866",
+  "cases": [
+    {
+      "query": "Busco una iglesia con retiros, me interesa la música y también me gustaría ayudar a mis vecinos.",
+      "rows": [
+        {
+          "id": "ecf847447c3510c9841b862b",
+          "name": "Iglesia Evangélica Senderos de Gracia",
+          "checks": [
+            {
+              "interest": "la música",
+              "supported": true,
+              "source": {
+                "field": "community.ministries",
+                "text": "Música / alabanza",
+                "aliases": []
+              },
+              "missing": []
+            },
+            {
+              "interest": "ayudar a mis vecinos",
+              "supported": false,
+              "missing": [
+                "ayudar",
+                "vecino"
+              ]
+            }
+          ],
+          "year": 2008,
+          "description": "Somos una iglesia cristiana evangélica en Providencia, formada por personas de distintas edades e historias que desean seguir a Jesús y compartir su esperanza en la vida cotidiana. Nos reunimos para conocer la Biblia, orar, celebrar nuestra fe y acompañarnos con cercanía. Creemos que una comunidad sana se construye con relaciones honestas, servicio generoso y espacio para hacer preguntas.\n\nNuestra historia comenzó en 2008 con un pequeño grupo de familias que compartía estudios bíblicos y apoyo vecinal. Hoy mantenemos ese espíritu de casa abierta: recibir a quien llega, cuidar a quienes atraviesan dificultades y servir al barrio con constancia. Puedes venir aunque nunca hayas participado en una iglesia o estés retomando tu camino de fe.",
+          "features": "Predicación bíblica explicada con ejemplos cotidianos; comunidad intergeneracional; grupos pequeños durante la semana; acompañamiento para primeras visitas; formación progresiva para nuevos creyentes; servicio vecinal y participación de familias.",
+          "community": {
+            "musicalStyles": [
+              "Himnodia Clásica",
+              "Música Cristiana Contemporánea (MCC) / Worship"
+            ],
+            "culturalStyle": "Estilo Moderado",
+            "targetGroups": [
+              "Niños",
+              "Adolescentes",
+              "Jóvenes",
+              "Adultos",
+              "Adultos mayores",
+              "Familias intergeneracionales"
+            ],
+            "ministries": [
+              "Jóvenes",
+              "Niños",
+              "Matrimonios",
+              "Familias",
+              "Adultos mayores",
+              "Música / alabanza",
+              "Misiones",
+              "Evangelismo",
+              "Acción social",
+              "Ayuda comunitaria",
+              "Formación bíblica",
+              "Consejería",
+              "Oración"
+            ],
+            "activities": [
+              "Reuniones de Alabanza",
+              "Campamentos",
+              "Retiros",
+              "Voluntariado",
+              "Ayuda social",
+              "Cursos / institutos",
+              "Eventos familiares",
+              "Actividades deportivas",
+              "Confraternidades",
+              "Bautismos"
+            ],
+            "description": "Nuestra vida comunitaria continúa más allá del domingo. Ofrecemos espacios de conversación, lectura bíblica y oración para distintas etapas de la vida, junto con jornadas de apoyo vecinal y encuentros familiares. \nLa formación incluye un recorrido de fundamentos de la fe, preparación para el bautismo y talleres de servicio.  Las iniciativas solidarias se coordinan con discreción, cuidando la dignidad y privacidad de quienes participan.",
+            "memberRange": "100-200"
+          },
+          "meetings": [
+            "Culto principal",
+            "Estudio bíblico",
+            "Reunión de oración",
+            "Reunión de jóvenes",
+            "Escuela dominical",
+            "Grupo pequeño / célula"
+          ],
+          "linkedNames": [
+            "Hogares que Acompañan",
+            "Mujeres en Camino",
+            "Senderos Joven"
+          ],
+          "linked": [
+            {
+              "name": "Hogares que Acompañan",
+              "description": "Un encuentro mensual para fortalecer vínculos familiares mediante conversación, oración y herramientas prácticas de comunicación. Recibimos matrimonios, personas que crían solas y familias en distintas etapas. El espacio busca acompañar sin juzgar y orientar hacia apoyo profesional cuando corresponde."
+            },
+            {
+              "name": "Mujeres en Camino",
+              "description": "Encuentros de lectura bíblica, oración y apoyo entre mujeres en distintas etapas de la vida. Compartimos experiencias con respeto, sin exigir relatos personales. También organizamos talleres prácticos y colaboramos en las iniciativas de servicio de la iglesia."
+            },
+            {
+              "name": "Senderos Joven",
+              "description": "Un espacio para construir amistades, conversar sobre fe y vida cotidiana, y aprender a servir. Cada encuentro combina bienvenida, música, reflexión bíblica y conversación en grupos pequeños. Durante el año realizamos actividades deportivas, retiros y jornadas solidarias. Los menores participan con conocimiento de sus adultos responsables."
+            }
+          ]
+        },
+        {
+          "id": "28f6ea99cc25a2cd1462203d",
+          "name": "Church of the Blessed Sacrament",
+          "checks": [
+            {
+              "interest": "la música",
+              "supported": false,
+              "missing": [
+                "musica"
+              ]
+            },
+            {
+              "interest": "ayudar a mis vecinos",
+              "supported": false,
+              "missing": [
+                "ayudar",
+                "vecino"
+              ]
+            }
+          ],
+          "description": "Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+          "community": {
+            "musicalStyles": [
+              "Góspel",
+              "Himnodia Clásica"
+            ],
+            "culturalStyle": "Estilo Conservador",
+            "targetGroups": [
+              "Familias intergeneracionales",
+              "Adultos mayores",
+              "Adultos",
+              "Niños"
+            ],
+            "ministries": [
+              "Familias",
+              "Misiones",
+              "Adultos mayores",
+              "Matrimonios"
+            ],
+            "activities": [
+              "Eventos familiares",
+              "Confraternidades",
+              "Retiros",
+              "Evangelismo"
+            ],
+            "memberRange": "0-50"
+          },
+          "meetings": [],
+          "linkedNames": [],
+          "linked": []
+        },
+        {
+          "id": "6ac9b9225017eda79d91466c",
+          "name": "Iglesia Bíblica Alma",
+          "checks": [
+            {
+              "interest": "la música",
+              "supported": true,
+              "source": {
+                "field": "community.ministries",
+                "text": "Música / alabanza",
+                "aliases": []
+              },
+              "missing": []
+            },
+            {
+              "interest": "ayudar a mis vecinos",
+              "supported": false,
+              "missing": [
+                "ayudar",
+                "vecino"
+              ]
+            }
+          ],
+          "year": 1979,
+          "description": "A: Amar a otros como Cristo nos ama\nL: Liderando hacia la madurez Espiritual \nM: Movernos hacia los de afuera, para que juntos\nA: Adoremos a Dios con nuestras vidas\n\nUna comunidad que busca crear una revolución de amor. Con el amor que Dios ha derramado para todo el mundo.",
+          "features": "Predicas enfocadas en la practicalidad en nuestro camino con cristo en la vida cotidiana, Se enfoca en la comodidad de las visitas",
+          "community": {
+            "musicalStyles": [
+              "Música Cristiana Contemporánea (MCC) / Worship"
+            ],
+            "culturalStyle": "Estilo Contemporáneo",
+            "targetGroups": [
+              "Niños",
+              "Jóvenes",
+              "Adultos mayores",
+              "Adolescentes",
+              "Adultos",
+              "Familias intergeneracionales"
+            ],
+            "ministries": [
+              "Jóvenes",
+              "Matrimonios",
+              "Adultos mayores",
+              "Misiones",
+              "Acción social",
+              "Formación bíblica",
+              "Deportes",
+              "Oración",
+              "Niños",
+              "Familias",
+              "Evangelismo",
+              "Música / alabanza",
+              "Ayuda comunitaria",
+              "Consejería",
+              "Streaming",
+              "Estacionamientos",
+              "Mujeres"
+            ],
+            "activities": [
+              "Reuniones de Alabanza",
+              "Retiros",
+              "Voluntariado",
+              "Cursos / institutos",
+              "Eventos familiares",
+              "Bautismos",
+              "Campamentos",
+              "Evangelismo",
+              "Ayuda social",
+              "Actividades deportivas",
+              "Obras Audiovisuales"
+            ],
+            "description": "Vamos a Hogares de Adultos mayores y de Niños",
+            "memberRange": "500-1000"
+          },
+          "meetings": [
+            "Culto principal",
+            "Estudio bíblico",
+            "Reunión de oración",
+            "Grupo pequeño / célula",
+            "Escuela dominical",
+            "Reunión de jóvenes"
+          ],
+          "linkedNames": [
+            "Cuenta Regresiva"
+          ],
+          "linked": [
+            {
+              "name": "Cuenta Regresiva",
+              "description": "Grupo de jóvenes de @almaiglesia.cl donde Seguir a Jesús, hace que tu vida sea mejor."
+            }
+          ]
+        },
+        {
+          "id": "54eaade8ff61c196a91f9f1e",
+          "name": "Augustinians Monastery",
+          "checks": [
+            {
+              "interest": "la música",
+              "supported": true,
+              "source": {
+                "field": "community.musicalStyles",
+                "text": "Música Cristiana Contemporánea (MCC) / Worship",
+                "aliases": []
+              },
+              "missing": []
+            },
+            {
+              "interest": "ayudar a mis vecinos",
+              "supported": false,
+              "missing": [
+                "ayudar",
+                "vecino"
+              ]
+            }
+          ],
+          "community": {
+            "musicalStyles": [
+              "Música Cristiana Contemporánea (MCC) / Worship"
+            ],
+            "culturalStyle": "Estilo Contemporáneo",
+            "targetGroups": [
+              "Adolescentes",
+              "Jóvenes",
+              "Adultos"
+            ],
+            "ministries": [
+              "Jóvenes"
+            ],
+            "activities": [
+              "Actividades deportivas",
+              "Retiros",
+              "Campamentos"
+            ]
+          },
+          "meetings": [],
+          "linkedNames": [],
+          "linked": []
+        },
+        {
+          "id": "00e256bfdb4df05e5765c871",
+          "name": "Primera Iglesia Metodista",
+          "checks": [
+            {
+              "interest": "la música",
+              "supported": false,
+              "missing": [
+                "musica"
+              ]
+            },
+            {
+              "interest": "ayudar a mis vecinos",
+              "supported": false,
+              "missing": [
+                "ayudar",
+                "vecino"
+              ]
+            }
+          ],
+          "community": {
+            "musicalStyles": [
+              "Góspel",
+              "Géneros Urbanos y Alternativos"
+            ],
+            "culturalStyle": "Estilo Contemporáneo",
+            "targetGroups": [
+              "Adolescentes",
+              "Jóvenes",
+              "Familias intergeneracionales"
+            ],
+            "ministries": [
+              "Misiones",
+              "Jóvenes",
+              "Oración",
+              "Formación bíblica"
+            ],
+            "activities": [
+              "Cursos / institutos",
+              "Retiros"
+            ],
+            "memberRange": "50-100"
+          },
+          "meetings": [],
+          "linkedNames": [],
+          "linked": []
+        },
+        {
+          "id": "31097046eefccc80ffa9b7a0",
+          "name": "Parroquia de la Veracruz",
+          "checks": [
+            {
+              "interest": "la música",
+              "supported": false,
+              "missing": [
+                "musica"
+              ]
+            },
+            {
+              "interest": "ayudar a mis vecinos",
+              "supported": false,
+              "missing": [
+                "ayudar",
+                "vecino"
+              ]
+            }
+          ],
+          "description": "Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+          "community": {
+            "musicalStyles": [
+              "Góspel"
+            ],
+            "culturalStyle": "Estilo Conservador",
+            "targetGroups": [
+              "Adolescentes",
+              "Jóvenes",
+              "Adultos",
+              "Adultos mayores"
+            ],
+            "ministries": [
+              "Jóvenes",
+              "Ayuda comunitaria",
+              "Matrimonios",
+              "Formación bíblica",
+              "Evangelismo"
+            ],
+            "activities": [
+              "Cursos / institutos",
+              "Ayuda social",
+              "Retiros",
+              "Actividades deportivas"
+            ],
+            "memberRange": "0-50"
+          },
+          "meetings": [],
+          "linkedNames": [],
+          "linked": []
+        }
+      ]
+    },
+    {
+      "query": "Una iglesia con voluntariado, me gustaría conocer su historia y también me interesa la oración.",
+      "rows": [
+        {
+          "id": "ecf847447c3510c9841b862b",
+          "name": "Iglesia Evangélica Senderos de Gracia",
+          "checks": [
+            {
+              "interest": "conocer su historia",
+              "supported": false,
+              "missing": []
+            },
+            {
+              "interest": "la oración",
+              "supported": true,
+              "source": {
+                "field": "doctrine.officialStatement",
+                "text": "El Espíritu Santo nos guía a una vida de oración, santidad, servicio y amor al prójimo",
+                "aliases": []
+              },
+              "missing": []
+            }
+          ],
+          "year": 2008,
+          "description": "Somos una iglesia cristiana evangélica en Providencia, formada por personas de distintas edades e historias que desean seguir a Jesús y compartir su esperanza en la vida cotidiana. Nos reunimos para conocer la Biblia, orar, celebrar nuestra fe y acompañarnos con cercanía. Creemos que una comunidad sana se construye con relaciones honestas, servicio generoso y espacio para hacer preguntas.\n\nNuestra historia comenzó en 2008 con un pequeño grupo de familias que compartía estudios bíblicos y apoyo vecinal. Hoy mantenemos ese espíritu de casa abierta: recibir a quien llega, cuidar a quienes atraviesan dificultades y servir al barrio con constancia. Puedes venir aunque nunca hayas participado en una iglesia o estés retomando tu camino de fe.",
+          "features": "Predicación bíblica explicada con ejemplos cotidianos; comunidad intergeneracional; grupos pequeños durante la semana; acompañamiento para primeras visitas; formación progresiva para nuevos creyentes; servicio vecinal y participación de familias.",
+          "community": {
+            "musicalStyles": [
+              "Himnodia Clásica",
+              "Música Cristiana Contemporánea (MCC) / Worship"
+            ],
+            "culturalStyle": "Estilo Moderado",
+            "targetGroups": [
+              "Niños",
+              "Adolescentes",
+              "Jóvenes",
+              "Adultos",
+              "Adultos mayores",
+              "Familias intergeneracionales"
+            ],
+            "ministries": [
+              "Jóvenes",
+              "Niños",
+              "Matrimonios",
+              "Familias",
+              "Adultos mayores",
+              "Música / alabanza",
+              "Misiones",
+              "Evangelismo",
+              "Acción social",
+              "Ayuda comunitaria",
+              "Formación bíblica",
+              "Consejería",
+              "Oración"
+            ],
+            "activities": [
+              "Reuniones de Alabanza",
+              "Campamentos",
+              "Retiros",
+              "Voluntariado",
+              "Ayuda social",
+              "Cursos / institutos",
+              "Eventos familiares",
+              "Actividades deportivas",
+              "Confraternidades",
+              "Bautismos"
+            ],
+            "description": "Nuestra vida comunitaria continúa más allá del domingo. Ofrecemos espacios de conversación, lectura bíblica y oración para distintas etapas de la vida, junto con jornadas de apoyo vecinal y encuentros familiares. \nLa formación incluye un recorrido de fundamentos de la fe, preparación para el bautismo y talleres de servicio.  Las iniciativas solidarias se coordinan con discreción, cuidando la dignidad y privacidad de quienes participan.",
+            "memberRange": "100-200"
+          },
+          "meetings": [
+            "Culto principal",
+            "Estudio bíblico",
+            "Reunión de oración",
+            "Reunión de jóvenes",
+            "Escuela dominical",
+            "Grupo pequeño / célula"
+          ],
+          "linkedNames": [
+            "Hogares que Acompañan",
+            "Mujeres en Camino",
+            "Senderos Joven"
+          ],
+          "linked": [
+            {
+              "name": "Hogares que Acompañan",
+              "description": "Un encuentro mensual para fortalecer vínculos familiares mediante conversación, oración y herramientas prácticas de comunicación. Recibimos matrimonios, personas que crían solas y familias en distintas etapas. El espacio busca acompañar sin juzgar y orientar hacia apoyo profesional cuando corresponde."
+            },
+            {
+              "name": "Mujeres en Camino",
+              "description": "Encuentros de lectura bíblica, oración y apoyo entre mujeres en distintas etapas de la vida. Compartimos experiencias con respeto, sin exigir relatos personales. También organizamos talleres prácticos y colaboramos en las iniciativas de servicio de la iglesia."
+            },
+            {
+              "name": "Senderos Joven",
+              "description": "Un espacio para construir amistades, conversar sobre fe y vida cotidiana, y aprender a servir. Cada encuentro combina bienvenida, música, reflexión bíblica y conversación en grupos pequeños. Durante el año realizamos actividades deportivas, retiros y jornadas solidarias. Los menores participan con conocimiento de sus adultos responsables."
+            }
+          ]
+        },
+        {
+          "id": "306c02d8ba5fde003056f434",
+          "name": "Capilla",
+          "checks": [
+            {
+              "interest": "conocer su historia",
+              "supported": false,
+              "missing": [
+                "historia"
+              ]
+            },
+            {
+              "interest": "la oración",
+              "supported": true,
+              "source": {
+                "field": "meetingTypes",
+                "text": "Reunión de oración",
+                "aliases": []
+              },
+              "missing": []
+            }
+          ],
+          "community": {
+            "musicalStyles": [
+              "Himnodia Clásica"
+            ],
+            "culturalStyle": "Estilo Moderado",
+            "targetGroups": [
+              "Niños",
+              "Adultos"
+            ],
+            "ministries": [
+              "Acción social",
+              "Niños",
+              "Música / alabanza"
+            ],
+            "activities": [
+              "Voluntariado",
+              "Eventos familiares",
+              "Reuniones de Alabanza"
+            ],
+            "memberRange": "2000-5000"
+          },
+          "meetings": [],
+          "linkedNames": [],
+          "linked": []
+        },
+        {
+          "id": "6ac9b9225017eda79d91466c",
+          "name": "Iglesia Bíblica Alma",
+          "checks": [
+            {
+              "interest": "conocer su historia",
+              "supported": false,
+              "missing": [
+                "historia"
+              ]
+            },
+            {
+              "interest": "la oración",
+              "supported": true,
+              "source": {
+                "field": "community.ministries",
+                "text": "Oración",
+                "aliases": []
+              },
+              "missing": []
+            }
+          ],
+          "year": 1979,
+          "description": "A: Amar a otros como Cristo nos ama\nL: Liderando hacia la madurez Espiritual \nM: Movernos hacia los de afuera, para que juntos\nA: Adoremos a Dios con nuestras vidas\n\nUna comunidad que busca crear una revolución de amor. Con el amor que Dios ha derramado para todo el mundo.",
+          "features": "Predicas enfocadas en la practicalidad en nuestro camino con cristo en la vida cotidiana, Se enfoca en la comodidad de las visitas",
+          "community": {
+            "musicalStyles": [
+              "Música Cristiana Contemporánea (MCC) / Worship"
+            ],
+            "culturalStyle": "Estilo Contemporáneo",
+            "targetGroups": [
+              "Niños",
+              "Jóvenes",
+              "Adultos mayores",
+              "Adolescentes",
+              "Adultos",
+              "Familias intergeneracionales"
+            ],
+            "ministries": [
+              "Jóvenes",
+              "Matrimonios",
+              "Adultos mayores",
+              "Misiones",
+              "Acción social",
+              "Formación bíblica",
+              "Deportes",
+              "Oración",
+              "Niños",
+              "Familias",
+              "Evangelismo",
+              "Música / alabanza",
+              "Ayuda comunitaria",
+              "Consejería",
+              "Streaming",
+              "Estacionamientos",
+              "Mujeres"
+            ],
+            "activities": [
+              "Reuniones de Alabanza",
+              "Retiros",
+              "Voluntariado",
+              "Cursos / institutos",
+              "Eventos familiares",
+              "Bautismos",
+              "Campamentos",
+              "Evangelismo",
+              "Ayuda social",
+              "Actividades deportivas",
+              "Obras Audiovisuales"
+            ],
+            "description": "Vamos a Hogares de Adultos mayores y de Niños",
+            "memberRange": "500-1000"
+          },
+          "meetings": [
+            "Culto principal",
+            "Estudio bíblico",
+            "Reunión de oración",
+            "Grupo pequeño / célula",
+            "Escuela dominical",
+            "Reunión de jóvenes"
+          ],
+          "linkedNames": [
+            "Cuenta Regresiva"
+          ],
+          "linked": [
+            {
+              "name": "Cuenta Regresiva",
+              "description": "Grupo de jóvenes de @almaiglesia.cl donde Seguir a Jesús, hace que tu vida sea mejor."
+            }
+          ]
+        },
+        {
+          "id": "bdf3e30b6d86b7deb95138e2",
+          "name": "Gratitud nacional",
+          "checks": [
+            {
+              "interest": "conocer su historia",
+              "supported": false,
+              "missing": [
+                "historia"
+              ]
+            },
+            {
+              "interest": "la oración",
+              "supported": true,
+              "source": {
+                "field": "meetingTypes",
+                "text": "Reunión de oración",
+                "aliases": []
+              },
+              "missing": []
+            }
+          ],
+          "community": {
+            "musicalStyles": [
+              "Géneros Urbanos y Alternativos"
+            ],
+            "culturalStyle": "Estilo Contemporáneo",
+            "targetGroups": [
+              "Adultos mayores"
+            ],
+            "ministries": [
+              "Acción social",
+              "Evangelismo"
+            ],
+            "activities": [
+              "Evangelismo",
+              "Voluntariado",
+              "Ayuda social"
+            ],
+            "memberRange": "50-100"
+          },
+          "meetings": [],
+          "linkedNames": [],
+          "linked": []
+        },
+        {
+          "id": "00cdd861c45a77a672bba28d",
+          "name": "Iglesia San Miguel Arcángel",
+          "checks": [
+            {
+              "interest": "conocer su historia",
+              "supported": false,
+              "missing": [
+                "historia"
+              ]
+            },
+            {
+              "interest": "la oración",
+              "supported": true,
+              "source": {
+                "field": "community.ministries",
+                "text": "Oración",
+                "aliases": []
+              },
+              "missing": []
+            }
+          ],
+          "community": {
+            "musicalStyles": [
+              "Himnodia Clásica",
+              "Música Cristiana Contemporánea (MCC) / Worship"
+            ],
+            "culturalStyle": "Estilo Moderado",
+            "targetGroups": [
+              "Familias intergeneracionales",
+              "Adolescentes",
+              "Jóvenes",
+              "Niños"
+            ],
+            "ministries": [
+              "Familias",
+              "Acción social",
+              "Jóvenes",
+              "Oración",
+              "Streaming"
+            ],
+            "activities": [
+              "Voluntariado",
+              "Ayuda social",
+              "Eventos familiares",
+              "Obras Audiovisuales",
+              "Confraternidades"
+            ],
+            "memberRange": "2000-5000"
+          },
+          "meetings": [],
+          "linkedNames": [],
+          "linked": []
+        }
+      ]
+    }
+  ]
+}

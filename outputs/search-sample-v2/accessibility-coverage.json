@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-11-29T23:54:19.311Z",
+  "database": "koinonia_synthetic_test_v2_local",
+  "planHash": "f5ea2bad35294dbc82800ed0cf2743d6f541ec91944dcbab98601f51999c96fe",
+  "sampled": 100,
+  "eligible": 100,
+  "coverage": {
+    "ramp": {
+      "yes": 0,
+      "no": 0,
+      "partial": 0,
+      "hidden": 0,
+      "missing": 100
+    },
+    "accessibleRestroom": {
+      "yes": 0,
+      "no": 0,
+      "partial": 0,
+      "hidden": 0,
+      "missing": 100
+    },
+    "elevator": {
+      "yes": 0,
+      "no": 0,
+      "partial": 0,
+      "hidden": 0,
+      "missing": 100
+    },
+    "signLanguage": {
+      "yes": 0,
+      "no": 0,
+      "partial": 0,
+      "hidden": 0,
+      "missing": 100
+    }
+  }
+}

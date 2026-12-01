@@ -49,7 +49,17 @@ En cada caso de `cases.json`, `recordedInterpretations` conserva la salida antig
 Ejemplo independiente de expectativa para la consulta «Busco una iglesia en Ñuñoa o Macul.»:
 
 ```json
-{"status":"reviewed","value":{"kind":"required","needsClarification":false,"criteria":[{"field":"location.commune","value":["Ñuñoa","Macul"],"polarity":"include"}],"interests":[]}}
+{
+  "status": "reviewed",
+  "value": {
+    "kind": "required",
+    "needsClarification": false,
+    "criteria": [
+      { "field": "location.commune", "value": ["Ñuñoa", "Macul"], "polarity": "include" }
+    ],
+    "interests": []
+  }
+}
 ```
 
 Una valoración «Útil» sobre un resultado no revisa automáticamente todos los componentes de la interpretación. Los tres casos del archivo del usuario permanecen pendientes de revisión. Se provee aparte `scripts/fixtures/search-replay-regression.json` con cinco expectativas del contrato ya establecido (OR de comuna, negación, mezcla, requisito desconocido y contradicción), escritas por el desarrollador. No son juicios adicionales atribuidos al usuario.

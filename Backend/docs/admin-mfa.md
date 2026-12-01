@@ -26,14 +26,14 @@ Perder claves no desactiva MFA: falla el acceso protegido. No se sustituye la cl
 
 Todas las rutas bajo `/api/auth` responden con `Cache-Control: no-store`. No registrar cuerpos de estos endpoints ni respuestas con QR/códigos.
 
-| Ruta | Contrato |
-|---|---|
-| POST `/auth/login` | Si hay MFA activo: `{mfaRequired:true,challenge,expiresIn:300}`; no JWT ni perfil. Un nuevo login reemplaza el desafío anterior. |
-| POST `/auth/mfa/login` | `{challenge,code}` → sesión completa. `code` admite seis dígitos TOTP o código de recuperación de 32 caracteres hexadecimales. |
-| GET `/auth/mfa` | Admin autenticado: `{enabled,configured,recoveryRemaining,required}`. Nunca devuelve secretos ni códigos. |
-| POST `/auth/mfa/setup` | Admin autenticado, `{currentPassword}` → `{secret,qr,expiresIn:600}`. QR como data URL local. No habilita MFA todavía. Reiniciar reemplaza la configuración pendiente. |
-| POST `/auth/mfa/confirm` | `{code}` → `{recoveryCodes,reauthenticationRequired:true}`. Consume configuración pendiente, activa MFA y revoca sesiones. |
-| POST `/auth/mfa/manage` | `{currentPassword,code,action:"regenerate"|"disable"}`. Regeneración devuelve nuevos códigos una sola vez, invalida los anteriores y revoca sesiones. Desactivación revoca sesiones y no devuelve códigos. Con obligatoriedad global no permite desactivar. |
+| Ruta                     | Contrato                                                                                                                                                               |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| POST `/auth/login`       | Si hay MFA activo: `{mfaRequired:true,challenge,expiresIn:300}`; no JWT ni perfil. Un nuevo login reemplaza el desafío anterior.                                       |
+| POST `/auth/mfa/login`   | `{challenge,code}` → sesión completa. `code` admite seis dígitos TOTP o código de recuperación de 32 caracteres hexadecimales.                                         |
+| GET `/auth/mfa`          | Admin autenticado: `{enabled,configured,recoveryRemaining,required}`. Nunca devuelve secretos ni códigos.                                                              |
+| POST `/auth/mfa/setup`   | Admin autenticado, `{currentPassword}` → `{secret,qr,expiresIn:600}`. QR como data URL local. No habilita MFA todavía. Reiniciar reemplaza la configuración pendiente. |
+| POST `/auth/mfa/confirm` | `{code}` → `{recoveryCodes,reauthenticationRequired:true}`. Consume configuración pendiente, activa MFA y revoca sesiones.                                             |
+| POST `/auth/mfa/manage`  | `{currentPassword,code,action:"regenerate"                                                                                                                             | "disable"}`. Regeneración devuelve nuevos códigos una sola vez, invalida los anteriores y revoca sesiones. Desactivación revoca sesiones y no devuelve códigos. Con obligatoriedad global no permite desactivar. |
 
 Errores: 401 `MFA_INVALID` para código/desafío vencido, incorrecto o consumido; 403 para rol no autorizado; 409 para configuración ya activa o desactivación incompatible con política; 429 para exceso de intentos; 503 para clave ausente/no utilizable.
 

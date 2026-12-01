@@ -31,6 +31,7 @@ El estado del trabajo y el del proveedor son dimensiones distintas. accepted sig
 GET `/api/security/mail?page=1&state=failed`: admin, Cache-Control: no-store, 20 filas por página, filtro de estado validado. Devuelve lista explícita sin payload, token, destinatario, asunto, claves ni cuerpo. Los datos de auditoría contienen ID del administrador y fecha, sin correo. Configuración visible: modos y booleanos, nunca secretos.
 
 Métricas del período retenido:
+
 - Trabajos por estado y origen, volumen de intentos y reintentos de transporte.
 - Tiempo medio desde solicitud hasta aceptación cuando existen ambas fechas; “sin dato” si no hay evidencia. No es tiempo hasta lectura ni entrega.
 - Pendientes de cola y antigüedad del más antiguo, además de cantidad y fecha más antigua del outbox todavía no reconciliado. Outbox histórico sin fecha se muestra sin dato.

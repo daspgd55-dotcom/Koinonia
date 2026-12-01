@@ -14,12 +14,12 @@ No se aceptan roles, ID de otro usuario ni fechas de servidor en el perfil. La r
 
 ## Encuesta inicial v2
 
-| Paso | Pregunta | Campos |
-|---|---|---|
-| 1 | Qué buscas | searchContext.goal: join, explore, change, connect |
-| 2 | Rama | preferences.branches |
-| 3 | Denominación según rama | preferences.denominations |
-| 4 | Ubicación | preferences.commune, searchContext.address, preferences.location, preferences.radiusKm |
+| Paso | Pregunta                | Campos                                                                                 |
+| ---- | ----------------------- | -------------------------------------------------------------------------------------- |
+| 1    | Qué buscas              | searchContext.goal: join, explore, change, connect                                     |
+| 2    | Rama                    | preferences.branches                                                                   |
+| 3    | Denominación según rama | preferences.denominations                                                              |
+| 4    | Ubicación               | preferences.commune, searchContext.address, preferences.location, preferences.radiusKm |
 
 Las opciones sin respuesta concreta (incluida Ninguna de las anteriores) se representan con `answerStates: {campo: "no_preference"}` y valor nulo. No se almacenan como etiquetas religiosas. La UI no usa menús desplegables de estado ni de interpretación de criterios. Termina en el cuarto paso, sin pantalla adicional de revisión.
 
@@ -52,10 +52,20 @@ Las cuentas antiguas no se migran masivamente ni se eliminan respuestas. La posi
 ```json
 {
   "expectedRevision": 0,
-  "searchContext": {"goal":"join","address":"Referencia opcional"},
-  "preferences": {"commune":"Providencia","branches":["Protestante"],"denominations":["Metodista"],"radiusKm":17},
-  "criterionModes": {"branches":"preferred","denominations":"preferred","commune":"preferred","radiusKm":"preferred"},
-  "onboarding": {"version":2,"status":"completed","lastStep":4}
+  "searchContext": { "goal": "join", "address": "Referencia opcional" },
+  "preferences": {
+    "commune": "Providencia",
+    "branches": ["Protestante"],
+    "denominations": ["Metodista"],
+    "radiusKm": 17
+  },
+  "criterionModes": {
+    "branches": "preferred",
+    "denominations": "preferred",
+    "commune": "preferred",
+    "radiusKm": "preferred"
+  },
+  "onboarding": { "version": 2, "status": "completed", "lastStep": 4 }
 }
 ```
 
@@ -81,7 +91,6 @@ Fase 3: comuna, dirección opcional, ubicación voluntaria y radio.
 
 Un radio legado sin modo explícito no se convierte en restricción en el cliente. La comprobación de radio obligatorio exige ubicación cuando se edita radio, ubicación o sus modos/estados, sin bloquear cambios de contexto independientes por inconsistencias históricas.
 
-
 ## Identidad editable y organización de Mi perfil
 
 La página `#/perfil` presenta una cabecera personal (foto, nombre y @usuario) con Editar perfil desplegable; Mi iglesia en tarjeta independiente; Preferencias de búsqueda resumidas y privadas; y Cuenta y seguridad con correo de acceso como texto no editable y enlace a Cambiar contraseña. En escritorio hay navegación lateral por apartados; en móvil, tarjetas apiladas. El correo no aparece dentro del formulario de nombre. Avanzado se retira: Descartar cambios aparece junto a Guardar configuración en el editor de preferencias, solo si hay ediciones pendientes y con confirmación. Los resúmenes muestran datos guardados y avisan si hay cambios pendientes. Cancelar edición de identidad pide confirmación si hay cambios; no revierte una foto ya subida. Las cuentas y asociaciones existentes se conservan.
@@ -91,7 +100,6 @@ La página `#/perfil` presenta una cabecera personal (foto, nombre y @usuario) c
 Ejemplo de cuerpo: `{"name":"María Comunidad","username":"maria_comunidad","expectedRevision":3}`. Respuesta: perfil propio actualizado con nueva `profileRevision`. Username ocupado devuelve 409 `USERNAME_TAKEN`; revisión obsoleta, 409 `STALE_PROFILE`; formato inválido o intento de cambiar email/role, 400. El correo solo es visible para el titular en este formulario, no se añade a la presentación pública. Se utiliza exclusivamente el usuario autenticado, sin aceptar ID de destino.
 
 Verificación: en Backend ejecutar `node --test test/api.test.js`; en Frontend, `npm test` y `npm run build`. Las pruebas usan una base efímera: cubren cuentas sin username, normalización, unicidad concurrente, correo inmutable, aislamiento, conservación de preferencias y formulario móvil con error de duplicado y guardado correcto.
-
 
 ## Foto de perfil
 

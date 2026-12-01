@@ -5,6 +5,7 @@
 Preparada; el piloto conserva MAIL_QUEUE_ENABLED=false y EMAIL_VERIFICATION_REQUIRED=false. No se cambió el .env real ni se enviaron correos externos. El modo cola es independiente de la exigencia de verificación: puede probarse con representantes y contraseñas provisionales mientras la verificación sigue pausada.
 
 Configuración manual del servidor API y del worker:
+
 - RESEND_API_KEY, MAIL_FROM y APP_PUBLIC_URL: transporte actual.
 - MAIL_QUEUE_ENABLED=true: las nuevas solicitudes guardan salida pendiente, no envían directamente.
 - MAIL_QUEUE_ENCRYPTION_KEYS: objeto JSON de identificador a clave AES de 32 bytes en base64.

@@ -1,0 +1,321 @@
+{
+  "phase": "before",
+  "checkedAt": "2026-11-30T00:03:19.359Z",
+  "sampleHash": "aa99f3e1eea51784eb9e81f1091972d68b877fca4bff0c8b321b23f4394f95cc",
+  "sampled": 100,
+  "eligible": 100,
+  "publicNonempty": 15,
+  "counts": {
+    "Diezmo": 0,
+    "Dones espirituales": 0,
+    "Separación de Iglesia y Estado": 0,
+    "Santa Trinidad": 0,
+    "Sola Scriptura": 0,
+    "Autoridad de las Escrituras": 7,
+    "Sacramentos / ordenanzas": 3,
+    "Bautismo infantil": 2,
+    "Bautismo de creyentes": 3,
+    "Santa Cena": 3,
+    "Eucaristía": 1,
+    "Predicación": 7,
+    "Culto litúrgico": 1,
+    "Culto contemporáneo": 7,
+    "Prácticas carismáticas": 6,
+    "Evangelización": 4,
+    "Misiones": 5,
+    "Formación bíblica": 5
+  },
+  "rows": [
+    {
+      "query": "Busco iglesia en Macul que crea en la Trinidad",
+      "criteria": [],
+      "pending": [
+        "Busco iglesia en Macul que crea en la Trinidad"
+      ],
+      "feedback": [
+        "generic"
+      ],
+      "accepted": null,
+      "diagnostic": null
+    },
+    {
+      "query": "Quisiera una iglesia en San Miguel que profese Sola Scriptura",
+      "criteria": [],
+      "pending": [
+        "Quisiera una iglesia en San Miguel que profese Sola Scriptura"
+      ],
+      "feedback": [
+        "generic"
+      ],
+      "accepted": null,
+      "diagnostic": null
+    },
+    {
+      "query": "Una iglesia en La Reina que afirme la autoridad de las Escrituras",
+      "criteria": [],
+      "pending": [
+        "Una iglesia en La Reina que afirme la autoridad de las Escrituras"
+      ],
+      "feedback": [
+        "generic"
+      ],
+      "accepted": null,
+      "diagnostic": null
+    },
+    {
+      "query": "Busco iglesia en Pirque con Santa Cena",
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Pirque",
+          "polarity": "include"
+        },
+        {
+          "field": "doctrine.characteristics",
+          "value": "Santa Cena",
+          "polarity": "include"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 0,
+      "diagnostic": null
+    },
+    {
+      "query": "Busco iglesia en Lo Prado con Diezmo",
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Lo Prado",
+          "polarity": "include"
+        },
+        {
+          "field": "doctrine.characteristics",
+          "value": "Diezmo",
+          "polarity": "include"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 0,
+      "diagnostic": null
+    },
+    {
+      "query": "Una iglesia en Lo Espejo que practique bautismo infantil",
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Lo Espejo",
+          "polarity": "include"
+        },
+        {
+          "field": "doctrine.characteristics",
+          "value": "Bautismo infantil",
+          "polarity": "include"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 0,
+      "diagnostic": null
+    },
+    {
+      "query": "Quisiera una iglesia que enseñe misiones",
+      "criteria": [
+        {
+          "field": "doctrine.characteristics",
+          "value": "Misiones",
+          "polarity": "include"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 5,
+      "diagnostic": null
+    },
+    {
+      "query": "Necesito iglesia con separación de Iglesia y Estado",
+      "criteria": [
+        {
+          "field": "doctrine.characteristics",
+          "value": "Separación de Iglesia y Estado",
+          "polarity": "include"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 0,
+      "diagnostic": null
+    },
+    {
+      "query": "Busco iglesia sin Eucaristía en Providencia",
+      "criteria": [
+        {
+          "field": "doctrine.characteristics",
+          "value": "Eucaristía",
+          "polarity": "exclude"
+        },
+        {
+          "field": "location.commune",
+          "value": "Providencia",
+          "polarity": "include"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 0,
+      "diagnostic": null
+    },
+    {
+      "query": "Una iglesia que no profese Sola Scriptura",
+      "criteria": [
+        {
+          "field": "doctrine.characteristics",
+          "value": "Sola Scriptura",
+          "polarity": "exclude"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 0,
+      "diagnostic": null
+    },
+    {
+      "query": "Necesito iglesia en Maipú sin culto contemporáneo",
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Maipú",
+          "polarity": "include"
+        },
+        {
+          "field": "doctrine.characteristics",
+          "value": "Culto contemporáneo",
+          "polarity": "exclude"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 0,
+      "diagnostic": null
+    },
+    {
+      "query": "Busco iglesia en Ñuñoa y que no sea de prosperidad",
+      "criteria": [],
+      "pending": [
+        "Busco iglesia en Ñuñoa y que no sea de prosperidad"
+      ],
+      "feedback": [
+        "unverifiable"
+      ],
+      "accepted": null,
+      "diagnostic": null
+    },
+    {
+      "query": "Iglesia en Cerrillos; que no enseñe teología de la prosperidad",
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Cerrillos",
+          "polarity": "include"
+        }
+      ],
+      "pending": [
+        "que no enseñe teología de la prosperidad"
+      ],
+      "feedback": [
+        "unverifiable"
+      ],
+      "accepted": null,
+      "diagnostic": null
+    },
+    {
+      "query": "Busco iglesia en Santiago y que sea de sana doctrina",
+      "criteria": [],
+      "pending": [
+        "Busco iglesia en Santiago y que sea de sana doctrina"
+      ],
+      "feedback": [
+        "ambiguous"
+      ],
+      "accepted": null,
+      "diagnostic": null
+    },
+    {
+      "query": "Iglesia en Puente Alto; quiero una iglesia doctrinalmente sana",
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Puente Alto",
+          "polarity": "include"
+        }
+      ],
+      "pending": [
+        "quiero una iglesia doctrinalmente sana"
+      ],
+      "feedback": [
+        "generic"
+      ],
+      "accepted": null,
+      "diagnostic": null
+    },
+    {
+      "query": "Que sea fiel a la sana doctrina bíblica",
+      "criteria": [],
+      "pending": [
+        "Que sea fiel a la sana doctrina bíblica"
+      ],
+      "feedback": [
+        "ambiguous"
+      ],
+      "accepted": null,
+      "diagnostic": null
+    },
+    {
+      "query": "Busco iglesia en Macul o La Florida con formación bíblica",
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": [
+            "Macul",
+            "La Florida"
+          ],
+          "polarity": "include"
+        },
+        {
+          "field": "doctrine.characteristics",
+          "value": "Formación bíblica",
+          "polarity": "include"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 1,
+      "diagnostic": null
+    },
+    {
+      "query": "Busco iglesia en Santiago con Santa Trinidad y Sola Scriptura",
+      "criteria": [
+        {
+          "field": "location.commune",
+          "value": "Santiago",
+          "polarity": "include"
+        },
+        {
+          "field": "doctrine.characteristics",
+          "value": "Santa Trinidad",
+          "polarity": "include"
+        },
+        {
+          "field": "doctrine.characteristics",
+          "value": "Sola Scriptura",
+          "polarity": "include"
+        }
+      ],
+      "pending": [],
+      "feedback": [],
+      "accepted": 0,
+      "diagnostic": null
+    }
+  ]
+}

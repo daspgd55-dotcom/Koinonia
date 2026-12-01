@@ -23,3 +23,5 @@ Cada nueva simulación compara contra `active-vectors.json`; el siguiente activo
 Este bloque ejecuta solo simulación, no generación de embeddings.
 
 Resultado del 23/11/2026: simulación completada, 100 fichas, 1092 documentos, 110103 caracteres, 1092 embeddings pendientes (273 peticiones de cuatro), 0 reutilizaciones y 0 retiradas porque no existe activo v2. node --check y git diff --check correctos. Generación e incremental con vectores reales aún no ejecutados. Primera lectura restringida falló; lectura autorizada fuera del sandbox completó correctamente.
+
+Actualización 28/11/2026: la política por ID fue sustituida por public-prose-commune-diversity-v2. Consultar sample-v2-diverse-selection.md. El límite sigue en 100; ahora prioriza campos descriptivos y diversidad de comunas/textos, y excluye documentos geográficos independientes. Se incluye el hash del selector en las versiones.

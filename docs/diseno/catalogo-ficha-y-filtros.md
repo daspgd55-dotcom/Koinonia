@@ -13,16 +13,16 @@ Las opciones de ausencia se guardan como `answerStates.no_preference` y no como 
 
 ## Procedencia y alcance
 
-| Información | Páginas / preguntas | Aplicación actual |
-|---|---|---|
-| Comunas | 4–5, P13 | Sugerencias editables; Barnechea → Lo Barnechea, Santiago (Centro) → Santiago |
-| Ramas | 7, P18 | Cuatro opciones del formulario + ausencia explícita |
-| Denominaciones | 8, P19 | Once opciones del formulario, agrupadas para navegación |
-| Doctrina, valores y prácticas | 9, P23 | Trece etiquetas en configuración |
-| Idiomas | 10, P24 | Español, Inglés y entrada para otros |
-| Ministerios | 17, P46 | Quince opciones en configuración |
-| Actividades | 18, P47 | Trece opciones en configuración |
-| Grupos etarios | 18, P49 | Seis opciones en configuración |
+| Información                   | Páginas / preguntas | Aplicación actual                                                             |
+| ----------------------------- | ------------------- | ----------------------------------------------------------------------------- |
+| Comunas                       | 4–5, P13            | Sugerencias editables; Barnechea → Lo Barnechea, Santiago (Centro) → Santiago |
+| Ramas                         | 7, P18              | Cuatro opciones del formulario + ausencia explícita                           |
+| Denominaciones                | 8, P19              | Once opciones del formulario, agrupadas para navegación                       |
+| Doctrina, valores y prácticas | 9, P23              | Trece etiquetas en configuración                                              |
+| Idiomas                       | 10, P24             | Español, Inglés y entrada para otros                                          |
+| Ministerios                   | 17, P46             | Quince opciones en configuración                                              |
+| Actividades                   | 18, P47             | Trece opciones en configuración                                               |
+| Grupos etarios                | 18, P49             | Seis opciones en configuración                                                |
 
 El formulario no vincula explícitamente cada denominación con una rama. La agrupación del cliente propone Católica Romana bajo Católica, opciones de tradición protestante bajo Protestante, y Evangélica/No Denominacional bajo Rama Independiente. Es una ayuda de navegación revisable, no una clasificación doctrinal verificada. El formulario no enumera denominaciones ortodoxas; se ofrece Otra denominación sin inventar una lista atribuida al PDF. Con Ninguna de las anteriores se muestra la lista completa. Se conservan selecciones antiguas y personalizadas aunque no pertenezcan al grupo mostrado, identificándolas como guardadas para que el usuario las revise.
 

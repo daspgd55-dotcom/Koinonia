@@ -12,17 +12,17 @@ La API de registro acepta `username`; sigue siendo opcional para compatibilidad 
 
 Todas las rutas salvo disponibilidad requieren sesión. Respuestas `Cache-Control: no-store`.
 
-| Ruta | Entrada / salida |
-| --- | --- |
-| GET `/api/usernames/availability?username=...` | `{data:{username,available}}`, sin identidad ni correo |
-| GET `/api/friends/search?q=...` | Prefijo de username de 3–24 caracteres, máximo 20 resultados con id, nombre público, username, avatarUrl; excluye propia cuenta, inactivas, invitaciones pendientes y bloqueos en ambos sentidos |
-| GET `/api/friends?view=friends\|requests\|history\|blocked&page=1` | Páginas de 30; `{data,page,hasMore}`; relación con id, revision, status, incoming, blocked, user y unread |
-| POST `/api/friends` | `{userId}`; crea solicitud; solicitudes cruzadas no aceptan automáticamente ni duplican relación |
-| PATCH `/api/friends/:id` | `{action,revision}`; action: accept, reject, cancel, remove, block, unblock. Conflicto de revisión: 409 |
-| GET `/api/friends/:id/messages?before=N` | Últimos 50, ordenados ascendente, cursor nextBefore para anteriores; user, canSend y mensajes con id, sequence, mine, text, at y resource público opcional |
-| POST `/api/friends/:id/messages` | `{clientId:UUID,text?:string,resource?:{type:church\|event,id}}`; exige contenido y amistad aceptada; máximo 2000 caracteres |
-| POST `/api/friends/:id/read` | `{sequence}`; marca solo mensajes recibidos existentes hasta esa secuencia; nunca los recibos del otro usuario |
-| GET `/api/friends/summary` | `{data:{requests,unread}}`; solicitudes recibidas pendientes y mensajes no leídos de amistades activas |
+| Ruta                                                               | Entrada / salida                                                                                                                                                                                 |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| GET `/api/usernames/availability?username=...`                     | `{data:{username,available}}`, sin identidad ni correo                                                                                                                                           |
+| GET `/api/friends/search?q=...`                                    | Prefijo de username de 3–24 caracteres, máximo 20 resultados con id, nombre público, username, avatarUrl; excluye propia cuenta, inactivas, invitaciones pendientes y bloqueos en ambos sentidos |
+| GET `/api/friends?view=friends\|requests\|history\|blocked&page=1` | Páginas de 30; `{data,page,hasMore}`; relación con id, revision, status, incoming, blocked, user y unread                                                                                        |
+| POST `/api/friends`                                                | `{userId}`; crea solicitud; solicitudes cruzadas no aceptan automáticamente ni duplican relación                                                                                                 |
+| PATCH `/api/friends/:id`                                           | `{action,revision}`; action: accept, reject, cancel, remove, block, unblock. Conflicto de revisión: 409                                                                                          |
+| GET `/api/friends/:id/messages?before=N`                           | Últimos 50, ordenados ascendente, cursor nextBefore para anteriores; user, canSend y mensajes con id, sequence, mine, text, at y resource público opcional                                       |
+| POST `/api/friends/:id/messages`                                   | `{clientId:UUID,text?:string,resource?:{type:church\|event,id}}`; exige contenido y amistad aceptada; máximo 2000 caracteres                                                                     |
+| POST `/api/friends/:id/read`                                       | `{sequence}`; marca solo mensajes recibidos existentes hasta esa secuencia; nunca los recibos del otro usuario                                                                                   |
+| GET `/api/friends/summary`                                         | `{data:{requests,unread}}`; solicitudes recibidas pendientes y mensajes no leídos de amistades activas                                                                                           |
 
 Los IDs de conversación son IDs de relación, no IDs de usuario. No se admite sender/recipient del cliente. Administradores no tienen acceso especial a conversaciones ajenas.
 

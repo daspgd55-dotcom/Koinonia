@@ -51,9 +51,7 @@
       "name": "Iglesia San Ignacio",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 4,
@@ -61,9 +59,7 @@
       "name": "Tiempo de Dios",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 5,
@@ -71,9 +67,7 @@
       "name": "Iglesia San Vicente de Paúl",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 6,
@@ -92,9 +86,7 @@
       "name": "Parroquia San Lázaro",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 8,
@@ -102,9 +94,7 @@
       "name": "Vineyard church dowtown",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 9,
@@ -123,9 +113,7 @@
       "name": "Iglesia Las Buenas Nuevas Santiago",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 11,
@@ -133,9 +121,7 @@
       "name": "Iglesia Nueva Generación",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 12,
@@ -143,9 +129,7 @@
       "name": "Cripta Iglesia Santísimo Sacramento",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 13,
@@ -153,9 +137,7 @@
       "name": "Church of St. Augustine, Augustinians",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 14,
@@ -163,9 +145,7 @@
       "name": "Iglesia Internacional de Cristo Santiago",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 15,
@@ -184,9 +164,7 @@
       "name": "Iglesia Vida Eterna",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 17,
@@ -194,9 +172,7 @@
       "name": "Santa Marta",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 18,
@@ -215,9 +191,7 @@
       "name": "Capilla María Inmaculada",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 20,
@@ -225,9 +199,7 @@
       "name": "Iglesia Bíblica Bautista Bet-El",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 21,
@@ -235,9 +207,7 @@
       "name": "Casa Parroquial",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 22,
@@ -245,9 +215,7 @@
       "name": "Parish of Our Lady of Perpetual Help",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 23,
@@ -255,9 +223,7 @@
       "name": "Templo Evangelico Bautista \"La Roca\"",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 24,
@@ -265,9 +231,7 @@
       "name": "Iglesia Centro Cristiano Para Las Naciones, CCN Santiago",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 25,
@@ -286,9 +250,7 @@
       "name": "Iglesia de Dios Tierra Nueva",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 27,
@@ -296,9 +258,7 @@
       "name": "Iglesia Vega Poniente",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 28,
@@ -306,9 +266,7 @@
       "name": "Iglesia Unida Metodista Pentecostal Santiago Centro Poniente",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 29,
@@ -316,9 +274,7 @@
       "name": "Iglesia La Unión Cristiana",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 30,
@@ -326,9 +282,7 @@
       "name": "Iglesia Evangelica Pentecostal Toesca",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 31,
@@ -336,9 +290,7 @@
       "name": "Iglesia de la Gratitud Nacional",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 32,
@@ -346,9 +298,7 @@
       "name": "La Iglesia de Jesucristo de los Santos de los Últimos Días",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 33,
@@ -356,9 +306,7 @@
       "name": "Templo Iglesia Universal del Reino de Dios",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 34,
@@ -366,9 +314,7 @@
       "name": "Iglesia Ejercito De Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 35,
@@ -387,9 +333,7 @@
       "name": "Iglesia Maranatha Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 37,
@@ -397,9 +341,7 @@
       "name": "Iglesia Sagrados Corazones Alameda",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 38,
@@ -407,9 +349,7 @@
       "name": "Centro Evangelistico Asambleas de Dios",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 39,
@@ -417,9 +357,7 @@
       "name": "Ministerio Abriendo Las Escrituras",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 40,
@@ -427,9 +365,7 @@
       "name": "Centro Cristiano Esperanza y Vida",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 41,
@@ -437,9 +373,7 @@
       "name": "CAPILLA CRISTO DE LA BENDICION",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 42,
@@ -447,9 +381,7 @@
       "name": "Orden Religiosa Compañía de Jesús",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 43,
@@ -457,9 +389,7 @@
       "name": "CCM Moneda ISA",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 44,
@@ -467,9 +397,7 @@
       "name": "Chiesa Escobar Margarita",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 45,
@@ -488,9 +416,7 @@
       "name": "IGLESIA(dia del patrimonio)",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 47,
@@ -509,9 +435,7 @@
       "name": "Munoz Lizama Clarisa De Dios",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 49,
@@ -519,9 +443,7 @@
       "name": "refugio",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 50,
@@ -529,9 +451,7 @@
       "name": "Albergue Dieciocho164, Iglesia Evangélica Pentecostés",
       "disposition": "review",
       "reason": "conflicting_category_and_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 51,
@@ -539,9 +459,7 @@
       "name": "S V V",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 52,
@@ -560,9 +478,7 @@
       "name": "Congregacion de los Sagrados Corazones",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 54,
@@ -581,9 +497,7 @@
       "name": "Orden Religiosa Compania De Jesos",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 56,
@@ -591,9 +505,7 @@
       "name": "Comunidad De Musicos Orfeon Santa Cecilia Limitada",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 57,
@@ -601,9 +513,7 @@
       "name": "Asoc Benefica Cristiana Promotora De Desarrollo Integral",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 58,
@@ -611,9 +521,7 @@
       "name": "Red De Radiodifusion Biblica",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 59,
@@ -621,9 +529,7 @@
       "name": "Illanes Momtano Fatima C",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 60,
@@ -642,9 +548,7 @@
       "name": "Comunidad Copropietarios Aguas Claras de Rapel",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 62,
@@ -652,9 +556,7 @@
       "name": "Teresa De Jesos Villegas Lagos",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 63,
@@ -662,9 +564,7 @@
       "name": "Organizacion No Gubernamental de Desarrollo Ninos Para Cristo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 64,
@@ -672,9 +572,7 @@
       "name": "Edificio Corporativo Las Asambleas de Dios - Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 65,
@@ -682,9 +580,7 @@
       "name": "Casa barbas",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 66,
@@ -692,9 +588,7 @@
       "name": "Los Canelos 850",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 67,
@@ -702,9 +596,7 @@
       "name": "CEDIN Coquimbo",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 68,
@@ -712,9 +604,7 @@
       "name": "SAN PABLO Chile",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 69,
@@ -722,9 +612,7 @@
       "name": "Plaza Bernardo Leighton",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 70,
@@ -743,9 +631,7 @@
       "name": "Coronas de caridad",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 72,
@@ -753,9 +639,7 @@
       "name": "Iglesia Metodista Independiente",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 73,
@@ -763,9 +647,7 @@
       "name": "Cuarta Iglesia Presbiteriana de Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 74,
@@ -773,9 +655,7 @@
       "name": "Parroquia San Antonio de Padua Board",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 75,
@@ -783,9 +663,7 @@
       "name": "Ministerio Voz De Dios y no de Hombre",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 76,
@@ -793,9 +671,7 @@
       "name": "Methodist Pentecostal Church of Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 77,
@@ -803,9 +679,7 @@
       "name": "Iglesia Filadelfia",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 78,
@@ -813,9 +687,7 @@
       "name": "Presbyterian Church in Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 79,
@@ -823,10 +695,7 @@
       "name": "Iglesia de Dios Ministerial de Jesucristo Internacional - IDMJI - CGMJI -- CL SANTIAGO DE CHILE",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified",
-        "invalid_phone_omitted"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified", "invalid_phone_omitted"]
     },
     {
       "row": 80,
@@ -834,9 +703,7 @@
       "name": "Iglesia el Altar de su Presencia",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 81,
@@ -844,9 +711,7 @@
       "name": "Segunda Iglesia Bautista de Santiago",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 82,
@@ -854,9 +719,7 @@
       "name": "Iglesia Cristiana Avivamiento",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 83,
@@ -864,9 +727,7 @@
       "name": "Iglesia Presbiteriana Coreana",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 84,
@@ -885,9 +746,7 @@
       "name": "Cristo de Ama",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 86,
@@ -895,9 +754,7 @@
       "name": "Iglesia La casa del Hijo del Carpintero",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 87,
@@ -905,9 +762,7 @@
       "name": "Parroquia Santísima Trinidad",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 88,
@@ -948,9 +803,7 @@
       "name": "Fundacion Gente de la Calle",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 92,
@@ -958,9 +811,7 @@
       "name": "Colegio swin",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 93,
@@ -968,9 +819,7 @@
       "name": "ALEJANDRO UNAP",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 94,
@@ -978,9 +827,7 @@
       "name": "IGLESIA EVANGELICA Jehová es mi Pastor",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 95,
@@ -988,9 +835,7 @@
       "name": "Castro Bustos William Robert",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 96,
@@ -998,9 +843,7 @@
       "name": "Parroquia San Rafael Arcángel",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 97,
@@ -1008,9 +851,7 @@
       "name": "Immaculate Heart of Mary Basilica and Parish",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 98,
@@ -1018,9 +859,7 @@
       "name": "desarmahonda.cl",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 99,
@@ -1028,9 +867,7 @@
       "name": "Iglesia de la Santísima Agonía de las Hermanas de la Caridad del Buen Pastor",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 100,
@@ -1038,9 +875,7 @@
       "name": "Iglesia del Santísimo Sacramento",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 101,
@@ -1048,9 +883,7 @@
       "name": "Iglesia Asamblea de Dios Autonoma",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 102,
@@ -1069,9 +902,7 @@
       "name": "Iglesia San Isidro Labrador",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 104,
@@ -1079,9 +910,7 @@
       "name": "Iglesia Ntra Sra del Pilar",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 105,
@@ -1089,9 +918,7 @@
       "name": "Basílica Parroquia Santísima Agonía - Colegio Santa María",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 106,
@@ -1110,9 +937,7 @@
       "name": "Clase de música IMC",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 108,
@@ -1120,9 +945,7 @@
       "name": "Parroquia San Juan Evangelista",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 109,
@@ -1130,9 +953,7 @@
       "name": "Santa Ana",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 110,
@@ -1140,9 +961,7 @@
       "name": "La Iglesia Evangélica de Carabineros (IGECAR)",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 111,
@@ -1150,9 +969,7 @@
       "name": "AUDITORIO",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 112,
@@ -1160,9 +977,7 @@
       "name": "Ministerio Evangelistico Cristo El Salvador Del Mundo. Templo Aposento Alto.",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 113,
@@ -1170,9 +985,7 @@
       "name": "Monasterio de la Santísima Trinidad (MM Clarisas Cap.)",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 114,
@@ -1191,9 +1004,7 @@
       "name": "Casa de Gracia - Tsebaoth Chile - Iglesia Cristiana",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 116,
@@ -1201,9 +1012,7 @@
       "name": "Sinagoga Bicur Joilim",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 117,
@@ -1211,9 +1020,7 @@
       "name": "Erices Aburto Christian E",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 118,
@@ -1221,9 +1028,7 @@
       "name": "Tu Universal",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 119,
@@ -1231,9 +1036,7 @@
       "name": "Iglesia Ministerio De La Fe",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 120,
@@ -1252,9 +1055,7 @@
       "name": "Sociedad de San Vicente de Paul",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 122,
@@ -1284,9 +1085,7 @@
       "name": "Papa Rock",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 125,
@@ -1305,9 +1104,7 @@
       "name": "Congregacion Instituto Hijas De Maria Auxiliadora",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 127,
@@ -1315,9 +1112,7 @@
       "name": "Parroquia San Andrés",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 128,
@@ -1325,9 +1120,7 @@
       "name": "Centro Protestante De Chile",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 129,
@@ -1335,9 +1128,7 @@
       "name": "Iglesia Pentecostal Unida Santiago Centro Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 130,
@@ -1345,9 +1136,7 @@
       "name": "MINFA SANTIAGO",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 131,
@@ -1366,9 +1155,7 @@
       "name": "Epicentro de Vida",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 133,
@@ -1376,9 +1163,7 @@
       "name": "Iglesia Cita Con la Verdad - CCV",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 134,
@@ -1386,9 +1171,7 @@
       "name": "Capilla de adoración perpetua",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 135,
@@ -1396,9 +1179,7 @@
       "name": "parroquia san patricio, las condes",
       "disposition": "review",
       "reason": "conflicting_category_and_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 136,
@@ -1406,9 +1187,7 @@
       "name": "IGLESIA NUESTRA SEÑORA DE LA PASIÓN (Misioneras Franciscanas de María) - SANTIAGO",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 137,
@@ -1416,9 +1195,7 @@
       "name": "Porvenir",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 138,
@@ -1426,9 +1203,7 @@
       "name": "Argomedo Baptist Church",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 139,
@@ -1436,9 +1211,7 @@
       "name": "Iglesia de Dios sociedad misionera mundial",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 140,
@@ -1446,9 +1219,7 @@
       "name": "comunidad cultural rogelia",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 141,
@@ -1467,9 +1238,7 @@
       "name": "after klo",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 143,
@@ -1488,9 +1257,7 @@
       "name": "Libreria Cristiana Aces Chile",
       "disposition": "review",
       "reason": "conflicting_category_and_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 145,
@@ -1498,9 +1265,7 @@
       "name": "Impacto de Dios",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 146,
@@ -1508,9 +1273,7 @@
       "name": "Iglesia Casa De Dios",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 147,
@@ -1518,9 +1281,7 @@
       "name": "Familia de Cristo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 148,
@@ -1528,9 +1289,7 @@
       "name": "Local La Central IEP Sargento Aldea",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 149,
@@ -1538,9 +1297,7 @@
       "name": "Maestra Lord Cochrane",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 150,
@@ -1548,9 +1305,7 @@
       "name": "Instituto Biblico Nacional De Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 151,
@@ -1558,9 +1313,7 @@
       "name": "Aranguiz Gallardo Christian Ariel",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 152,
@@ -1568,9 +1321,7 @@
       "name": "IGLESIA EVANGELICA UN NUEVO PACTO",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 153,
@@ -1578,9 +1329,7 @@
       "name": "Iglesia Adventista del Séptimo Día - ALAMEDA",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 154,
@@ -1588,9 +1337,7 @@
       "name": "IEP Sargento Aldea",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 155,
@@ -1598,9 +1345,7 @@
       "name": "World Missionary Movement",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 156,
@@ -1608,9 +1353,7 @@
       "name": "IUPT - Iglesia Esperanza",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 157,
@@ -1618,9 +1361,7 @@
       "name": "Iglesia Remanente de Jesús",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 158,
@@ -1628,9 +1369,7 @@
       "name": "Iglesia Metodista de Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 159,
@@ -1638,9 +1377,7 @@
       "name": "Capilla San Felipe de Jesús",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 160,
@@ -1648,9 +1385,7 @@
       "name": "Iglesia Tiempo de Gloria",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 161,
@@ -1658,9 +1393,7 @@
       "name": "Grace",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 162,
@@ -1668,9 +1401,7 @@
       "name": "Local Yarur IEP Sargento Aldea",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 163,
@@ -1678,9 +1409,7 @@
       "name": "Iglesia LIGS",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 164,
@@ -1688,9 +1417,7 @@
       "name": "Parroquia Santa Sofía",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 165,
@@ -1698,9 +1425,7 @@
       "name": "Ministerio Evangelístico Misionero Almas Para Cristo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 166,
@@ -1708,9 +1433,7 @@
       "name": "Betel",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 167,
@@ -1718,9 +1441,7 @@
       "name": "Sociedad Policlinico Nuestra Senora De Lourdes Limitada",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 168,
@@ -1728,9 +1449,7 @@
       "name": "CASA DE JAIRO",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 169,
@@ -1738,9 +1457,7 @@
       "name": "CSSA",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 170,
@@ -1770,9 +1487,7 @@
       "name": "Local San Luis IEP Sargento Aldea",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 173,
@@ -1780,9 +1495,7 @@
       "name": "Capilla Nuestra Senora Del Carmen",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 174,
@@ -1790,9 +1503,7 @@
       "name": "Sanson King Robert Daniel George",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 175,
@@ -1800,9 +1511,7 @@
       "name": "Iglesia Cristiana Avivamiento Para Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 176,
@@ -1810,9 +1519,7 @@
       "name": "Methodist College Santiago",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 177,
@@ -1820,9 +1527,7 @@
       "name": "IMPCH Chiloé Santiago",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 178,
@@ -1830,9 +1535,7 @@
       "name": "Renacer tu Casa Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 179,
@@ -1840,9 +1543,7 @@
       "name": "Vida Nueva",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 180,
@@ -1850,9 +1551,7 @@
       "name": "Valle De Vida",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 181,
@@ -1860,9 +1559,7 @@
       "name": "Juan de Dios Arellano Gutierrez",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 182,
@@ -1870,9 +1567,7 @@
       "name": "Iglesia Metodista Epicospal",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 183,
@@ -1880,9 +1575,7 @@
       "name": "IMC-Renacer",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 184,
@@ -1890,9 +1583,7 @@
       "name": "Rey De Reyes",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 185,
@@ -1911,9 +1602,7 @@
       "name": "Iglesia Cristiana Expansion de vida",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 187,
@@ -1921,9 +1610,7 @@
       "name": "Ministerio Evangelístico \"La Verdad os Hará Libres\"",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 188,
@@ -1942,9 +1629,7 @@
       "name": "Bossay Salinas Christian A",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 190,
@@ -1952,9 +1637,7 @@
       "name": "Fund Tierra De Esperanza",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 191,
@@ -1974,9 +1657,7 @@
       "name": "Trafi",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 193,
@@ -1984,9 +1665,7 @@
       "name": "Iglesia cristiana",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 194,
@@ -2061,9 +1740,7 @@
       "name": "America Para Cristo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 201,
@@ -2071,9 +1748,7 @@
       "name": "Jesucristo",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 202,
@@ -2081,9 +1756,7 @@
       "name": "Iglesia pentecostal unida",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 203,
@@ -2091,9 +1764,7 @@
       "name": "Iglesia Cruzada De Poder",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 204,
@@ -2101,9 +1772,7 @@
       "name": "Provincial House of the Capuchins of Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 205,
@@ -2111,9 +1780,7 @@
       "name": "Iglesia Cristiana La Roca",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 206,
@@ -2121,9 +1788,7 @@
       "name": "Iglesia Corpus Domini",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 207,
@@ -2131,9 +1796,7 @@
       "name": "Church of Santa Ana",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 208,
@@ -2141,9 +1804,7 @@
       "name": "Evangelica Bautista Church",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 209,
@@ -2151,9 +1812,7 @@
       "name": "Calvary Chapel Bará",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 210,
@@ -2161,9 +1820,7 @@
       "name": "Congregacion Misioneras Catequista de la Sagrada Familia",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 211,
@@ -2171,9 +1828,7 @@
       "name": "Parroquia Nuestra Señora de Andacollo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 212,
@@ -2181,9 +1836,7 @@
       "name": "Cristo Reina",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 213,
@@ -2191,9 +1844,7 @@
       "name": "Precious Blood Church",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 214,
@@ -2201,9 +1852,7 @@
       "name": "Iglesia de Rosas CIEV",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 215,
@@ -2222,9 +1871,7 @@
       "name": "San Jose",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 217,
@@ -2232,9 +1879,7 @@
       "name": "Iglesia Inmaculada Concepción",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 218,
@@ -2242,9 +1887,7 @@
       "name": "Iglesias Patrimoniales",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 219,
@@ -2252,9 +1895,7 @@
       "name": "catedral de santiago Plaza de armas",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 220,
@@ -2262,9 +1903,7 @@
       "name": "Culto Unidos Primera IGLESIA Bautista",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 221,
@@ -2283,9 +1922,7 @@
       "name": "Church of the First Monastery of the Visitation",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 223,
@@ -2304,9 +1941,7 @@
       "name": "IMC Santiago",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 225,
@@ -2314,9 +1949,7 @@
       "name": "Church - Mission Pentecostal Church",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 226,
@@ -2324,9 +1957,7 @@
       "name": "Comunidad Real",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 227,
@@ -2334,9 +1965,7 @@
       "name": "Capilla Jesus Resucitado",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 228,
@@ -2344,9 +1973,7 @@
       "name": "Centro Cristiano Fe Viva",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 229,
@@ -2354,9 +1981,7 @@
       "name": "Roman Godoy Carlos Segundo",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 230,
@@ -2364,9 +1989,7 @@
       "name": "Iglesia Vision San Pablo - Pentecostal",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 231,
@@ -2374,9 +1997,7 @@
       "name": "Gajardo Martinez Luz Victoria",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 232,
@@ -2384,9 +2005,7 @@
       "name": "Riveros L Samuel",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 233,
@@ -2405,9 +2024,7 @@
       "name": "Selman Reyes Juan Jacob",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 235,
@@ -2415,9 +2032,7 @@
       "name": "Comunidad Ctro Comerc.Balmaced",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 236,
@@ -2425,9 +2040,7 @@
       "name": "Parroquia San Saturnino",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 237,
@@ -2435,9 +2048,7 @@
       "name": "Nuestra Señora el Asilo del Carmen",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 238,
@@ -2445,9 +2056,7 @@
       "name": "Primera Iglesia Metodista",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 239,
@@ -2455,9 +2064,7 @@
       "name": "Iglesia de San Saturnino (Santiago de Chile)",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 240,
@@ -2476,9 +2083,7 @@
       "name": "Congregacion Hijas de San Jose Pro Tectoras de la Infancia",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 242,
@@ -2486,9 +2091,7 @@
       "name": "ISA - Iglesia Santiago Apóstol - Iglesia Anglicana Santiago Centro",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 243,
@@ -2496,9 +2099,7 @@
       "name": "Christ Church Fullness of Life (CPV)",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 244,
@@ -2506,9 +2107,7 @@
       "name": "Iglesia pentecostal Dios es Amor Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 245,
@@ -2527,9 +2126,7 @@
       "name": "Templo San Jose",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 247,
@@ -2537,9 +2134,7 @@
       "name": "Iglesia Adventista del séptimo día \"Fe y Esperanza\"",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 248,
@@ -2547,9 +2142,7 @@
       "name": "Iglesia Bautista Vida Nueva",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 249,
@@ -2557,9 +2150,7 @@
       "name": "RCC Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 250,
@@ -2578,9 +2169,7 @@
       "name": "Iglesia Comunidad Gracia",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 252,
@@ -2599,9 +2188,7 @@
       "name": "Iglesia Asamblea Cristiana Echaurren 80",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 254,
@@ -2609,9 +2196,7 @@
       "name": "Templo Evangelico",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 255,
@@ -2630,9 +2215,7 @@
       "name": "Comunidad Catolica Shalom",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 257,
@@ -2640,9 +2223,7 @@
       "name": "Santuario Del Carmelo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 258,
@@ -2650,9 +2231,7 @@
       "name": "Iglesia Comunidad Cristiana",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 259,
@@ -2660,9 +2239,7 @@
       "name": "Iglesia Misión Evangélica Mundial Nueva Vida",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 260,
@@ -2681,9 +2258,7 @@
       "name": "SANTISIMA TRINIDAD",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 262,
@@ -2691,9 +2266,7 @@
       "name": "San Juan De Dios Casa Corame",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 263,
@@ -2701,9 +2274,7 @@
       "name": "Salvation Army",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 264,
@@ -2711,9 +2282,7 @@
       "name": "Centro Evangelistico Familiar",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 265,
@@ -2721,9 +2290,7 @@
       "name": "iglesia voz en el desierto",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 266,
@@ -2764,9 +2331,7 @@
       "name": "Plaza Panamá",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 270,
@@ -2774,9 +2339,7 @@
       "name": "Colegio de Nuestra Senora de Andacollo",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 271,
@@ -2784,9 +2347,7 @@
       "name": "Anderson",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 272,
@@ -2794,9 +2355,7 @@
       "name": "Chamache Pastor Janeth Balvina",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 273,
@@ -2804,9 +2363,7 @@
       "name": "Maristas Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 274,
@@ -2814,9 +2371,7 @@
       "name": "Nueces Para el Amor",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 275,
@@ -2824,9 +2379,7 @@
       "name": "Sede Iglesia Presbiteriana Nacional (IPNA)",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 276,
@@ -2834,9 +2387,7 @@
       "name": "Corp Metodista",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 277,
@@ -2844,9 +2395,7 @@
       "name": "Iglesia Adventista del Séptimo Día - LIBERTAD",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 278,
@@ -2854,9 +2403,7 @@
       "name": "Hostal P Gustavo",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 279,
@@ -2875,9 +2422,7 @@
       "name": "Jehhova Es Mi Pastor",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 281,
@@ -2885,9 +2430,7 @@
       "name": "Corporacion Nuestra Casa",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 282,
@@ -2895,9 +2438,7 @@
       "name": "Sepulveda Faine Christian Fernando",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 283,
@@ -2905,9 +2446,7 @@
       "name": "Corp Iglesia De Los Adventistas Del Septimo Dia",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 284,
@@ -2915,9 +2454,7 @@
       "name": "Parroquia Sagrado Corazón de Jesús",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 285,
@@ -2947,9 +2484,7 @@
       "name": "Caritas Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 288,
@@ -2957,9 +2492,7 @@
       "name": "Iglesia ni Cristo [South America] - Santiago, Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 289,
@@ -2978,9 +2511,7 @@
       "name": "Sociedad de la Ciencia Cristiana de Santiago",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 291,
@@ -2988,9 +2519,7 @@
       "name": "Ministerío Misionero el Avivamiento y las Misericordias de J",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 292,
@@ -2998,9 +2527,7 @@
       "name": "Chapel Barrio Parque O'Higgins",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 293,
@@ -3008,9 +2535,7 @@
       "name": "Santa Lucia",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 294,
@@ -3040,9 +2565,7 @@
       "name": "IGLESIA PENTECOSTAL DEL PODER DE DIOS",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 297,
@@ -3094,9 +2617,7 @@
       "name": "Asociacion Bautista Para el Evangelismo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 302,
@@ -3104,9 +2625,7 @@
       "name": "Kingdom Hall of Jehovah's Witnesses",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 303,
@@ -3114,9 +2633,7 @@
       "name": "IGLESIA CRISTIANA EVANGELICA FUENTE DE SALVACION",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 304,
@@ -3135,9 +2652,7 @@
       "name": "Iglesia Adventista del Séptimo Dia el Montijo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 306,
@@ -3156,10 +2671,7 @@
       "name": "IBN",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified",
-        "invalid_phone_omitted"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified", "invalid_phone_omitted"]
     },
     {
       "row": 308,
@@ -3167,9 +2679,7 @@
       "name": "Cristian Gonzalo Vidal Iglesias",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 309,
@@ -3177,9 +2687,7 @@
       "name": "Futbol me1",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 310,
@@ -3198,9 +2706,7 @@
       "name": "Iglesia Metodista Pentecostal De Chile Santiago Centro",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 312,
@@ -3208,9 +2714,7 @@
       "name": "Santa Elisa",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 313,
@@ -3229,9 +2733,7 @@
       "name": "Iglesia Adventista del Séptimo Día - CONFERENCIA",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 315,
@@ -3261,9 +2763,7 @@
       "name": "Iglesia Sanidad A Las Naciones",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 318,
@@ -3271,9 +2771,7 @@
       "name": "Iglesia Evangelica Nuevo Amanecer",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 319,
@@ -3303,9 +2801,7 @@
       "name": "Local Iep Martínez de Rozas",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 322,
@@ -3313,9 +2809,7 @@
       "name": "Fundacion Esperanza De Vida",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 323,
@@ -3323,9 +2817,7 @@
       "name": "Intergral Vida",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 324,
@@ -3333,9 +2825,7 @@
       "name": "Tierra Latina",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 325,
@@ -3354,9 +2844,7 @@
       "name": "Naranjo Galvez Christian A",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 327,
@@ -3364,9 +2852,7 @@
       "name": "Iglesia Evangelica Metodista Pentecostal Temple Esperanza",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 328,
@@ -3374,9 +2860,7 @@
       "name": "Congregacion Santisimo Redentor",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 329,
@@ -3395,9 +2879,7 @@
       "name": "Sin Muros Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 331,
@@ -3405,9 +2887,7 @@
       "name": "Iglesia San Miguel Arcángel",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 332,
@@ -3415,9 +2895,7 @@
       "name": "Iglesia Nueva Apostólica",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 333,
@@ -3425,9 +2903,7 @@
       "name": "Iglesia del Dulce Nombre de María",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 334,
@@ -3435,9 +2911,7 @@
       "name": "Iglesia de Dios Misiones Mundiales",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 335,
@@ -3457,9 +2931,7 @@
       "name": "Santa Rita",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 337,
@@ -3467,9 +2939,7 @@
       "name": "Cruceiro",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 338,
@@ -3477,9 +2947,7 @@
       "name": "Santa Julia",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 339,
@@ -3498,9 +2966,7 @@
       "name": "Asoc Cristiana De Jovenes De Santiago",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 341,
@@ -3541,9 +3007,7 @@
       "name": "Convencion Evangelica Bautista de Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 345,
@@ -3562,9 +3026,7 @@
       "name": "Iglesia San Francisco de Borja",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 347,
@@ -3572,9 +3034,7 @@
       "name": "Parroquia de la Asunción",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 348,
@@ -3582,9 +3042,7 @@
       "name": "Capilla de la Casa Central de la Universidad Católica",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 349,
@@ -3592,9 +3050,7 @@
       "name": "Iglesia quemada",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 350,
@@ -3602,9 +3058,7 @@
       "name": "Capilla San Lucas",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 351,
@@ -3612,9 +3066,7 @@
       "name": "Fund Cultural Amigos de las Iglesias de Chiloe",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 352,
@@ -3622,9 +3074,7 @@
       "name": "Plaza san francisco",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 353,
@@ -3632,9 +3082,7 @@
       "name": "Primera Iglesia Presbiteriana de Santiago",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 354,
@@ -3642,9 +3090,7 @@
       "name": "Profetas Danilo y Carla Oneto-Ministerio Internacional Sion la Casa del Rey",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 355,
@@ -3652,9 +3098,7 @@
       "name": "Asociacion Cristiana Femenina",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 356,
@@ -3662,9 +3106,7 @@
       "name": "Soldados de la Cruz de Cristo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 357,
@@ -3672,9 +3114,7 @@
       "name": "Santa Elena",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 358,
@@ -3682,9 +3122,7 @@
       "name": "Congregacion Hermanas Dominicas De La Pr",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 359,
@@ -3692,9 +3130,7 @@
       "name": "Salinas Carvajal Carlos",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 360,
@@ -3702,9 +3138,7 @@
       "name": "Fabiano De Andrade Batista",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 361,
@@ -3712,9 +3146,7 @@
       "name": "Ermita del Cerro Santa Lucía",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 362,
@@ -3733,9 +3165,7 @@
       "name": "Fundación Por el Renacer de la Pasión",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 364,
@@ -3743,9 +3173,7 @@
       "name": "Rios De Marimon Hernan Aquiles",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 365,
@@ -3753,9 +3181,7 @@
       "name": "Movimiento de Jóvenes Palestinos",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 366,
@@ -3763,9 +3189,7 @@
       "name": "Farias Villacura Christian Mauricio",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 367,
@@ -3773,9 +3197,7 @@
       "name": "Caraballo Guillen Ceferino De Jesus",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 368,
@@ -3783,9 +3205,7 @@
       "name": "Basilica del Salvador",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 369,
@@ -3793,9 +3213,7 @@
       "name": "Arzobispado de Santiago Parroquia de San",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 370,
@@ -3803,9 +3221,7 @@
       "name": "Casa de la Misericordia",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 371,
@@ -3813,9 +3229,7 @@
       "name": "Pontif.Universidad Catolica de Chile",
       "disposition": "review",
       "reason": "conflicting_category_and_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 372,
@@ -3823,9 +3237,7 @@
       "name": "Alvaro iglesia pacos",
       "disposition": "review",
       "reason": "conflicting_category_and_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 373,
@@ -3833,9 +3245,7 @@
       "name": "Cuaresma de Fraternidad",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 374,
@@ -3843,9 +3253,7 @@
       "name": "Congregacion de Santa Cruz",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 375,
@@ -3853,9 +3261,7 @@
       "name": "Carmen Mariana Barra Rivera",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 376,
@@ -3874,9 +3280,7 @@
       "name": "Arteaga Fuentes Christian E",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 378,
@@ -3884,9 +3288,7 @@
       "name": "Congregacion De Religiosas Adoratrices",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 379,
@@ -3894,9 +3296,7 @@
       "name": "Congregacion Hijas De San Pablo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 380,
@@ -3904,9 +3304,7 @@
       "name": "Espinoza Bautista Eugenia",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 381,
@@ -3914,9 +3312,7 @@
       "name": "Comunidad San Jose",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 382,
@@ -3924,9 +3320,7 @@
       "name": "Dulanto Galilea Jose Pablo",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 383,
@@ -3945,9 +3339,7 @@
       "name": "Grupo Bíblico Universitario de Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 385,
@@ -3955,9 +3347,7 @@
       "name": "Sociedad Pesquera Holando Chilena Limita",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 386,
@@ -3965,9 +3355,7 @@
       "name": "Arzobispado de Santiago Vicaria Para la Educacion",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 387,
@@ -3975,9 +3363,7 @@
       "name": "Palacio La Alhambra",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 388,
@@ -3996,9 +3382,7 @@
       "name": "Encuentro",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 390,
@@ -4017,9 +3401,7 @@
       "name": "MCV chile - Ministerio Cristo Viene",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 392,
@@ -4027,9 +3409,7 @@
       "name": "Corp Comunidad Teologica Evangelica de Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 393,
@@ -4037,9 +3417,7 @@
       "name": "Comunidad Papa Juan Xxiii",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 394,
@@ -4047,9 +3425,7 @@
       "name": "Santiago Centro Seventh-day Adventist Church",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 395,
@@ -4079,9 +3455,7 @@
       "name": "Church of St. Peter in Santiago de Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 398,
@@ -4111,9 +3485,7 @@
       "name": "deerecho canónico",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 401,
@@ -4121,9 +3493,7 @@
       "name": "Provincia San Lorenzo Martir Padres Domi Nicos",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 402,
@@ -4131,9 +3501,7 @@
       "name": "Convento Santo Domingo",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 403,
@@ -4163,9 +3531,7 @@
       "name": "Congregacion del Buen Pastor",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 406,
@@ -4173,9 +3539,7 @@
       "name": "Cia de las Hijas de la Caridad de San Vicente de Paul",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 407,
@@ -4194,9 +3558,7 @@
       "name": "Fund Luz del Mundo Para la Evangelizacion y Cultura Catolica",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 409,
@@ -4237,9 +3599,7 @@
       "name": "Palma Galaz Jaime De Jesus Y Otros",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 413,
@@ -4258,9 +3618,7 @@
       "name": "PA160-Parada 2 / Iglesia San Pedro",
       "disposition": "review",
       "reason": "conflicting_category_and_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 415,
@@ -4268,9 +3626,7 @@
       "name": "Corporacion Metodista Libre De Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 416,
@@ -4278,9 +3634,7 @@
       "name": "Ynquilla Maldonado John E.",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 417,
@@ -4288,9 +3642,7 @@
       "name": "Tomic Valdes Gracia",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 418,
@@ -4309,9 +3661,7 @@
       "name": "Palacio Bruna",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 420,
@@ -4319,9 +3669,7 @@
       "name": "El Sagrario Parish",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 421,
@@ -4329,9 +3677,7 @@
       "name": "Sanctuary of Our Lady of Mount Carmel",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 422,
@@ -4339,9 +3685,7 @@
       "name": "Congregacion Pias Discipulas del Divino",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 423,
@@ -4349,9 +3693,7 @@
       "name": "King's Santiago | Iglesia",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 424,
@@ -4359,9 +3701,7 @@
       "name": "Catequistas CL",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 425,
@@ -4369,9 +3709,7 @@
       "name": "Monumento a las víctimas del incendio de la Iglesia de la Compañía de Jesús",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 426,
@@ -4379,9 +3717,7 @@
       "name": "Christ of May",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 427,
@@ -4389,9 +3725,7 @@
       "name": "El Camino S A",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 428,
@@ -4410,9 +3744,7 @@
       "name": "Corp Iglesia De Dios Voz En El Desie",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 430,
@@ -4420,9 +3752,7 @@
       "name": "Convento de San Francisco (Franciscanos)",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 431,
@@ -4430,9 +3760,7 @@
       "name": "Davis Lecaros Nicholas",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 432,
@@ -4451,9 +3779,7 @@
       "name": "Saint Tropez",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 434,
@@ -4461,9 +3787,7 @@
       "name": "Christian Marcelo Estay Lagos",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 435,
@@ -4471,9 +3795,7 @@
       "name": "Museo de Arte Colonial de San Francisco",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 436,
@@ -4481,9 +3803,7 @@
       "name": "Iglesias Ringeling Y Compania Limitada",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 437,
@@ -4502,9 +3822,7 @@
       "name": "Inversiones Principe de Gales",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 439,
@@ -4512,9 +3830,7 @@
       "name": "Curia Y Martinez Asoc",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 440,
@@ -4522,9 +3838,7 @@
       "name": "Santa Maria Zanartu Jose Luis Pedro",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 441,
@@ -4532,9 +3846,7 @@
       "name": "Guajardo Espinoza Christian Leonardo",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 442,
@@ -4542,9 +3854,7 @@
       "name": "Eben Ezer",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 443,
@@ -4563,9 +3873,7 @@
       "name": "Dios Carrasco Cesar Enrique",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 445,
@@ -4573,9 +3881,7 @@
       "name": "Trigo Chandia Nicolas Samuel",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 446,
@@ -4583,9 +3889,7 @@
       "name": "Ministerio Evangelico Para La Educacion Teologica",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 447,
@@ -4593,9 +3897,7 @@
       "name": "Rebolledo Rioseco Christian Ivan",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 448,
@@ -4603,9 +3905,7 @@
       "name": "Fund Proyecto de Paz Mundial",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 449,
@@ -4613,9 +3913,7 @@
       "name": "Santa Rafaela",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 450,
@@ -4623,9 +3921,7 @@
       "name": "Corales Trivino Christian Gustavo",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 451,
@@ -4633,9 +3929,7 @@
       "name": "Basilica de la Merced",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 452,
@@ -4643,9 +3937,7 @@
       "name": "Congregación Provincia Mercedaria de Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 453,
@@ -4653,9 +3945,7 @@
       "name": "Primera Iglesia de Cristo Cientifico",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 454,
@@ -4674,9 +3964,7 @@
       "name": "Zabala P Karmel",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 456,
@@ -4684,9 +3972,7 @@
       "name": "Idec S.A.",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 457,
@@ -4694,9 +3980,7 @@
       "name": "Ministerios R B C",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 458,
@@ -4715,9 +3999,7 @@
       "name": "Fundacion Iglesia Educa",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 460,
@@ -4725,9 +4007,7 @@
       "name": "Celedon Pardo Christian Andres",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 461,
@@ -4735,9 +4015,7 @@
       "name": "Retamal Contreras Christian A",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 462,
@@ -4756,9 +4034,7 @@
       "name": "Pena Ricart Jesus",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 464,
@@ -4766,9 +4042,7 @@
       "name": "Ministerio Religioso Habitat Para La Humanidad Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 465,
@@ -4776,9 +4050,7 @@
       "name": "Ayuda Deudas",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 466,
@@ -4786,9 +4058,7 @@
       "name": "Franciscanos de Chile - Curia Provincial",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 467,
@@ -4796,9 +4066,7 @@
       "name": "Plásticos Londres",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 468,
@@ -4828,9 +4096,7 @@
       "name": "Moore Pastor Roger",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 471,
@@ -4838,9 +4104,7 @@
       "name": "Iglesia metodista Pentecostal pomaire",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 472,
@@ -4870,9 +4134,7 @@
       "name": "Jardín del Convento San Francisco",
       "disposition": "review",
       "reason": "conflicting_category_and_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 475,
@@ -4880,9 +4142,7 @@
       "name": "Barrio París Londres",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 476,
@@ -4890,9 +4150,7 @@
       "name": "Club de la Unión de Santiago",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 477,
@@ -4922,9 +4180,7 @@
       "name": "Museo de Arte Sagrado",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 480,
@@ -4932,9 +4188,7 @@
       "name": "Archiepiscopal Palace of Santiago de Chile",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 481,
@@ -4942,9 +4196,7 @@
       "name": "Coleman Mariqueo Luz",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 482,
@@ -4952,9 +4204,7 @@
       "name": "Articulos Religiosos",
       "disposition": "excluded",
       "reason": "not_a_community_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 483,
@@ -4984,9 +4234,7 @@
       "name": "Ministerio Evangelistico Pentecostal",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 486,
@@ -4994,9 +4242,7 @@
       "name": "Ccb Electronica Limitada",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 487,
@@ -5004,9 +4250,7 @@
       "name": "Oratorio Mariano Central",
       "disposition": "review",
       "reason": "generic_category_ambiguous_name",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 488,
@@ -5014,9 +4258,7 @@
       "name": "Lighthouse Iglesia",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 489,
@@ -5024,9 +4266,7 @@
       "name": "Congregacion Orden Madre de Dios el Agor A",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 490,
@@ -5034,9 +4274,7 @@
       "name": "Iglesia UNO",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 491,
@@ -5044,9 +4282,7 @@
       "name": "Corp Iglesia Presbiteriana Chile",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 492,
@@ -5054,9 +4290,7 @@
       "name": "Templo Metropolitano",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 493,
@@ -5075,9 +4309,7 @@
       "name": "Parroquia San Gerardo",
       "disposition": "accepted",
       "reason": "explicit_church_category",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 495,
@@ -5085,9 +4317,7 @@
       "name": "FASIC",
       "disposition": "review",
       "reason": "community_type_requires_review",
-      "issues": [
-        "commune_from_source_not_geographically_verified"
-      ]
+      "issues": ["commune_from_source_not_geographically_verified"]
     },
     {
       "row": 496,

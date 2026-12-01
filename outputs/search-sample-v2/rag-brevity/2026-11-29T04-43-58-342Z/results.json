@@ -1,0 +1,248 @@
+{
+  "sourceHash": "ebdc7ade88af370f42ec167886b47ab9264d691ca4949bfd8c2499b3a1849ba9",
+  "serviceHash": "15459381618ff7cd36e96fbef9a06a2a85cda574afcb1b6a72aa89fb1a547edd",
+  "model": {
+    "name": "lfm3:1.7b",
+    "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d"
+  },
+  "policy": "Reevaluación de tres casos de ajuste conocidos sobre recuperación histórica; no revalida visibilidad actual ni utilidad humana.",
+  "expectations": [
+    {
+      "id": "f01",
+      "maxQuoteCharacters": 160,
+      "maxOnePerChurch": true,
+      "literalQuotes": true,
+      "abstentionAllowed": true
+    },
+    {
+      "id": "f02",
+      "maxQuoteCharacters": 160,
+      "maxOnePerChurch": true,
+      "literalQuotes": true,
+      "abstentionAllowed": true
+    },
+    {
+      "id": "f06",
+      "maxQuoteCharacters": 160,
+      "maxOnePerChurch": true,
+      "literalQuotes": true,
+      "abstentionAllowed": true
+    }
+  ],
+  "rows": [
+    {
+      "id": "f01",
+      "query": "Necesito una iglesia en La Florida con retiros; me interesa ayudar a familias necesitadas.",
+      "before": {
+        "status": "unavailable",
+        "code": "LLM_DUPLICATE_CHURCH",
+        "version": "local-rag-extractive-v2",
+        "metrics": {
+          "elapsedMs": 13903,
+          "outputTokens": 180
+        },
+        "provenance": {
+          "version": "local-rag-extractive-v2",
+          "model": "lfm3:1.7b",
+          "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+          "promptHash": "93d84fc43b9a14899cee605ec670d03d12be428d2e671c1ddbf3a7c3bd1a9b62",
+          "schemaHash": "cdf05364e34aedb74620d860c50f5a2019cab9bc23ea1e16026920f65f51d59b"
+        },
+        "diagnostic": {
+          "stage": "evidence_validation",
+          "contextHash": "d1393eaadc7cded6a777fcbea43d7ce940ae41b407d397caebd3d18b75ae9c06",
+          "outputHash": "6bfd726368033beaadcdeec2a06c5ea9fdc6edafde731ca7befaa7d237906485"
+        }
+      },
+      "beforeMs": 13904,
+      "after": {
+        "status": "available",
+        "explanations": [
+          {
+            "churchId": "6ac9b9225017eda79d91466c",
+            "mode": "extractive",
+            "text": "La ficha declara: «Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales».",
+            "references": [
+              {
+                "id": "63c612dbe73283a24403",
+                "alias": "r2",
+                "field": "community.activities",
+                "text": "Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+                "quote": "Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales"
+              }
+            ],
+            "unconfirmed": [
+              "Esta cita no acredita disponibilidad actual, horarios ni que la iglesia responda a todas tus expectativas. Confírmalo con su equipo."
+            ]
+          }
+        ],
+        "provenance": {
+          "version": "local-rag-extractive-v3",
+          "model": "lfm3:1.7b",
+          "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+          "promptHash": "e8d7cc09892a88a535937abc55da4e899c3ef23c9a4c8947210ee277c4985f8b",
+          "schemaHash": "e63ec38adb3d881ae730819c05075804dced2ce5a172134a727f0ea2c51fea1a"
+        },
+        "metrics": {
+          "elapsedMs": 10036,
+          "outputTokens": 70
+        }
+      },
+      "afterMs": 10042
+    },
+    {
+      "id": "f02",
+      "query": "¿Hay alguna congregación en La Florida que organice actividades deportivas?",
+      "before": {
+        "status": "available",
+        "explanations": [
+          {
+            "churchId": "6ac9b9225017eda79d91466c",
+            "mode": "extractive",
+            "text": "La ficha declara: «Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales».",
+            "references": [
+              {
+                "id": "e063570347dec3946f6f",
+                "alias": "r1",
+                "field": "community.activities",
+                "text": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+                "quote": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales"
+              }
+            ],
+            "unconfirmed": [
+              "Esta cita no acredita disponibilidad actual, horarios ni que la iglesia responda a todas tus expectativas. Confírmalo con su equipo."
+            ]
+          }
+        ],
+        "provenance": {
+          "version": "local-rag-extractive-v2",
+          "model": "lfm3:1.7b",
+          "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+          "promptHash": "93d84fc43b9a14899cee605ec670d03d12be428d2e671c1ddbf3a7c3bd1a9b62",
+          "schemaHash": "cdf05364e34aedb74620d860c50f5a2019cab9bc23ea1e16026920f65f51d59b"
+        },
+        "metrics": {
+          "elapsedMs": 8323,
+          "outputTokens": 92
+        }
+      },
+      "beforeMs": 8324,
+      "after": {
+        "status": "unavailable",
+        "code": "LLM_QUOTE_NOT_LITERAL",
+        "version": "local-rag-extractive-v3",
+        "metrics": {
+          "elapsedMs": 5471,
+          "outputTokens": 43
+        },
+        "provenance": {
+          "version": "local-rag-extractive-v3",
+          "model": "lfm3:1.7b",
+          "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+          "promptHash": "e8d7cc09892a88a535937abc55da4e899c3ef23c9a4c8947210ee277c4985f8b",
+          "schemaHash": "e63ec38adb3d881ae730819c05075804dced2ce5a172134a727f0ea2c51fea1a"
+        },
+        "diagnostic": {
+          "stage": "evidence_validation",
+          "contextHash": "b887364d92b6486fd36785c006187e7df8e788505f1f8d65ad7736d31c9e0b70",
+          "outputHash": "8e77595a7421978f480d1dcd1d6728c9bb1edee79b9af7dbdb26112b42e01dd9"
+        }
+      },
+      "afterMs": 5473
+    },
+    {
+      "id": "f06",
+      "query": "Me gustaría practicar deportes.",
+      "before": {
+        "status": "unavailable",
+        "code": "LLM_DUPLICATE_CHURCH",
+        "version": "local-rag-extractive-v2",
+        "metrics": {
+          "elapsedMs": 8347,
+          "outputTokens": 85
+        },
+        "provenance": {
+          "version": "local-rag-extractive-v2",
+          "model": "lfm3:1.7b",
+          "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+          "promptHash": "93d84fc43b9a14899cee605ec670d03d12be428d2e671c1ddbf3a7c3bd1a9b62",
+          "schemaHash": "cdf05364e34aedb74620d860c50f5a2019cab9bc23ea1e16026920f65f51d59b"
+        },
+        "diagnostic": {
+          "stage": "evidence_validation",
+          "contextHash": "d5dc7fb39d2eb306f8ac1ccd57c5bab50a2fa70dd0c522a7bdccc9da24fe4afb",
+          "outputHash": "451aca7a519d4c6fa765e1c3dc9bde420add7a2dcb3239f837c371f9425c6e41"
+        }
+      },
+      "beforeMs": 8349,
+      "after": {
+        "status": "available",
+        "explanations": [
+          {
+            "churchId": "15c22edbae05e5f8feba94bf",
+            "mode": "extractive",
+            "text": "La ficha declara: «Deportes, Jóvenes, Consejería, Familias».",
+            "references": [
+              {
+                "id": "1d17064ab0a5f0f212cf",
+                "alias": "r1",
+                "field": "community.ministries",
+                "text": "Deportes, Jóvenes, Consejería, Familias",
+                "quote": "Deportes, Jóvenes, Consejería, Familias"
+              }
+            ],
+            "unconfirmed": [
+              "Esta cita no acredita disponibilidad actual, horarios ni que la iglesia responda a todas tus expectativas. Confírmalo con su equipo."
+            ]
+          },
+          {
+            "churchId": "54eaade8ff61c196a91f9f1e",
+            "mode": "extractive",
+            "text": "La ficha declara: «Actividades: Actividades deportivas, Retiros, Campamentos».",
+            "references": [
+              {
+                "id": "99e788736ffa07c8e708",
+                "alias": "r4",
+                "field": "community.activities",
+                "text": "Actividades: Actividades deportivas, Retiros, Campamentos",
+                "quote": "Actividades: Actividades deportivas, Retiros, Campamentos"
+              }
+            ],
+            "unconfirmed": [
+              "Esta cita no acredita disponibilidad actual, horarios ni que la iglesia responda a todas tus expectativas. Confírmalo con su equipo."
+            ]
+          },
+          {
+            "churchId": "186c21a71a29a8fa20363ab9",
+            "mode": "extractive",
+            "text": "La ficha declara: «Actividades: Ayuda social, Actividades deportivas, Campamentos».",
+            "references": [
+              {
+                "id": "8a133de82f2a5cee3957",
+                "alias": "r6",
+                "field": "community.activities",
+                "text": "Actividades: Ayuda social, Actividades deportivas, Campamentos",
+                "quote": "Actividades: Ayuda social, Actividades deportivas, Campamentos"
+              }
+            ],
+            "unconfirmed": [
+              "Esta cita no acredita disponibilidad actual, horarios ni que la iglesia responda a todas tus expectativas. Confírmalo con su equipo."
+            ]
+          }
+        ],
+        "provenance": {
+          "version": "local-rag-extractive-v3",
+          "model": "lfm3:1.7b",
+          "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+          "promptHash": "e8d7cc09892a88a535937abc55da4e899c3ef23c9a4c8947210ee277c4985f8b",
+          "schemaHash": "a51cd2143bd4bb8988894979e641a388700252b1774303b2be1944920d621766"
+        },
+        "metrics": {
+          "elapsedMs": 10848,
+          "outputTokens": 121
+        }
+      },
+      "afterMs": 10853
+    }
+  ]
+}

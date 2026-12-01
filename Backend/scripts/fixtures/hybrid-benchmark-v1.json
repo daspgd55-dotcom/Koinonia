@@ -58,10 +58,7 @@
       "criteria": [
         {
           "field": "location.commune",
-          "value": [
-            "Renca",
-            "Quilicura"
-          ],
+          "value": ["Renca", "Quilicura"],
           "polarity": "include"
         },
         {
@@ -85,10 +82,7 @@
       "criteria": [
         {
           "field": "location.commune",
-          "value": [
-            "Renca",
-            "Quilicura"
-          ],
+          "value": ["Renca", "Quilicura"],
           "polarity": "include"
         },
         {
@@ -366,10 +360,7 @@
       "criteria": [
         {
           "field": "location.commune",
-          "value": [
-            "La Florida",
-            "Santiago"
-          ],
+          "value": ["La Florida", "Santiago"],
           "polarity": "include"
         },
         {
@@ -393,10 +384,7 @@
       "criteria": [
         {
           "field": "location.commune",
-          "value": [
-            "La Florida",
-            "Santiago"
-          ],
+          "value": ["La Florida", "Santiago"],
           "polarity": "include"
         },
         {

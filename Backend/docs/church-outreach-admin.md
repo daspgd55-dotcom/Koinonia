@@ -26,26 +26,31 @@ Consulta de ciclos vigentes relacionados por misma iglesia **o** mismo correo, c
 
 Prefijo `/api/church-outreach-invitations`; todos los endpoints requieren admin global y no-store.
 
-| Endpoint | Función |
-| --- | --- |
+| Endpoint                                   | Función                                                                                                     |
+| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------- |
 | GET `/inbox?q=&stage=all&delivery=&page=1` | Bandeja, contadores y total. Omitir delivery vacío. stage: all/contact/waiting/proposals/activation/closed. |
-| GET `/churches?q=&page=1` | Selector de 20 iglesias; sin filtrar por publicación/actividad. |
-| GET `/related?churchId=…&email=…` | email opcional; ciclos vigentes relacionados. |
-| GET `/:id` | Invitación, disponibilidad, contexto institucional y equipo actual. |
-| POST `/:id/review` | Revisión con If-Match e Idempotency-Key UUID obligatorios. |
+| GET `/churches?q=&page=1`                  | Selector de 20 iglesias; sin filtrar por publicación/actividad.                                             |
+| GET `/related?churchId=…&email=…`          | email opcional; ciclos vigentes relacionados.                                                               |
+| GET `/:id`                                 | Invitación, disponibilidad, contexto institucional y equipo actual.                                         |
+| POST `/:id/review`                         | Revisión con If-Match e Idempotency-Key UUID obligatorios.                                                  |
 
 Revisión:
 
 ```json
-{"action":"clarify","reason":"Motivo interno","message":"Aclaración destinada al contacto"}
+{ "action": "clarify", "reason": "Motivo interno", "message": "Aclaración destinada al contacto" }
 ```
 
 ```json
-{"action":"people","reason":"Antecedentes revisados","targetFingerprint":"huella del contexto revisado","people":[{"email":"persona@example.org","state":"approved","subrole":"editor"}]}
+{
+  "action": "people",
+  "reason": "Antecedentes revisados",
+  "targetFingerprint": "huella del contexto revisado",
+  "people": [{ "email": "persona@example.org", "state": "approved", "subrole": "editor" }]
+}
 ```
 
 ```json
-{"action":"reject","reason":"Motivo de rechazo"}
+{ "action": "reject", "reason": "Motivo de rechazo" }
 ```
 
 people admite 1–20 decisiones únicas sobre correos ya propuestos; state approved/rejected y subrole administrator/editor/moderator/welcome. No permite introducir correos nuevos ni usuarios desde una revisión. Si todas las personas terminan rechazadas, el ciclo se cierra con el motivo de revisión. Cada decisión conserva función propuesta y guarda función aprobada separada, motivo, fecha y actor. No prueba control del buzón ni autoridad.

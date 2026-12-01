@@ -1,0 +1,68 @@
+[
+  [
+    "ajuste",
+    "Actividades deportivas",
+    "participar en deportes",
+    "participar en deportes con otras personas",
+    true
+  ],
+  ["ajuste", "Voluntariado", "voluntariado", "voluntariado para adultos mayores", false],
+  [
+    "ajuste",
+    "Cursos / institutos",
+    "participar en cursos",
+    "participar en cursos con otras personas",
+    true
+  ],
+  [
+    "ajuste",
+    "Reuniones de Alabanza",
+    "participar en reuniones de alabanza",
+    "participar en reuniones de alabanza los domingos",
+    false
+  ],
+  [
+    "ajuste",
+    "Actividades deportivas",
+    "practicar deportes",
+    "taller de reparación de bicicletas",
+    false
+  ],
+  [
+    "reserva",
+    "Voluntariado",
+    "participar en voluntariado",
+    "participar en voluntariado junto a otras personas",
+    true
+  ],
+  [
+    "reserva",
+    "Reuniones de Alabanza",
+    "reuniones de alabanza",
+    "reuniones de alabanza con otras personas",
+    true
+  ],
+  ["reserva", "Cursos / institutos", "cursos", "cursos de música para niños", false],
+  [
+    "reserva",
+    "Actividades deportivas",
+    "deportes",
+    "deportes adaptados para silla de ruedas",
+    false
+  ],
+  [
+    "reserva",
+    "Retiros",
+    "participar en retiros",
+    "participar en retiros con otras personas los sábados",
+    false
+  ],
+  [
+    "reserva",
+    "Voluntariado",
+    "voluntariado",
+    "voluntariado con otras personas desempleadas",
+    false
+  ],
+  ["reserva", "Cursos / institutos", "cursos", "cursos para reparar bicicletas", false]
+]

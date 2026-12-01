@@ -4,17 +4,17 @@ El piloto mantiene SECURITY_CLEANUP_MODE=off. No se agregó un scheduler ni se e
 
 ## Retenciones del servidor
 
-| Variable | Predeterminado | Desde cuándo / alcance |
-| --- | --- | --- |
-| SECURITY_TOKEN_RETENTION_HOURS | 24 h | Después de vencer verificación, invitación o recuperación; retira solo hash |
-| SECURITY_CHALLENGE_RETENTION_MINUTES | 60 min | Después de vencer inscripción/desafío MFA; preserva factor activo y recuperación |
-| SECURITY_COUNTER_RETENTION_HOURS | 1 h | Después de terminar ventana del contador tradicional o de riesgo |
-| SECURITY_CAPTCHA_RETENTION_HOURS | 24 h | Después de vencer el registro de uso; conserva ventana antirreutilización |
-| SECURITY_MAIL_RETENTION_DAYS | 7 días | Después de terminar trabajo; mínimo 2 días, superior a ventana de idempotencia del proveedor |
-| SECURITY_EVENT_RETENTION_DAYS | 7 días | Desde recepción del webhook; mínimo 7 días para deduplicación |
-| SECURITY_AUDIT_RETENTION_DAYS | 90 días | Auditoría de ejecución de mantenimiento; mínimo 30 días |
-| SECURITY_MAINTENANCE_BATCH_SIZE | 100 | Máximo 500 documentos por lote |
-| SECURITY_MAINTENANCE_MAX_BATCHES | 20 | Máximo 100 lotes por ejecución |
+| Variable                             | Predeterminado | Desde cuándo / alcance                                                                       |
+| ------------------------------------ | -------------- | -------------------------------------------------------------------------------------------- |
+| SECURITY_TOKEN_RETENTION_HOURS       | 24 h           | Después de vencer verificación, invitación o recuperación; retira solo hash                  |
+| SECURITY_CHALLENGE_RETENTION_MINUTES | 60 min         | Después de vencer inscripción/desafío MFA; preserva factor activo y recuperación             |
+| SECURITY_COUNTER_RETENTION_HOURS     | 1 h            | Después de terminar ventana del contador tradicional o de riesgo                             |
+| SECURITY_CAPTCHA_RETENTION_HOURS     | 24 h           | Después de vencer el registro de uso; conserva ventana antirreutilización                    |
+| SECURITY_MAIL_RETENTION_DAYS         | 7 días         | Después de terminar trabajo; mínimo 2 días, superior a ventana de idempotencia del proveedor |
+| SECURITY_EVENT_RETENTION_DAYS        | 7 días         | Desde recepción del webhook; mínimo 7 días para deduplicación                                |
+| SECURITY_AUDIT_RETENTION_DAYS        | 90 días        | Auditoría de ejecución de mantenimiento; mínimo 30 días                                      |
+| SECURITY_MAINTENANCE_BATCH_SIZE      | 100            | Máximo 500 documentos por lote                                                               |
+| SECURITY_MAINTENANCE_MAX_BATCHES     | 20             | Máximo 100 lotes por ejecución                                                               |
 
 Los rangos completos se validan en src/config/retention.js. Son retenciones mínimas, no plazos exactos de eliminación. Vencimiento lógico y purga física son independientes: las rutas de consumo, MFA, CAPTCHA y worker comprueban vigencia antes de aceptar/entregar. Un TTL retrasado nunca convierte un token vencido en válido.
 
@@ -36,12 +36,12 @@ Todas las cuentas están protegidas, independientemente de correo verificado, ro
 
 Panel Administración → Seguridad: simulación e invitaciones, exclusivo de admin.
 
-| Ruta API | Contrato |
-| --- | --- |
-| POST /api/security/maintenance/simulate | Cuerpo vacío estricto; 5/h por admin; conteos/motivos, sin aplicar |
-| GET /api/security/maintenance | Últimas 20 auditorías sin secretos |
-| GET /api/security/invitations?page=1 | 20 pendientes por página: nombre, rol, estado, vencimiento, conteo de asignaciones; sin correo/token |
-| POST /api/security/invitations/:id | action=resend o revoke; solo invitaciones de representante; cuotas/cooldown y auditoría |
+| Ruta API                                | Contrato                                                                                             |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| POST /api/security/maintenance/simulate | Cuerpo vacío estricto; 5/h por admin; conteos/motivos, sin aplicar                                   |
+| GET /api/security/maintenance           | Últimas 20 auditorías sin secretos                                                                   |
+| GET /api/security/invitations?page=1    | 20 pendientes por página: nombre, rol, estado, vencimiento, conteo de asignaciones; sin correo/token |
+| POST /api/security/invitations/:id      | action=resend o revoke; solo invitaciones de representante; cuotas/cooldown y auditoría              |
 
 Reenviar sustituye el token anterior y usa transporte configurado. Revocar elimina su hash, incrementa sessionVersion y mantiene invitationPending, cuenta y asignaciones. La revocación no puede deshacerse con el reenvío público. No hay reactivación de invitaciones revocadas en esta versión; requiere una política futura explícita. Auditoría embebida de invitación: máximo 50 acciones, conservadas mientras exista la cuenta; no guarda secretos. Auditoría de reintentos de correo: retención del trabajo, máximo 20 acciones. El panel de invitaciones muestra información nominativa mínima solo a administradores.
 

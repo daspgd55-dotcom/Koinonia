@@ -32,11 +32,11 @@ La primera ejecución con JSON libre produjo cero propuestas utilizables en 12 c
 
 ## Resultados finales del 18/11/2026
 
-| Método | Casos correctos según expectativas | Propuestas que pasaron contrato |
-| --- | ---: | ---: |
-| Reglas actuales | 9/12 | No aplica |
-| Qwen JSON libre | 0/12 | 0/12 |
-| Qwen JSON Schema | 0/12 | 2/12 |
+| Método           | Casos correctos según expectativas | Propuestas que pasaron contrato |
+| ---------------- | ---------------------------------: | ------------------------------: |
+| Reglas actuales  |                               9/12 |                       No aplica |
+| Qwen JSON libre  |                               0/12 |                            0/12 |
+| Qwen JSON Schema |                               0/12 |                            2/12 |
 
 En la segunda ejecución el digest permaneció estable. Tiempo por consulta: 2,763–22,358 segundos, media 7,396 segundos; medición de este equipo y muestra, no benchmark general. No hubo ganancias frente a reglas en este contrato y configuración. «0 correctas» significa cero propuestas completas aceptadas que satisfacen las expectativas: no significa que todos los campos o todas las ideas de cada respuesta sean incorrectos.
 

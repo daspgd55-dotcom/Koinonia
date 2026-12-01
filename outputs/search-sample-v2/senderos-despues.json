@@ -1,0 +1,352 @@
+[
+  {
+    "query": "Que esté en Providencia",
+    "expected": "Providencia",
+    "status": "results",
+    "pass": true,
+    "explanation": "La iglesia está en Providencia."
+  },
+  {
+    "query": "Una iglesia evangélica en Providencia",
+    "expected": "Evangélica",
+    "status": "results",
+    "pass": true,
+    "explanation": "Su denominación es Evangélica. La iglesia está en Providencia."
+  },
+  {
+    "query": "Quiero una comunidad de rama protestante",
+    "expected": "Protestante",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Protestante»."
+  },
+  {
+    "query": "Una iglesia donde hablen español en Providencia",
+    "expected": "Español",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Español». La iglesia está en Providencia."
+  },
+  {
+    "query": "Busco una iglesia que crea en la autoridad de las Escrituras",
+    "expected": "Autoridad de las Escrituras",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Autoridad de las Escrituras»."
+  },
+  {
+    "query": "Una iglesia con bautismo de creyentes",
+    "expected": "Bautismo de creyentes",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Bautismo de creyentes»."
+  },
+  {
+    "query": "Que practiquen la Santa Cena",
+    "expected": "Santa Cena",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Santa Cena»."
+  },
+  {
+    "query": "Iglesia en Providencia con predicación",
+    "expected": "Predicación",
+    "status": "results",
+    "pass": true,
+    "explanation": "La iglesia está en Providencia. La ficha declara «Predicación»."
+  },
+  {
+    "query": "Quiero una iglesia con culto contemporáneo",
+    "expected": "Culto contemporáneo",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Culto contemporáneo»."
+  },
+  {
+    "query": "Que practique la evangelización",
+    "expected": "Evangelización",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Evangelización»."
+  },
+  {
+    "query": "Busco una iglesia con ministerio de misiones",
+    "expected": "Misiones",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Misiones»."
+  },
+  {
+    "query": "Que tenga formación bíblica en Providencia",
+    "expected": "Formación bíblica",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Formación bíblica». La iglesia está en Providencia."
+  },
+  {
+    "query": "Una comunidad que practique el diezmo",
+    "expected": "Diezmo",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Diezmo»."
+  },
+  {
+    "query": "Una iglesia que afirme Sola Scriptura",
+    "expected": "Sola Scriptura",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Sola Scriptura»."
+  },
+  {
+    "query": "Iglesia que crea en los dones espirituales",
+    "expected": "Dones espirituales",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Dones espirituales»."
+  },
+  {
+    "query": "Que crean en la Trinidad",
+    "expected": "Santa Trinidad",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Santa Trinidad»."
+  },
+  {
+    "query": "Iglesia con estilo musical himnodia clásica",
+    "expected": "Himnodia Clásica",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Himnodia Clásica»."
+  },
+  {
+    "query": "Una iglesia con estilo moderado",
+    "expected": "Estilo Moderado",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Estilo Moderado»."
+  },
+  {
+    "query": "Que tenga ministerio de adultos mayores",
+    "expected": "Adultos mayores",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Adultos mayores»."
+  },
+  {
+    "query": "Una iglesia con ministerio de matrimonios en Providencia",
+    "expected": "Matrimonios",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Matrimonios». La iglesia está en Providencia."
+  },
+  {
+    "query": "Una comunidad con ministerio de familias",
+    "expected": "Familias",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Familias»."
+  },
+  {
+    "query": "Que tengan ministerio de jóvenes",
+    "expected": "Jóvenes",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Jóvenes»."
+  },
+  {
+    "query": "Busco comunidad con ministerio de niños",
+    "expected": "Niños",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Niños»."
+  },
+  {
+    "query": "Que evangelicen",
+    "expected": "Evangelismo",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Evangelismo»."
+  },
+  {
+    "query": "Que tenga ministerio de acción social",
+    "expected": "Acción social",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Acción social»."
+  },
+  {
+    "query": "Una iglesia con ministerio de ayuda comunitaria",
+    "expected": "Ayuda comunitaria",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Ayuda comunitaria»."
+  },
+  {
+    "query": "Busco una iglesia evangélica con ministerio de consejería",
+    "expected": "Consejería",
+    "status": "results",
+    "pass": true,
+    "explanation": "Su denominación es Evangélica. La ficha declara «Consejería»."
+  },
+  {
+    "query": "Iglesia que tenga ministerio de oración",
+    "expected": "Oración",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Oración»."
+  },
+  {
+    "query": "Que organicen reuniones de alabanza",
+    "expected": "Reuniones de Alabanza",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Reuniones de Alabanza»."
+  },
+  {
+    "query": "Iglesia donde hagan campamentos",
+    "expected": "Campamentos",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Campamentos»."
+  },
+  {
+    "query": "Que organice retiros",
+    "expected": "Retiros",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Retiros»."
+  },
+  {
+    "query": "¿Hay alguna iglesia en Providencia con voluntariado?",
+    "expected": "Voluntariado",
+    "status": "results",
+    "pass": true,
+    "explanation": "La iglesia está en Providencia. La ficha declara «Voluntariado»."
+  },
+  {
+    "query": "Que hagan ayuda social",
+    "expected": "Ayuda social",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Ayuda social»."
+  },
+  {
+    "query": "Que ofrezcan cursos",
+    "expected": "Cursos / institutos",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Cursos / institutos»."
+  },
+  {
+    "query": "Que organice eventos familiares",
+    "expected": "Eventos familiares",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Eventos familiares»."
+  },
+  {
+    "query": "Que hagan deportes en Providencia",
+    "expected": "Actividades deportivas",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Actividades deportivas». La iglesia está en Providencia."
+  },
+  {
+    "query": "Una iglesia con confraternidades",
+    "expected": "Confraternidades",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Confraternidades»."
+  },
+  {
+    "query": "Que realicen bautismos",
+    "expected": "Bautismos",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Bautismos»."
+  },
+  {
+    "query": "Una comunidad con culto principal",
+    "expected": "Culto principal",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Culto principal»."
+  },
+  {
+    "query": "Busco una iglesia con estudio bíblico",
+    "expected": "Estudio bíblico",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Estudio bíblico»."
+  },
+  {
+    "query": "Que tenga reunión de oración",
+    "expected": "Reunión de oración",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Reunión de oración»."
+  },
+  {
+    "query": "Una iglesia con reunión de jóvenes en Providencia",
+    "expected": "Reunión de jóvenes",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Reunión de jóvenes». La iglesia está en Providencia."
+  },
+  {
+    "query": "Que tenga escuela dominical",
+    "expected": "Escuela dominical",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Escuela dominical»."
+  },
+  {
+    "query": "Una iglesia con células",
+    "expected": "Grupo pequeño / célula",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Grupo pequeño / célula»."
+  },
+  {
+    "query": "Iglesia en Providencia con estacionamiento",
+    "expected": "estacionamiento",
+    "status": "results",
+    "pass": true,
+    "explanation": "La iglesia está en Providencia. La ficha indica que dispone de estacionamiento."
+  },
+  {
+    "query": "Una iglesia con rampa y baño accesible",
+    "expected": "rampa",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha indica que dispone de rampa. La ficha indica que dispone de baño accesible."
+  },
+  {
+    "query": "Que tenga apoyo en lengua de señas",
+    "expected": "apoyo en lengua de señas",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha indica que dispone de apoyo en lengua de señas."
+  },
+  {
+    "query": "Que tenga un grupo llamado Senderos Joven",
+    "expected": "Senderos Joven",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Senderos Joven»."
+  },
+  {
+    "query": "Busco una iglesia con comunidad vinculada Mujeres en Camino",
+    "expected": "Mujeres en Camino",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Mujeres en Camino»."
+  },
+  {
+    "query": "Que tenga un grupo llamado Hogares que Acompañan",
+    "expected": "Hogares que Acompañan",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Hogares que Acompañan»."
+  }
+]

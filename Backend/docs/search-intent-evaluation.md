@@ -54,13 +54,13 @@ El llamador debe proporcionar fichas actuales y candidatos previamente autorizad
 
 `node Backend/scripts/evaluate-search-intents.cjs`, código 0. Sin red, MongoDB, Ollama, compilación ni cambios externos.
 
-| Categoría | Casos | Resultado del intérprete anterior |
-| --- | ---: | --- |
-| Requisitos | 15 | 11 exactos; 4 abstenciones |
-| Requieren aclaración | 8 | 8 abstenciones |
-| Descriptivas | 8 | 8 sin resolver; no extrae intereses |
-| Mixtas | 8 | 8 sin resolver; no separa canales |
-| Ajena al dominio | 1 | Se abstiene, pero no identifica expresamente que sea ajena |
+| Categoría            | Casos | Resultado del intérprete anterior                          |
+| -------------------- | ----: | ---------------------------------------------------------- |
+| Requisitos           |    15 | 11 exactos; 4 abstenciones                                 |
+| Requieren aclaración |     8 | 8 abstenciones                                             |
+| Descriptivas         |     8 | 8 sin resolver; no extrae intereses                        |
+| Mixtas               |     8 | 8 sin resolver; no separa canales                          |
+| Ajena al dominio     |     1 | Se abstiene, pero no identifica expresamente que sea ajena |
 
 No se observaron extracciones incompatibles con las expectativas en este conjunto. Esto no demuestra ausencia de errores fuera de la muestra. No se ofrece una cifra global de precisión que cuente las abstenciones descriptivas como aciertos. Los cuatro requisitos no resueltos son una pregunta «¿Hay iglesias…?», el error «iglecia», «Quisiera una congregación…» y el sinónimo «baño adaptado». No se ajustaron esas reglas tras observarlos.
 

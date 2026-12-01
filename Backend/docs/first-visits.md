@@ -23,16 +23,16 @@ Mis visitas está en Mi perfil y en su desplegable. Administración > Visitas of
 
 ## API (Bearer en todas salvo opciones)
 
-| Método y ruta | Función |
-| --- | --- |
-| GET `/api/churches/:id/visit-options` | Comunidad pública; `{enabled, version, timezone, data:[{optionKey, meeting, day, time, startsAt, endsAt, address, timezone}]}`. |
-| POST `/api/churches/:id/visits` | `{optionKey, startsAt, version, message?, requestReply?}`. 201; 409 si está deshabilitado, cambió horario/versión o duplicado. Límite: 15 intentos por usuario/hora. |
-| GET `/api/visits/mine` | Propios; `view=upcoming|history`, `churchId?`, `page`, `limit` (máx. 50). |
-| GET `/api/visits/manage` | Mismos filtros, solo comunidades autorizadas; no expone attendance ni correo. |
-| PATCH `/api/visits/:id` | `{action:'cancel', version}` o `{action:'attendance', attendance:'attended'|'missed'|'dismissed', version}`. |
-| PATCH `/api/visits/:id/manage` | `{action:'read'|'receive'|'change', version, message?}`. `change` exige mensaje de 5–1000 caracteres, cancela y notifica. `receive` admite respuesta personalizada. |
-| GET `/api/notifications` | Paginadas, `{data, unread, pagination}`; read individual, tipo, texto, iglesia, fecha, visitId, audiencia e indicador history para abrir la sección correcta. |
-| PATCH `/api/notifications/:id/read` | Marca como leída solo para el usuario autorizado actual. Idempotente. |
+| Método y ruta                         | Función                                                                                                                                                              |
+| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| GET `/api/churches/:id/visit-options` | Comunidad pública; `{enabled, version, timezone, data:[{optionKey, meeting, day, time, startsAt, endsAt, address, timezone}]}`.                                      |
+| POST `/api/churches/:id/visits`       | `{optionKey, startsAt, version, message?, requestReply?}`. 201; 409 si está deshabilitado, cambió horario/versión o duplicado. Límite: 15 intentos por usuario/hora. |
+| GET `/api/visits/mine`                | Propios; `view=upcoming                                                                                                                                              | history`, `churchId?`, `page`, `limit` (máx. 50). |
+| GET `/api/visits/manage`              | Mismos filtros, solo comunidades autorizadas; no expone attendance ni correo.                                                                                        |
+| PATCH `/api/visits/:id`               | `{action:'cancel', version}` o `{action:'attendance', attendance:'attended'                                                                                          | 'missed'                                          | 'dismissed', version}`.                                                                                                                 |
+| PATCH `/api/visits/:id/manage`        | `{action:'read'                                                                                                                                                      | 'receive'                                         | 'change', version, message?}`. `change`exige mensaje de 5–1000 caracteres, cancela y notifica.`receive` admite respuesta personalizada. |
+| GET `/api/notifications`              | Paginadas, `{data, unread, pagination}`; read individual, tipo, texto, iglesia, fecha, visitId, audiencia e indicador history para abrir la sección correcta.        |
+| PATCH `/api/notifications/:id/read`   | Marca como leída solo para el usuario autorizado actual. Idempotente.                                                                                                |
 
 Los listados devuelven `pagination.total`. Los avisos devuelven `version` para concurrencia optimista; un conflicto exige recargar. Las notificaciones de recepción y cambio son respuestas dentro de la app, no mensajería general.
 
@@ -55,7 +55,6 @@ No hay borrado automático de historial en esta versión. No se ha incorporado a
 
 Automatizado, sin producción: `cd Backend; npm test` incluye `test/visits.test.js`; `cd Frontend; npm run test:visits` usa navegador y MongoDB temporales. Cubren activación desde UI, login conservando selección, confirmación, cancelación, historial, seguimiento, aislamiento, cambios de año/semana y móvil. `npm run build` verifica compilación.
 
-
 ## Mejoras de visitas y reuniones
 
 - Cada reunión admite `frequency`: `weekly`, `fortnightly`, `monthly`, `occasional`, y `visitsEnabled` booleano. Son opcionales para conservar fichas existentes. Sin frecuencia explícita se interpreta la nota como antes; sin visitsEnabled se permite. Solo reuniones semanales presenciales/híbridas habilitadas generan opciones.
@@ -69,8 +68,8 @@ Automatizado, sin producción: `cd Backend; npm test` incluye `test/visits.test.
 
 Prueba adicional: crea dos horarios, confirma recepción y cambia la reunión desde Mis visitas. Verifica mensaje conservado, historial anterior, recepción pendiente y notificación del cambio. Prueba filtro Sin confirmar, Recepción confirmada y Próximos 7 días. En móvil revisa campana, cierre con Escape y ausencia de desplazamiento horizontal.
 
-
 ### Lectura compartida de avisos
+
 Abrir una notificación desde la campana o su enlace en Notificaciones marca el evento como leído antes de navegar. El contador se actualiza inmediatamente en esa sesión.
 Marcar leído, confirmar recepción o informar cambio desde administración acusa lectura de los eventos del equipo existentes. Leer no confirma recepción: el filtro Sin confirmar sigue reflejando ese estado independiente.
 Los representantes actualmente asignados y administradores comparten el estado de lectura de cada evento de comunidad. La identidad de quien lo leyó queda en readBy como auditoría; no es una lista de destinatarios. Los eventos privados del visitante mantienen su lectura individual.
@@ -81,13 +80,19 @@ Bandeja de visitas y contador se refrescan cada 15 segundos mientras se usan, y 
 
 `GET /api/notifications?unreadOnly=true&limit=5` devuelve únicamente notificaciones sin leer, filtradas antes de paginar, incluyendo visitas, eventos y colaboraciones. `pagination.total` corresponde a ese filtro; `unread` mantiene el total pendiente. `unreadOnly` acepta `true` o `false`; por defecto es `false` y conserva el historial. Se mantienen las reglas de autorización y lectura compartida del equipo. La campana usa el filtro; «Ver todas las notificaciones» abre la lista completa.
 
-
 ## Configuración privada del equipo y correo (2026-10-23)
 
 La ficha editable conserva la bienvenida pública y separa **Configuración privada de avisos**. `visitSettings` se acepta en creación/actualización de iglesia y se excluye completamente de sus respuestas públicas:
 
 ```json
-{"visitSettings":{"accessMode":"selected","representativeIds":["ID_ASIGNADO"],"emailEnabled":false,"emailRecipients":["bienvenida@example.org"]}}
+{
+  "visitSettings": {
+    "accessMode": "selected",
+    "representativeIds": ["ID_ASIGNADO"],
+    "emailEnabled": false,
+    "emailRecipients": ["bienvenida@example.org"]
+  }
+}
 ```
 
 - `all` es el valor predeterminado compatible con iglesias existentes. `selected` restringe Visitas a representantes seleccionados que sigan asignados y activos; lista vacía deja acceso solo al administrador. La configuración no altera permisos de edición de iglesias ni de colaboraciones. Los editores autorizados de la iglesia pueden ajustar su equipo.
@@ -98,6 +103,7 @@ La ficha editable conserva la bienvenida pública y separa **Configuración priv
 - Si está activada la cola existente, el outbox cifrado se guarda atómicamente dentro de Visit. El worker reconcilia outboxes de User y Visit, con deduplicación, vencimiento y reintentos existentes. Un worker suspendido no entrega hasta reanudarse; no hay fallback directo. Cambiar destinatarios o desactivar correos no revoca trabajos previamente encolados. Consultar la documentación de cola para sus claves y activación; no hace falta otra API key.
 
 ### Comprobación aislada
+
 `node --test Backend/test/visits.test.js Backend/test/linked-communities.test.js Backend/test/mail-queue.test.js Backend/test/event-collaboration.test.js`
 
 `node Frontend/test/visits.cjs` verifica recepción, notificaciones, lectura, cambios de reunión, cancelación, historial y privacidad. Las pruebas de correo usan adaptadores simulados; no envían correos reales. Para revisión manual, elegir un equipo parcial, enviar un aviso con otro usuario y verificar que el representante excluido no puede consultarlo ni recibe notificación; el admin conserva acceso.

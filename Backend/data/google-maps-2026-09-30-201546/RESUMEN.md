@@ -4,15 +4,15 @@ Fuente: dataset_crawler-google-places_2026-09-30_20-15-46-268.xlsx. 64 filas, 74
 
 ## Resultado aplicado en koinonia_demo
 
-| Resultado | Registros |
-|---|---:|
-| Nuevas iglesias | 1 |
-| Fichas enriquecidas | 43 |
-| Existentes sin novedades | 4 |
-| Revisión de clasificación | 11 |
-| Revisión de identidad | 2 |
-| Entidades ajenas apartadas | 3 |
-| Total de filas | 64 |
+| Resultado                  | Registros |
+| -------------------------- | --------: |
+| Nuevas iglesias            |         1 |
+| Fichas enriquecidas        |        43 |
+| Existentes sin novedades   |         4 |
+| Revisión de clasificación  |        11 |
+| Revisión de identidad      |         2 |
+| Entidades ajenas apartadas |         3 |
+| Total de filas             |        64 |
 
 La base pasó de 263 a 264 iglesias. La incorporación fue Iglesia Adventista del Séptimo Día - CENTRAL, publicada expresamente como dato de prueba (metadata.testData), sin autorización ni verificación institucional.
 
@@ -25,6 +25,7 @@ Este export sí contiene scrapedAt; se conserva su fecha de origen en el lote. L
 Los 11 registros cuya clasificación requiere revisión están en review.ndjson, junto con los 3 apartados (Sociedad Pesquera Holando Chilena Limita, Hostal P Gustavo y Antonio Juan Bautista Salamero Baldrich). Iglesia quemada y Cuaresma de Fraternidad se retuvieron: su categoría no basta para confirmar una comunidad activa. No se eliminaron versiones anteriores de esas fichas de la base.
 
 Dos candidatos adicionales quedaron sin aplicar por identidad:
+
 - Sede Iglesia Presbiteriana Nacional (IPNA) comparte dirección con SANTISIMA TRINIDAD.
 - Basílica de Nuestra Señora del Perpetuo Socorro comparte dirección con Congregacion Santisimo Redentor.
 

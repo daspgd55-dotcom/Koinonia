@@ -17,14 +17,14 @@ La namespace es SHA-256 de identidad canónica. Un cambio de proveedor, modelo, 
 
 Variables leídas únicamente por `semantic/config.js`, sin añadirlas a .env ni frontend:
 
-| Variable | Predeterminado / validación |
-| --- | --- |
-| SEMANTIC_SEARCH_ENABLED | false; solo true/false |
-| SEMANTIC_PROVIDER | ollama; otros rechazados como no implementados |
-| SEMANTIC_OLLAMA_URL | http://127.0.0.1:11435; solo HTTP loopback sin credenciales |
-| SEMANTIC_MODEL_DIGEST | obligatorio al activar; identidad exacta esperada |
-| SEMANTIC_TIMEOUT_MS | 10000; 100–240000 |
-| SEMANTIC_CONCURRENCY | 1; 1–8 por instancia |
+| Variable                | Predeterminado / validación                                 |
+| ----------------------- | ----------------------------------------------------------- |
+| SEMANTIC_SEARCH_ENABLED | false; solo true/false                                      |
+| SEMANTIC_PROVIDER       | ollama; otros rechazados como no implementados              |
+| SEMANTIC_OLLAMA_URL     | http://127.0.0.1:11435; solo HTTP loopback sin credenciales |
+| SEMANTIC_MODEL_DIGEST   | obligatorio al activar; identidad exacta esperada           |
+| SEMANTIC_TIMEOUT_MS     | 10000; 100–240000                                           |
+| SEMANTIC_CONCURRENCY    | 1; 1–8 por instancia                                        |
 
 No recibe configuración de body, cabeceras, almacenamiento del navegador o VITE. Crear una única instancia de la fachada por proceso, no una por petición, para compartir el límite. Instanciar proveedores remotos posteriormente requiere adaptador y revisión explícitos; hoy no existe transporte remoto ni clave configurada. Ollama utiliza embeddinggemma y verifica digest antes/después; prefijos query/document conservados, truncate:false, sin redirecciones, respuesta máxima 2 MiB. El laboratorio legado conserva su adaptador y comportamiento.
 

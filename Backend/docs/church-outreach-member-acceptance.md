@@ -26,12 +26,12 @@ Rechazar, declinar, revocar o dejar vencer al candidato administrador no obliga 
 
 `ChurchOutreachMember`: iglesia/ciclo/correo inmutables, función efectiva, política de cambio y asignación previa esperada, aprobador/motivo/fecha, propósito church_team_acceptance, estado, vencimiento, hash de token y datos de aceptación. Estados prepared, pending, accepted, declined, revoked, expired. El vencimiento se aplica al consultar/actuar, sin depender de TTL; la bandeja también muestra effectiveState=expired.
 
-| Ruta POST | Permiso / cuerpo | Efecto |
-| --- | --- | --- |
-| `/api/church-outreach-invitations/:id/member-link` | admin, If-Match, `{email}` | Genera o renueva enlace para persona aprobada; devuelve path, expiresAt, version, delivery=not_sent. |
-| `/api/church-outreach-invitations/:id/member-revoke` | admin, If-Match, `{email,reason}` | Revoca invitación no aceptada; conserva accesos previos. |
-| `/api/church-outreach-members/inspect` | sesión habitual, `{token}` | Consulta solo si el correo de la cuenta coincide. No acepta ni consume. |
-| `/api/church-outreach-members/respond` | sesión habitual, `{token,answer:"accept" o "decline"}` | Respuesta explícita transaccional. |
+| Ruta POST                                            | Permiso / cuerpo                                       | Efecto                                                                                               |
+| ---------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| `/api/church-outreach-invitations/:id/member-link`   | admin, If-Match, `{email}`                             | Genera o renueva enlace para persona aprobada; devuelve path, expiresAt, version, delivery=not_sent. |
+| `/api/church-outreach-invitations/:id/member-revoke` | admin, If-Match, `{email,reason}`                      | Revoca invitación no aceptada; conserva accesos previos.                                             |
+| `/api/church-outreach-members/inspect`               | sesión habitual, `{token}`                             | Consulta solo si el correo de la cuenta coincide. No acepta ni consume.                              |
+| `/api/church-outreach-members/respond`               | sesión habitual, `{token,answer:"accept" o "decline"}` | Respuesta explícita transaccional.                                                                   |
 
 Token aleatorio de 32 bytes, persistido solo como SHA-256, hasta 7 días y nunca más allá del ciclo. Renovar reemplaza el hash; un token anterior deja de servir. Cuotas persistentes: 30 emisiones/admin/hora y 5/correo/día, con mínimo 60 segundos entre emisiones. Respuestas: 40/IP/15 minutos, 30/cuenta/15 minutos, 15/token/15 minutos. No hay GET que cambie una invitación. No se envían correos: la interfaz muestra el enlace personal al administrador mediante una acción explícita. El transporte queda pendiente.
 

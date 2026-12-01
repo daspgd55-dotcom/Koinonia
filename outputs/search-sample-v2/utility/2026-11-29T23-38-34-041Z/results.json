@@ -1,0 +1,2400 @@
+[
+  {
+    "query": "Busco iglesia en La Florida; me interesa participar en deportes con otras personas",
+    "review": {
+      "requirementsText": "Busco iglesia en La Florida",
+      "interestText": "participar en deportes con otras personas"
+    },
+    "reviewMs": 38.60269999999946,
+    "humanUtility": null,
+    "retrievalMs": 6981.042799999999,
+    "ragMs": 9546.3859,
+    "status": "available",
+    "rag": {
+      "status": "available",
+      "explanations": [
+        {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "mode": "extractive",
+          "text": "La ficha declara: «Deportes».",
+          "references": [
+            {
+              "id": "a318e17eecc25e708041",
+              "alias": "r1",
+              "field": "community.ministries",
+              "text": "Jóvenes, Matrimonios, Adultos mayores, Misiones, Acción social, Formación bíblica, Deportes, Oración, Niños, Familias, Evangelismo, Música / alabanza, Ayuda comunitaria, Consejería, Streaming, Estacionamientos, Mujeres",
+              "quote": "Deportes"
+            }
+          ],
+          "unconfirmed": [
+            "Esta cita no acredita disponibilidad actual, horarios ni que la iglesia responda a todas tus expectativas. Confírmalo con su equipo."
+          ]
+        }
+      ],
+      "provenance": {
+        "version": "local-rag-extractive-v5",
+        "model": "lfm3:1.7b",
+        "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+        "promptHash": "8ad9f3ad394df5bd13ad84f87f528256a22a35a4d913684cfe56ff885acbb8af",
+        "schemaHash": "4085d20fa70af25437da34e77edad697591ed85d67580d72058114a9c826a15d"
+      },
+      "metrics": {
+        "elapsedMs": 9540,
+        "outputTokens": 26
+      }
+    },
+    "accepted": [
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "community.activities",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nActividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+        "score": 0.15932117969258414,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": "2026-11-15T19:14:26.208Z",
+                "churchVersion": 64
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "textual_support",
+          "checks": [
+            {
+              "interest": "participar en deportes con otras personas",
+              "terms": [
+                "actividaddeportiva"
+              ],
+              "matched": [
+                "actividaddeportiva"
+              ],
+              "supported": true,
+              "unconfirmed": [],
+              "partialSource": null,
+              "aliases": [
+                {
+                  "concept": "actividad_deportiva",
+                  "label": "actividad deportiva",
+                  "expression": "deportes"
+                }
+              ],
+              "sources": [
+                {
+                  "field": "community.ministries",
+                  "text": "Jóvenes, Matrimonios, Adultos mayores, Misiones, Acción social, Formación bíblica, Deportes, Oración, Niños, Familias, Evangelismo, Música / alabanza, Ayuda comunitaria, Consejería, Streaming, Estacionamientos, Mujeres",
+                  "aliases": [
+                    {
+                      "concept": "apoyo_social",
+                      "label": "apoyo social",
+                      "expression": "ayuda comunitaria"
+                    },
+                    {
+                      "concept": "actividad_deportiva",
+                      "label": "actividad deportiva",
+                      "expression": "deportes"
+                    }
+                  ]
+                },
+                {
+                  "field": "community.activities",
+                  "text": "Actividades deportivas",
+                  "aliases": [
+                    {
+                      "concept": "actividad_deportiva",
+                      "label": "actividad deportiva",
+                      "expression": "actividades deportivas"
+                    }
+                  ]
+                }
+              ],
+              "reason": "single_passage_support"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "exploratory": [
+      {
+        "churchId": "6ae940fce2ded43275043fb2",
+        "title": "IGLESIA CRISTIANA PENTECOSTAL DE CHILE",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: IGLESIA CRISTIANA PENTECOSTAL DE CHILE · La Florida · Santiago\nDenominación: Pentecostal",
+        "score": 0.05535625682834139,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fb2",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en deportes con otras personas",
+              "terms": [
+                "actividaddeportiva"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "actividaddeportiva"
+              ],
+              "partialSource": null,
+              "aliases": [
+                {
+                  "concept": "actividad_deportiva",
+                  "label": "actividad deportiva",
+                  "expression": "deportes"
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6ae940fce2ded43275043fb0",
+        "title": "Décima Iglesia Presbiteriana La Paz de Cristo",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: Décima Iglesia Presbiteriana La Paz de Cristo · La Florida · Ñuñoa, La Florida\nDenominación: Presbiteriana",
+        "score": 0.05282770274170303,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fb0",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en deportes con otras personas",
+              "terms": [
+                "actividaddeportiva"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "actividaddeportiva"
+              ],
+              "partialSource": null,
+              "aliases": [
+                {
+                  "concept": "actividad_deportiva",
+                  "label": "actividad deportiva",
+                  "expression": "deportes"
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6ae940fce2ded43275043fbf",
+        "title": "Iglesia Pentecostal",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: Iglesia Pentecostal · La Florida · La Florida\nDenominación: Pentecostal",
+        "score": 0.0485455002853476,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fbf",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en deportes con otras personas",
+              "terms": [
+                "actividaddeportiva"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "actividaddeportiva"
+              ],
+              "partialSource": null,
+              "aliases": [
+                {
+                  "concept": "actividad_deportiva",
+                  "label": "actividad deportiva",
+                  "expression": "deportes"
+                }
+              ],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [
+      {
+        "churchId": "28f6ea99cc25a2cd1462203d",
+        "title": "Church of the Blessed Sacrament",
+        "field": "identification.description",
+        "fragment": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+        "score": 0,
+        "validation": {
+          "churchId": "28f6ea99cc25a2cd1462203d",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "identification.description",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+        "score": 0,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": "2026-10-21T17:52:49.384Z",
+                "churchVersion": 2
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "4946696b9078fbe2f3209218",
+        "title": "Santo Domingo Church",
+        "field": "identification.description",
+        "fragment": "Iglesia: Santo Domingo Church · Santiago · Santiago\nSobre la iglesia: Bell towers top this neoclassical church with historic statues, home to a Catholic Dominican order.",
+        "score": 0,
+        "validation": {
+          "churchId": "4946696b9078fbe2f3209218",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "query": "Busco iglesia en La Florida; me gustaría conocer los orígenes de la congregación",
+    "review": {
+      "requirementsText": "Busco iglesia en La Florida",
+      "interestText": "conocer los orígenes de la congregación"
+    },
+    "reviewMs": 8.583000000002357,
+    "humanUtility": null,
+    "retrievalMs": 1327.387899999998,
+    "ragMs": 0.08920000000216532,
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "identification.description",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nSobre la iglesia: A: Amar a otros como Cristo nos ama L: Liderando hacia la madurez Espiritual M: Movernos hacia los de afuera, para que juntos A: Adoremos a Dios con nuestras vidas Una comunidad que busca crear una revolución de amor. Con el amor que Dios ha derramado para todo el mundo.",
+        "score": 0.2842481239544597,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": "2026-11-15T19:14:26.208Z",
+                "churchVersion": 64
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "conocer los orígenes de la congregación",
+              "terms": [
+                "origene"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "origene"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6ae940fce2ded43275043fb2",
+        "title": "IGLESIA CRISTIANA PENTECOSTAL DE CHILE",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: IGLESIA CRISTIANA PENTECOSTAL DE CHILE · La Florida · Santiago\nDenominación: Pentecostal",
+        "score": 0.24546670651772823,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fb2",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "conocer los orígenes de la congregación",
+              "terms": [
+                "origene"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "origene"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6af73340ab7010069b589fe4",
+        "title": "Local Guillermo El Conquistador IEP La Florida",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: Local Guillermo El Conquistador IEP La Florida · La Florida · La Florida\nDenominación: Por confirmar",
+        "score": 0.21250561748920027,
+        "validation": {
+          "churchId": "6af73340ab7010069b589fe4",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "conocer los orígenes de la congregación",
+              "terms": [
+                "origene"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "origene"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [
+      {
+        "churchId": "28f6ea99cc25a2cd1462203d",
+        "title": "Church of the Blessed Sacrament",
+        "field": "identification.description",
+        "fragment": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+        "score": 0,
+        "validation": {
+          "churchId": "28f6ea99cc25a2cd1462203d",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "identification.description",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+        "score": 0,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": "2026-10-21T17:52:49.384Z",
+                "churchVersion": 2
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "4946696b9078fbe2f3209218",
+        "title": "Santo Domingo Church",
+        "field": "identification.description",
+        "fragment": "Iglesia: Santo Domingo Church · Santiago · Santiago\nSobre la iglesia: Bell towers top this neoclassical church with historic statues, home to a Catholic Dominican order.",
+        "score": 0,
+        "validation": {
+          "churchId": "4946696b9078fbe2f3209218",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "query": "Me interesa colaborar en voluntariado con el barrio",
+    "review": {
+      "requirementsText": "",
+      "interestText": "colaborar en voluntariado con el barrio"
+    },
+    "reviewMs": 1.0679000000018277,
+    "humanUtility": null,
+    "retrievalMs": 1310.4671999999991,
+    "ragMs": 0.07699999999749707,
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "00cdd861c45a77a672bba28d",
+        "title": "Iglesia San Miguel Arcángel",
+        "field": "community.activities",
+        "fragment": "Iglesia: Iglesia San Miguel Arcángel · Santiago · Santiago\nActividades: Voluntariado, Ayuda social, Eventos familiares, Obras Audiovisuales, Confraternidades",
+        "score": 0.27652270364765485,
+        "validation": {
+          "churchId": "00cdd861c45a77a672bba28d",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "colaborar en voluntariado con el barrio",
+              "terms": [
+                "voluntariado",
+                "barrio"
+              ],
+              "matched": [
+                "voluntariado"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "barrio"
+              ],
+              "partialSource": {
+                "field": "community.activities",
+                "text": "Voluntariado"
+              },
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "306c02d8ba5fde003056f434",
+        "title": "Capilla",
+        "field": "community.activities",
+        "fragment": "Iglesia: Capilla · Ñuñoa · Santiago\nActividades: Voluntariado, Eventos familiares, Reuniones de Alabanza",
+        "score": 0.26198037998482177,
+        "validation": {
+          "churchId": "306c02d8ba5fde003056f434",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "colaborar en voluntariado con el barrio",
+              "terms": [
+                "voluntariado",
+                "barrio"
+              ],
+              "matched": [
+                "voluntariado"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "barrio"
+              ],
+              "partialSource": {
+                "field": "community.activities",
+                "text": "Voluntariado"
+              },
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "bdf3e30b6d86b7deb95138e2",
+        "title": "Gratitud nacional",
+        "field": "community.activities",
+        "fragment": "Iglesia: Gratitud nacional · Pedro Aguirre Cerda · Santiago\nActividades: Evangelismo, Voluntariado, Ayuda social",
+        "score": 0.23485945428041746,
+        "validation": {
+          "churchId": "bdf3e30b6d86b7deb95138e2",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "colaborar en voluntariado con el barrio",
+              "terms": [
+                "voluntariado",
+                "barrio"
+              ],
+              "matched": [
+                "voluntariado"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "barrio"
+              ],
+              "partialSource": {
+                "field": "community.activities",
+                "text": "Voluntariado"
+              },
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [],
+    "excluded": []
+  },
+  {
+    "query": "Busco iglesia en Providencia o Macul; me interesa participar en un coro",
+    "review": {
+      "requirementsText": "Busco iglesia en Providencia o Macul",
+      "interestText": "participar en un coro"
+    },
+    "reviewMs": 5.290000000000873,
+    "humanUtility": null,
+    "retrievalMs": 1045.1655000000028,
+    "ragMs": 0.07899999999790452,
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "54eaade8ff61c196a91f9f1e",
+        "title": "Augustinians Monastery",
+        "field": "community.musicalStyles",
+        "fragment": "Iglesia: Augustinians Monastery · Providencia · Providencia\nEstilos musicales: Música Cristiana Contemporánea (MCC) / Worship",
+        "score": 0.11612945516467868,
+        "validation": {
+          "churchId": "54eaade8ff61c196a91f9f1e",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": [
+                "Providencia",
+                "Macul"
+              ],
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_any_of",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Providencia",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en un coro",
+              "terms": [
+                "coro"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "coro"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6ae940fce2ded43275043fcf",
+        "title": "Iglesia Evangelica",
+        "field": "christianIdentity.branch",
+        "fragment": "Iglesia: Iglesia Evangelica · Macul · Macul, La Florida\nRama cristiana: Evangélica",
+        "score": 0.10913658855908123,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fcf",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": [
+                "Providencia",
+                "Macul"
+              ],
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_any_of",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Macul",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en un coro",
+              "terms": [
+                "coro"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "coro"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "identification.description",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nSobre la iglesia: A: Amar a otros como Cristo nos ama L: Liderando hacia la madurez Espiritual M: Movernos hacia los de afuera, para que juntos A: Adoremos a Dios con nuestras vidas Una comunidad que busca crear una revolución de amor. Con el amor que Dios ha derramado para todo el mundo.",
+        "score": 0,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": [
+                "Providencia",
+                "Macul"
+              ],
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_any_of",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": "2026-11-15T19:14:26.208Z",
+                "churchVersion": 64
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "28f6ea99cc25a2cd1462203d",
+        "title": "Church of the Blessed Sacrament",
+        "field": "identification.description",
+        "fragment": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+        "score": 0,
+        "validation": {
+          "churchId": "28f6ea99cc25a2cd1462203d",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": [
+                "Providencia",
+                "Macul"
+              ],
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_any_of",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "identification.description",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+        "score": 0,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": [
+                "Providencia",
+                "Macul"
+              ],
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_any_of",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": "2026-10-21T17:52:49.384Z",
+                "churchVersion": 2
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "query": "Busco iglesia bautista; me interesa participar en retiros",
+    "review": {
+      "requirementsText": "Busco iglesia bautista",
+      "interestText": "participar en retiros"
+    },
+    "reviewMs": 1.9304000000011001,
+    "humanUtility": null,
+    "retrievalMs": 1397.413700000001,
+    "ragMs": 3885.5543,
+    "status": "available",
+    "rag": {
+      "status": "available",
+      "explanations": [
+        {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "mode": "extractive",
+          "text": "La ficha declara: «Retiros».",
+          "references": [
+            {
+              "id": "2f4f3bae9b92e4508d05",
+              "alias": "r1",
+              "field": "community.activities",
+              "text": "Retiros",
+              "quote": "Retiros"
+            }
+          ],
+          "unconfirmed": [
+            "Esta cita no acredita disponibilidad actual, horarios ni que la iglesia responda a todas tus expectativas. Confírmalo con su equipo."
+          ]
+        }
+      ],
+      "provenance": {
+        "version": "local-rag-extractive-v5",
+        "model": "lfm3:1.7b",
+        "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+        "promptHash": "8ad9f3ad394df5bd13ad84f87f528256a22a35a4d913684cfe56ff885acbb8af",
+        "schemaHash": "f23c2edba41742a1838cd212f597645d8b93ef9bee1e6470600b2bb9246a05fa"
+      },
+      "metrics": {
+        "elapsedMs": 3883,
+        "outputTokens": 26
+      }
+    },
+    "accepted": [
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "community.activities",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nActividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+        "score": 0.2366212777531788,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Bautista",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "christianIdentity.denomination",
+                "value": "Bautista",
+                "updatedAt": "2026-11-15T19:14:26.208Z",
+                "churchVersion": 64
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "textual_support",
+          "checks": [
+            {
+              "interest": "participar en retiros",
+              "terms": [
+                "retiro"
+              ],
+              "matched": [
+                "retiro"
+              ],
+              "supported": true,
+              "unconfirmed": [],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [
+                {
+                  "field": "community.activities",
+                  "text": "Retiros",
+                  "aliases": []
+                }
+              ],
+              "reason": "single_passage_support"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "exploratory": [
+      {
+        "churchId": "6aebf9401f4bf3f7e13bcdb8",
+        "title": "Iglesia Bíblica Bautista Refugio Los Guindos",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: Iglesia Bíblica Bautista Refugio Los Guindos · Peñalolén · Peñalolén\nDenominación: Bautista",
+        "score": 0.16250532593919198,
+        "validation": {
+          "churchId": "6aebf9401f4bf3f7e13bcdb8",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Bautista",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "christianIdentity.denomination",
+                "value": "Bautista",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en retiros",
+              "terms": [
+                "retiro"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "retiro"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "495446dcdd84fdaf0d4f4fa9",
+        "title": "Hnas Terciarias Misioneras Franciscanas",
+        "field": "community.activities",
+        "fragment": "Iglesia: Hnas Terciarias Misioneras Franciscanas · Ñuñoa · Santiago\nActividades: Reuniones de Alabanza, Evangelismo, Confraternidades, Cursos / institutos",
+        "score": 0.15561239357248197,
+        "validation": {
+          "churchId": "495446dcdd84fdaf0d4f4fa9",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Bautista",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "christianIdentity.denomination",
+                "value": "Bautista",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en retiros",
+              "terms": [
+                "retiro"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "retiro"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6aebf9401f4bf3f7e13bcdb7",
+        "title": "Iglesia Bautista Rio Claro",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: Iglesia Bautista Rio Claro · Peñalolén · Peñalolén\nDenominación: Bautista",
+        "score": 0.1325388781383696,
+        "validation": {
+          "churchId": "6aebf9401f4bf3f7e13bcdb7",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Bautista",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "christianIdentity.denomination",
+                "value": "Bautista",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en retiros",
+              "terms": [
+                "retiro"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "retiro"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [
+      {
+        "churchId": "28f6ea99cc25a2cd1462203d",
+        "title": "Church of the Blessed Sacrament",
+        "field": "identification.description",
+        "fragment": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+        "score": 0,
+        "validation": {
+          "churchId": "28f6ea99cc25a2cd1462203d",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Bautista",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "christianIdentity.denomination",
+                "value": "Ortodoxa (escenario sintético)",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "identification.description",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+        "score": 0,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Bautista",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "christianIdentity.denomination",
+                "value": "Católica Romana",
+                "updatedAt": "2026-10-21T17:52:49.384Z",
+                "churchVersion": 2
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "4946696b9078fbe2f3209218",
+        "title": "Santo Domingo Church",
+        "field": "identification.description",
+        "fragment": "Iglesia: Santo Domingo Church · Santiago · Santiago\nSobre la iglesia: Bell towers top this neoclassical church with historic statues, home to a Catholic Dominican order.",
+        "score": 0,
+        "validation": {
+          "churchId": "4946696b9078fbe2f3209218",
+          "status": "unknown",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "christianIdentity.denomination",
+              "value": "Bautista",
+              "polarity": "include",
+              "status": "unknown",
+              "reason": "missing_evidence",
+              "evidence": null
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "query": "Busco iglesia en Puente Alto; me gustaría ayudar en un comedor comunitario",
+    "review": {
+      "requirementsText": "Busco iglesia en Puente Alto",
+      "interestText": "ayudar en un comedor comunitario"
+    },
+    "reviewMs": 0.9659000000028755,
+    "humanUtility": null,
+    "retrievalMs": 1139.3358000000007,
+    "ragMs": 0.04800000000250293,
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "6ae940fce2ded43275043fca",
+        "title": "IGLESIA EVANGELICA ASAMBLEA DE DIOS",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: IGLESIA EVANGELICA ASAMBLEA DE DIOS · Puente Alto · Puente Alto\nDenominación: Asambleas de Dios",
+        "score": 0.12621779366533925,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fca",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Puente Alto",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Puente Alto",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "ayudar en un comedor comunitario",
+              "terms": [
+                "ayudar",
+                "comedor",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "ayudar",
+                "comedor",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6ae940fce2ded43275043fc6",
+        "title": "IGLESIA PENTECOSTAL CENTRO MISIONERO CRISTIANO",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: IGLESIA PENTECOSTAL CENTRO MISIONERO CRISTIANO · Puente Alto · Puente Alto\nDenominación: Pentecostal",
+        "score": 0.12539369790937807,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fc6",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Puente Alto",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Puente Alto",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "ayudar en un comedor comunitario",
+              "terms": [
+                "ayudar",
+                "comedor",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "ayudar",
+                "comedor",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6aebf9401f4bf3f7e13bcc97",
+        "title": "Iglesia adventista poder de la oración",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: Iglesia adventista poder de la oración · Puente Alto · Puente Alto\nDenominación: Adventista",
+        "score": 0.12146902694788417,
+        "validation": {
+          "churchId": "6aebf9401f4bf3f7e13bcc97",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Puente Alto",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Puente Alto",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "ayudar en un comedor comunitario",
+              "terms": [
+                "ayudar",
+                "comedor",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "ayudar",
+                "comedor",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "identification.description",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nSobre la iglesia: A: Amar a otros como Cristo nos ama L: Liderando hacia la madurez Espiritual M: Movernos hacia los de afuera, para que juntos A: Adoremos a Dios con nuestras vidas Una comunidad que busca crear una revolución de amor. Con el amor que Dios ha derramado para todo el mundo.",
+        "score": 0,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Puente Alto",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": "2026-11-15T19:14:26.208Z",
+                "churchVersion": 64
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "28f6ea99cc25a2cd1462203d",
+        "title": "Church of the Blessed Sacrament",
+        "field": "identification.description",
+        "fragment": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+        "score": 0,
+        "validation": {
+          "churchId": "28f6ea99cc25a2cd1462203d",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Puente Alto",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "identification.description",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+        "score": 0,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "Puente Alto",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": "2026-10-21T17:52:49.384Z",
+                "churchVersion": 2
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "query": "Busco iglesia con ministerio de Oración; me interesa orar con otros",
+    "review": {
+      "requirementsText": "Busco iglesia con ministerio de Oración",
+      "interestText": "orar con otros"
+    },
+    "reviewMs": 1.2266000000017812,
+    "humanUtility": null,
+    "retrievalMs": 1192.8076999999976,
+    "ragMs": 0.098599999997532,
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "495446dcdd84fdaf0d4f4fa9",
+        "title": "Hnas Terciarias Misioneras Franciscanas",
+        "field": "community.ministries",
+        "fragment": "Iglesia: Hnas Terciarias Misioneras Franciscanas · Ñuñoa · Santiago\nMinisterios: Música / alabanza, Misiones, Deportes, Oración, Adultos mayores, Formación bíblica",
+        "score": 0.22848549985489439,
+        "validation": {
+          "churchId": "495446dcdd84fdaf0d4f4fa9",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "community.ministries",
+              "value": "Oración",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_list_item",
+              "evidence": {
+                "field": "community.ministries",
+                "value": "Oración",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "orar con otros",
+              "terms": [
+                "orar",
+                "otro"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "orar",
+                "otro"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "00e256bfdb4df05e5765c871",
+        "title": "Primera Iglesia Metodista",
+        "field": "community.ministries",
+        "fragment": "Iglesia: Primera Iglesia Metodista · Santiago · Santiago\nMinisterios: Misiones, Jóvenes, Oración, Formación bíblica",
+        "score": 0.22518620327970948,
+        "validation": {
+          "churchId": "00e256bfdb4df05e5765c871",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "community.ministries",
+              "value": "Oración",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_list_item",
+              "evidence": {
+                "field": "community.ministries",
+                "value": "Oración",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "orar con otros",
+              "terms": [
+                "orar",
+                "otro"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "orar",
+                "otro"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "00cdd861c45a77a672bba28d",
+        "title": "Iglesia San Miguel Arcángel",
+        "field": "community.ministries",
+        "fragment": "Iglesia: Iglesia San Miguel Arcángel · Santiago · Santiago\nMinisterios: Familias, Acción social, Jóvenes, Oración, Streaming",
+        "score": 0.20881926203033221,
+        "validation": {
+          "churchId": "00cdd861c45a77a672bba28d",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "community.ministries",
+              "value": "Oración",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_list_item",
+              "evidence": {
+                "field": "community.ministries",
+                "value": "Oración",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "orar con otros",
+              "terms": [
+                "orar",
+                "otro"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "orar",
+                "otro"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [
+      {
+        "churchId": "28f6ea99cc25a2cd1462203d",
+        "title": "Church of the Blessed Sacrament",
+        "field": "identification.description",
+        "fragment": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+        "score": 0,
+        "validation": {
+          "churchId": "28f6ea99cc25a2cd1462203d",
+          "status": "unknown",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "community.ministries",
+              "value": "Oración",
+              "polarity": "include",
+              "status": "unknown",
+              "reason": "missing_evidence",
+              "evidence": null
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "identification.description",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+        "score": 0,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "unknown",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "community.ministries",
+              "value": "Oración",
+              "polarity": "include",
+              "status": "unknown",
+              "reason": "missing_evidence",
+              "evidence": null
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "4946696b9078fbe2f3209218",
+        "title": "Santo Domingo Church",
+        "field": "identification.description",
+        "fragment": "Iglesia: Santo Domingo Church · Santiago · Santiago\nSobre la iglesia: Bell towers top this neoclassical church with historic statues, home to a Catholic Dominican order.",
+        "score": 0,
+        "validation": {
+          "churchId": "4946696b9078fbe2f3209218",
+          "status": "unknown",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "community.ministries",
+              "value": "Oración",
+              "polarity": "include",
+              "status": "unknown",
+              "reason": "missing_evidence",
+              "evidence": null
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ],
+    "excluded": []
+  },
+  {
+    "query": "Me interesa aprender a reparar bicicletas en talleres comunitarios",
+    "review": {
+      "requirementsText": "",
+      "interestText": "aprender a reparar bicicletas en talleres comunitarios"
+    },
+    "reviewMs": 0.3809000000037486,
+    "humanUtility": null,
+    "retrievalMs": 1062.1817999999985,
+    "ragMs": 0.06989999999495922,
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "community.description",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nVida en comunidad: Vamos a Hogares de Adultos mayores y de Niños",
+        "score": 0.21699328749144406,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "aprender a reparar bicicletas en talleres comunitarios",
+              "terms": [
+                "aprender",
+                "reparar",
+                "bicicleta",
+                "tallere",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "aprender",
+                "reparar",
+                "bicicleta",
+                "tallere",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "186c21a71a29a8fa20363ab9",
+        "title": "ARM Santiago",
+        "field": "community.ministries",
+        "fragment": "Iglesia: ARM Santiago · Ñuñoa · Santiago\nMinisterios: Ayuda comunitaria, Jóvenes",
+        "score": 0.19800969071154978,
+        "validation": {
+          "churchId": "186c21a71a29a8fa20363ab9",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "aprender a reparar bicicletas en talleres comunitarios",
+              "terms": [
+                "aprender",
+                "reparar",
+                "bicicleta",
+                "tallere",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "aprender",
+                "reparar",
+                "bicicleta",
+                "tallere",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "community.ministries",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nMinisterios: Jóvenes, Ayuda comunitaria, Matrimonios, Formación bíblica, Evangelismo",
+        "score": 0.1846250481164596,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "aprender a reparar bicicletas en talleres comunitarios",
+              "terms": [
+                "aprender",
+                "reparar",
+                "bicicleta",
+                "tallere",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "aprender",
+                "reparar",
+                "bicicleta",
+                "tallere",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [],
+    "excluded": []
+  },
+  {
+    "query": "Me gustaría participar en un huerto hidropónico comunitario",
+    "review": {
+      "requirementsText": "",
+      "interestText": "participar en un huerto hidropónico comunitario"
+    },
+    "reviewMs": 0.4375,
+    "humanUtility": null,
+    "retrievalMs": 1119.2891999999993,
+    "ragMs": 0.06979999999748543,
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "15c22edbae05e5f8feba94bf",
+        "title": "Fundacion Esperanza De Vida",
+        "field": "community.targetGroups",
+        "fragment": "Iglesia: Fundacion Esperanza De Vida · Santiago · Santiago\nGrupos: Adolescentes, Jóvenes, Familias intergeneracionales, Adultos mayores",
+        "score": 0.15366581345273625,
+        "validation": {
+          "churchId": "15c22edbae05e5f8feba94bf",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en un huerto hidropónico comunitario",
+              "terms": [
+                "huerto",
+                "hidroponico",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "huerto",
+                "hidroponico",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6af7333bab7010069b589f97",
+        "title": "Iglesia pentecostal misión sol de justicia",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: Iglesia pentecostal misión sol de justicia · La Granja · La Granja\nDenominación: Pentecostal",
+        "score": 0.15227286594761846,
+        "validation": {
+          "churchId": "6af7333bab7010069b589f97",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en un huerto hidropónico comunitario",
+              "terms": [
+                "huerto",
+                "hidroponico",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "huerto",
+                "hidroponico",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "community.description",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nVida en comunidad: Vamos a Hogares de Adultos mayores y de Niños",
+        "score": 0.15143224432383648,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "not_required",
+          "eligibleForResults": true,
+          "reason": "descriptive_candidate_only"
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "participar en un huerto hidropónico comunitario",
+              "terms": [
+                "huerto",
+                "hidroponico",
+                "comunitario"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "huerto",
+                "hidroponico",
+                "comunitario"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [],
+    "excluded": []
+  },
+  {
+    "query": "Busco iglesia en La Florida; me interesa el evangelismo fuera del templo",
+    "review": {
+      "requirementsText": "Busco iglesia en La Florida",
+      "interestText": "el evangelismo fuera del templo"
+    },
+    "reviewMs": 1.0455999999976484,
+    "humanUtility": null,
+    "retrievalMs": 1134.3614000000016,
+    "ragMs": 0.08320000000094296,
+    "status": "available",
+    "rag": {
+      "status": "no_evidence",
+      "version": "local-rag-extractive-v5",
+      "explanations": []
+    },
+    "accepted": [],
+    "exploratory": [
+      {
+        "churchId": "6ac9b9225017eda79d91466c",
+        "title": "Iglesia Bíblica Alma",
+        "field": "doctrine.characteristics",
+        "fragment": "Iglesia: Iglesia Bíblica Alma · La Florida · Santiago\nDoctrinas y prácticas: Autoridad de las Escrituras, Predicación, Culto contemporáneo, Evangelización, Formación bíblica, Bautismo de creyentes, Misiones",
+        "score": 0.29397503278647646,
+        "validation": {
+          "churchId": "6ac9b9225017eda79d91466c",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": "2026-11-15T19:14:26.208Z",
+                "churchVersion": 64
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "el evangelismo fuera del templo",
+              "terms": [
+                "evangelismo",
+                "fuera",
+                "templo"
+              ],
+              "matched": [
+                "evangelismo"
+              ],
+              "supported": false,
+              "unconfirmed": [
+                "fuera",
+                "templo"
+              ],
+              "partialSource": {
+                "field": "community.ministries",
+                "text": "Jóvenes, Matrimonios, Adultos mayores, Misiones, Acción social, Formación bíblica, Deportes, Oración, Niños, Familias, Evangelismo, Música / alabanza, Ayuda comunitaria, Consejería, Streaming, Estacionamientos, Mujeres"
+              },
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6ae940fce2ded43275043fb2",
+        "title": "IGLESIA CRISTIANA PENTECOSTAL DE CHILE",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: IGLESIA CRISTIANA PENTECOSTAL DE CHILE · La Florida · Santiago\nDenominación: Pentecostal",
+        "score": 0.2055409144284481,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fb2",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "el evangelismo fuera del templo",
+              "terms": [
+                "evangelismo",
+                "fuera",
+                "templo"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "evangelismo",
+                "fuera",
+                "templo"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      },
+      {
+        "churchId": "6ae940fce2ded43275043fb6",
+        "title": "Iglesia Pentecostal Apostolica",
+        "field": "christianIdentity.denomination",
+        "fragment": "Iglesia: Iglesia Pentecostal Apostolica · La Florida · La Florida\nDenominación: Pentecostal",
+        "score": 0.19807567131152282,
+        "validation": {
+          "churchId": "6ae940fce2ded43275043fb6",
+          "status": "satisfied",
+          "eligibleForResults": true,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "La Florida",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "topicEvidence": {
+          "status": "unconfirmed",
+          "checks": [
+            {
+              "interest": "el evangelismo fuera del templo",
+              "terms": [
+                "evangelismo",
+                "fuera",
+                "templo"
+              ],
+              "matched": [],
+              "supported": false,
+              "unconfirmed": [
+                "evangelismo",
+                "fuera",
+                "templo"
+              ],
+              "partialSource": null,
+              "aliases": [],
+              "sources": [],
+              "reason": "insufficient_or_ambiguous_evidence"
+            }
+          ],
+          "method": "controlled-concepts-v4"
+        }
+      }
+    ],
+    "held": [
+      {
+        "churchId": "28f6ea99cc25a2cd1462203d",
+        "title": "Church of the Blessed Sacrament",
+        "field": "identification.description",
+        "fragment": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+        "score": 0,
+        "validation": {
+          "churchId": "28f6ea99cc25a2cd1462203d",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "31097046eefccc80ffa9b7a0",
+        "title": "Parroquia de la Veracruz",
+        "field": "identification.description",
+        "fragment": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+        "score": 0,
+        "validation": {
+          "churchId": "31097046eefccc80ffa9b7a0",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": "2026-10-21T17:52:49.384Z",
+                "churchVersion": 2
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "churchId": "4946696b9078fbe2f3209218",
+        "title": "Santo Domingo Church",
+        "field": "identification.description",
+        "fragment": "Iglesia: Santo Domingo Church · Santiago · Santiago\nSobre la iglesia: Bell towers top this neoclassical church with historic statues, home to a Catholic Dominican order.",
+        "score": 0,
+        "validation": {
+          "churchId": "4946696b9078fbe2f3209218",
+          "status": "not_satisfied",
+          "eligibleForResults": false,
+          "requirements": [
+            {
+              "field": "location.commune",
+              "value": "La Florida",
+              "polarity": "include",
+              "status": "not_satisfied",
+              "reason": "explicit_single_value",
+              "evidence": {
+                "field": "location.commune",
+                "value": "Santiago",
+                "updatedAt": null,
+                "churchVersion": 1
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ],
+    "excluded": []
+  }
+]

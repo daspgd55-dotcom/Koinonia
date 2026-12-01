@@ -1,0 +1,14 @@
+[
+  ["¿Conoces una iglesia luterana ubicada en La Reina?", ["Luterana", "La Reina"], false],
+  ["Iglesia bautista en Cerrillos", ["Bautista", "Cerrillos"], false],
+  ["Busco iglesia en Macul o Maipú", ["Macul", "Maipú"], false],
+  ["Busco iglesia sin campamentos", ["Campamentos"], false],
+  ["Busco iglesia con ascensor", ["Ascensor"], false],
+  ["Iglesia en Providencia; me interesa colaborar con familias", ["Providencia"], false],
+  ["Me interesa conocer la música del barrio", [], false],
+  ["Busco iglesia con ministerio de Oración", ["Oración"], false],
+  ["Necesito iglesia con rampa y guardería nocturna", ["rampa"], true],
+  ["Busco iglesia en Macul; necesito traslado privado", ["Macul"], true],
+  ["Iglesia en Cerrillos; busco piscina climatizada", ["Cerrillos"], true],
+  ["Necesito iglesia con acompañamiento jurídico", [], true]
+]

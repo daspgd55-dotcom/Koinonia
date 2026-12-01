@@ -40,17 +40,17 @@ La producción carga `requireVerifiedEmail:true`, pero `verificationPaused:true`
 
 ## API del modo estricto (excepciones del piloto indicadas arriba)
 
-| Método/ruta | Contrato |
-|---|---|
-| POST `/api/auth/register` | `{email,password,name?}` → 202 `{verificationRequired:true,message}`; sin JWT, perfil ni contraseña devuelta. |
-| POST `/api/auth/resend-verification` | `{email}` → 200 genérico. Reenvía verificación o invitación según estado; no activa cuentas. |
-| POST `/api/auth/verify-email` | `{token,password}` → 200. Enlace de 1 hora, un solo uso. Invalida sesiones y enlaces de recuperación previos. |
-| POST `/api/auth/accept-invitation` | `{token,newPassword}` → 200. Enlace de 24 horas; activa correo y contraseña, sin modificar rol ni asignaciones. |
-| POST `/api/auth/login` | Credenciales válidas con verificación pendiente → 403 `EMAIL_VERIFICATION_REQUIRED`. Credenciales incorrectas → 401 genérico. |
-| POST `/api/representatives` | Solo admin: `{name,email,position}` → 201 con datos básicos, `delivery:sent|failed` y mensaje. Rechaza `password` y roles enviados. Cuenta existente → 409. |
-| POST `/api/auth/forgot-password` | `{email}` → respuesta genérica, incluso si no existe, hay cooldown o falla la entrega. No restablece invitaciones pendientes: reenviar invitación. |
-| POST `/api/auth/reset-password` | `{token,newPassword}`; enlace de 30 minutos, un solo uso. Verifica el correo, invalida sesiones y enlaces de verificación anteriores. |
-| POST `/api/auth/change-password` | Autenticado: `{currentPassword,newPassword}`. Exige contraseña actual, cambia con control concurrente y cierra sesiones. |
+| Método/ruta                          | Contrato                                                                                                                                           |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| POST `/api/auth/register`            | `{email,password,name?}` → 202 `{verificationRequired:true,message}`; sin JWT, perfil ni contraseña devuelta.                                      |
+| POST `/api/auth/resend-verification` | `{email}` → 200 genérico. Reenvía verificación o invitación según estado; no activa cuentas.                                                       |
+| POST `/api/auth/verify-email`        | `{token,password}` → 200. Enlace de 1 hora, un solo uso. Invalida sesiones y enlaces de recuperación previos.                                      |
+| POST `/api/auth/accept-invitation`   | `{token,newPassword}` → 200. Enlace de 24 horas; activa correo y contraseña, sin modificar rol ni asignaciones.                                    |
+| POST `/api/auth/login`               | Credenciales válidas con verificación pendiente → 403 `EMAIL_VERIFICATION_REQUIRED`. Credenciales incorrectas → 401 genérico.                      |
+| POST `/api/representatives`          | Solo admin: `{name,email,position}` → 201 con datos básicos, `delivery:sent                                                                        | failed`y mensaje. Rechaza`password` y roles enviados. Cuenta existente → 409. |
+| POST `/api/auth/forgot-password`     | `{email}` → respuesta genérica, incluso si no existe, hay cooldown o falla la entrega. No restablece invitaciones pendientes: reenviar invitación. |
+| POST `/api/auth/reset-password`      | `{token,newPassword}`; enlace de 30 minutos, un solo uso. Verifica el correo, invalida sesiones y enlaces de verificación anteriores.              |
+| POST `/api/auth/change-password`     | Autenticado: `{currentPassword,newPassword}`. Exige contraseña actual, cambia con control concurrente y cierra sesiones.                           |
 
 `emailVerified` es un booleano del perfil propio. La lista administrativa incluye `emailVerifiedAt` e `invitationPending`, sin tokens. Un fallo de invitación no borra la cuenta: puede reenviarse desde el panel o la página de verificación. El emisor original se registra en `invitedBy`; la acción conserva `issuedBy` mientras está pendiente.
 
@@ -80,18 +80,17 @@ Se utiliza MongoDB temporal y correo simulado: ninguna cuenta real ni envío ext
 
 Disponible: segundo factor administrativo voluntario (ver [MFA](admin-mfa.md)). Disponibles sin activación obligatoria: CAPTCHA adaptativo, cola de correo con reintentos y observación de abuso distribuido. Disponible: observabilidad de correo y panel administrativo (mail-observability.md). Disponible: mantenimiento de artefactos e invitaciones (security-maintenance.md). Pendiente: protección volumétrica externa. Verificar correo no permite prometer «una cuenta por persona».
 
-
 ## Base de políticas independientes
 
 Todas las variables siguientes se leen exclusivamente en el servidor al arrancar. No existe endpoint de escritura ni bypass mediante cabeceras, query o navegador. Los valores inválidos se rechazan sin imprimir su contenido. La política nueva es inmutable durante la ejecución; cambiarla exige reiniciar. `/auth/capabilities` mantiene solamente los dos booleanos públicos existentes, sin publicar políticas internas ni secretos.
 
-| Variable | Predeterminado | Valores y estado real |
-|---|---|---|
-| `ADMIN_MFA_REQUIRED` | `false` | MFA disponible; `true` exige claves válidas y restringe al administrador no inscrito a la configuración |
-| `CAPTCHA_MODE` | `off` | `off`, `observe`, `enforce` con Turnstile y riesgo configurados; ver adaptive-captcha.md |
-| `MAIL_QUEUE_ENABLED` | `false` | `true` activa outbox; requiere correo y claves de cifrado. Worker separado: mail-queue.md |
-| `ADVANCED_ABUSE_MODE` | `observe` | `off`, `observe`; `enforce` rechaza arranque |
-| `SECURITY_CLEANUP_MODE` | `off` | `dry-run` y `apply` disponibles mediante ejecución explícita; nunca eliminan cuentas |
+| Variable                | Predeterminado | Valores y estado real                                                                                   |
+| ----------------------- | -------------- | ------------------------------------------------------------------------------------------------------- |
+| `ADMIN_MFA_REQUIRED`    | `false`        | MFA disponible; `true` exige claves válidas y restringe al administrador no inscrito a la configuración |
+| `CAPTCHA_MODE`          | `off`          | `off`, `observe`, `enforce` con Turnstile y riesgo configurados; ver adaptive-captcha.md                |
+| `MAIL_QUEUE_ENABLED`    | `false`        | `true` activa outbox; requiere correo y claves de cifrado. Worker separado: mail-queue.md               |
+| `ADVANCED_ABUSE_MODE`   | `observe`      | `off`, `observe`; `enforce` rechaza arranque                                                            |
+| `SECURITY_CLEANUP_MODE` | `off`          | `dry-run` y `apply` disponibles mediante ejecución explícita; nunca eliminan cuentas                    |
 
 Los modos desactivados no requieren claves de MFA/CAPTCHA/cola. Abuso avanzado obligatorio continúa reservado; el mantenimiento ya dispone de simulación y aplicación por lotes. La cola ya está implementada, desactivada por defecto; ver mail-queue.md. CAPTCHA adaptativo ya está implementado; su aplicación sigue desactivada y su activación exige configuración completa (ver adaptive-captcha.md). MFA ya valida claves y permite inscripción voluntaria sin activar su obligatoriedad. Las cuotas actuales nunca dependen de estas variables. Los contadores separan vencimiento lógico y retención física; ver security-maintenance.md.
 

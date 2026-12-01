@@ -23,13 +23,22 @@ Implementado: entidad `LinkedCommunity` en la colección `linkedcommunities`, si
 Ubicación:
 
 ```json
-{"mode":"none"}
+{ "mode": "none" }
 ```
+
 ```json
-{"mode":"church"}
+{ "mode": "church" }
 ```
+
 ```json
-{"mode":"custom","custom":{"commune":"Providencia","address":"Dirección del grupo","coordinates":{"type":"Point","coordinates":[-70.61,-33.43]}}}
+{
+  "mode": "custom",
+  "custom": {
+    "commune": "Providencia",
+    "address": "Dirección del grupo",
+    "coordinates": { "type": "Point", "coordinates": [-70.61, -33.43] }
+  }
+}
 ```
 
 En `custom`, comuna es obligatoria; dirección, coordenadas, ciudad, región, código postal chileno de 7 dígitos y countryCode `CL` son opcionales. Coordenadas en orden longitud/latitud y rangos válidos. `none` y `church` rechazan `custom`: cambiar de modo elimina la ubicación propia anterior. No se guarda ni consulta la ubicación personal de usuarios.
@@ -52,15 +61,15 @@ En una respuesta pública, `church` se resuelve dinámicamente como `{mode:"chur
 
 Base `/api`. Las consultas públicas no requieren autenticación. Los endpoints privados requieren `Authorization: Bearer <token>`.
 
-| Método y ruta | Función |
-| --- | --- |
-| `POST /communities` | Crear borrador, respuesta 201 |
-| `GET /communities/manage` | Listar comunidades administrables; cada fila incluye la referencia interna mínima `church: {_id,name}` de su iglesia de origen |
-| `GET /communities/manage/:id` | Ficha administrativa con versión y ETag |
-| `PATCH /communities/:id` | Editar campos de contenido, respuesta 200 |
-| `PATCH /communities/:id/status` | Cambiar publicación, respuesta 200 |
-| `GET /communities` | Listado público |
-| `GET /communities/:id` | Ficha pública, o 404 si no está disponible |
+| Método y ruta                   | Función                                                                                                                        |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| `POST /communities`             | Crear borrador, respuesta 201                                                                                                  |
+| `GET /communities/manage`       | Listar comunidades administrables; cada fila incluye la referencia interna mínima `church: {_id,name}` de su iglesia de origen |
+| `GET /communities/manage/:id`   | Ficha administrativa con versión y ETag                                                                                        |
+| `PATCH /communities/:id`        | Editar campos de contenido, respuesta 200                                                                                      |
+| `PATCH /communities/:id/status` | Cambiar publicación, respuesta 200                                                                                             |
+| `GET /communities`              | Listado público                                                                                                                |
+| `GET /communities/:id`          | Ficha pública, o 404 si no está disponible                                                                                     |
 
 Filtros de listado: `churchId`, `type`, `q` (nombre, búsqueda literal sin distinguir mayúsculas), `page` (1–10000, por defecto 1), `limit` (1–100, por defecto 20). Solo administración admite `status`. Orden estable por nombre e ID. Un filtro administrativo explícito de iglesia ajena responde 403; el listado sin filtro solo devuelve iglesias asignadas. En administración, la relación `church` contiene solo ID y nombre de la iglesia propietaria para contextualizar cada resultado; no se añade a la respuesta pública, que ya conserva su relación `church` pública.
 
@@ -75,15 +84,16 @@ POST /api/communities
 Authorization: Bearer <token>
 Content-Type: application/json
 ```
+
 ```json
 {
-  "churchId":"<id de iglesia asignada>",
-  "name":"Ministerio de Jóvenes",
-  "type":"youth",
-  "description":"Encuentros de comunidad y servicio.",
-  "audience":["Jóvenes"],
-  "leaders":[{"name":"Responsable de ejemplo","role":"Coordinación"}],
-  "location":{"mode":"church"}
+  "churchId": "<id de iglesia asignada>",
+  "name": "Ministerio de Jóvenes",
+  "type": "youth",
+  "description": "Encuentros de comunidad y servicio.",
+  "audience": ["Jóvenes"],
+  "leaders": [{ "name": "Responsable de ejemplo", "role": "Coordinación" }],
+  "location": { "mode": "church" }
 }
 ```
 
@@ -95,8 +105,9 @@ Authorization: Bearer <token>
 If-Match: "1"
 Content-Type: application/json
 ```
+
 ```json
-{"description":"Descripción actualizada"}
+{ "description": "Descripción actualizada" }
 ```
 
 `If-Match` es obligatorio en ambos PATCH. Usa la versión de la última respuesta administrativa o su ETag. El servidor compara e incrementa la versión en una actualización atómica; dos escrituras con la misma versión no pueden sobrescribirse: una obtiene 409. Ante conflicto, vuelve a consultar y reconcilia los cambios; no reintentes ciegamente.
@@ -111,8 +122,9 @@ Authorization: Bearer <token>
 If-Match: "2"
 Content-Type: application/json
 ```
+
 ```json
-{"status":"published"}
+{ "status": "published" }
 ```
 
 Usa `archived` o `draft` para las otras acciones. No existe borrado físico desde esta API.
@@ -136,7 +148,6 @@ Para una prueba manual, utiliza un servidor local conectado a una base desechabl
 
 Pendientes deliberados: eventos, membresía/seguimiento de comunidades y permisos de equipos específicos. No hay migración de iglesias ni despliegue automático.
 
-
 ## Administración web y fotos
 
 Desde Administración → Comunidades → Administrar una iglesia, usa “Ficha de la iglesia” o “Comunidades vinculadas”. La nueva sección lista solo las comunidades de esa iglesia, con filtros de nombre, tipo y estado y paginación. El formulario agrupa responsables/contacto, ubicación y multimedia en secciones desplegables. Los errores conservan respuestas; una versión en conflicto requiere recargar explícitamente. Salir con cambios pendientes solicita confirmación, también al navegar con el historial del navegador. Cerrar la pestaña muestra el aviso del navegador; no se promete recuperación después de confirmar la salida.
@@ -149,7 +160,6 @@ Guarda primero el borrador para habilitar “Subir foto”. El recortador compar
 
 Prueba de navegador local desde `Frontend`: `npm.cmd run test:linked`. Crea MongoDB, servidor API y Vite temporales con cuentas ficticias de admin y representantes; verifica creación, edición, error de guardado, confirmación de salida, vista previa privada, recorte y subida con proveedor simulado, reordenamiento por teclado, eliminación antes de guardar, publicación, archivado, filtros, bloqueo de publicación con iglesia borrador y presentación móvil. No usa producción. Regresión de ficha de iglesia: `node test/publication.cjs` y `node test/manage.cjs`.
 
-
 ## Presentación pública
 
 - `/#/iglesia/:churchId`: la ficha de iglesia incorpora “Comunidades vinculadas” con tarjetas de nombre, tipo, imagen opcional y descripción breve. Consulta `GET /api/communities?churchId=...&page=...&limit=6`; pagina los resultados y oculta toda la sección cuando no hay comunidades visibles. Durante la consulta muestra un estado de carga y, si falla, un aviso con reintento, sin presentar el fallo como ausencia de comunidades.
@@ -161,10 +171,10 @@ Prueba de navegador local desde `Frontend`: `npm.cmd run test:linked`. Crea Mong
 
 Verificación de navegador desde `Frontend`: `npm.cmd run test:public-communities`. Usa MongoDB y servidores temporales, navegación anónima desde iglesia y por enlace directo, validación de privacidad, marcos y zoom, vista móvil, ausencia de secciones vacías, iglesias ocultas y error con reintento. Capturas locales en `Frontend/.cache/journey/linked-public-desktop.png` y `linked-public-mobile.png` (datos ficticios). No necesita Atlas ni credenciales reales.
 
-
 ## Reuniones y horarios (2026-10-23)
 
 Campo opcional `schedules` en creación y PATCH, conservando If-Match y los permisos actuales:
+
 - `{ "mode": "none" }`: sin horarios (predeterminado para datos existentes).
 - `{ "mode": "church" }`: muestra todas las reuniones actuales de la iglesia de origen. Es una referencia dinámica, no una copia ni una selección de otra iglesia.
 - `{ "mode": "custom", "meetings": [...] }`: reuniones propias con el mismo contrato de tipo, público, modalidad, dirección/enlace, frecuencia, notas y arreglo schedule (day, startTime, durationMinutes) de la iglesia.
@@ -173,20 +183,19 @@ La administración reutiliza el editor de reuniones; oculta el control de avisos
 
 Pruebas: `node --test Backend/test/linked-communities.test.js` verifica herencia dinámica, horarios propios, validación y privacidad. `node Frontend/test/linked-communities.cjs` comprueba edición, horarios, vista previa, permisos, borradores, publicación y móvil. Las tarjetas de administración presentan título y estado juntos.
 
-
 ### Selección de reuniones y logos
+
 - `schedules: {mode:"church", meetingIds:["UUID"]}` hereda únicamente las reuniones seleccionadas. `[]` no muestra ninguna; omitir meetingIds conserva la herencia completa de registros antiguos. IDs ajenos o eliminados se rechazan al guardar. Si una reunión seleccionada se elimina después, desaparece públicamente sin sustituirse por otra.
 - Las reuniones de iglesia incorporan `id` UUID estable. Se debe conservar al editar/reordenar. `POST /churches/:id/meeting-identifiers`, con permisos de administración de esa iglesia e If-Match, completa identificadores antiguos, incrementando versión sin alterar publicación. El editor vinculado lo utiliza al preparar la lista; volver a Ficha recarga la versión.
 - Multimedia de comunidades admite `category: facilities|logo`; de iglesias añade `logo` a las categorías existentes. Upload de comunidad admite `?category=logo&frame=square`. Se conservan límites, permisos, recorte, posición, orden y control de versión. El marco inicial de logo es cuadrado.
 - Logos se muestran junto a identidad en fichas públicas. Para ti y búsqueda de iglesias priorizan el primer logo o banner según el orden de recursos; luego aplican los fallbacks existentes. No se añade un nuevo recomendador de comunidades vinculadas.
 - Comprobación: linked-communities.test.js (contrato, IDs, privacidad), linked-communities.cjs (logo con proveedor simulado y selección), public-profiles.cjs (logos en fichas, marcos y móvil). Sin servicios reales ni cambios de datos productivos.
 
-
 ### Ubicación explícita de recursos
+
 `media[].section` separa ubicación y categoría: `logo` (junto al nombre), `banner` (cabecera), `facilities` (Visítanos/ubicación), `meetings`, `activities` (Vida en comunidad/Sobre la comunidad), `recommendation` (tarjeta); además `representatives` solo en iglesias y `gallery` solo en comunidades. Un logo puede ubicarse en Reuniones sin dejar de ser logo. Los retratos en Representantes requieren asociación válida.
 El selector **Mostrar en** de cada recurso conserva su sección al reordenar. La secuencia global solo determina el orden relativo entre recursos de la misma sección. Una tarjeta usa la primera imagen de su sección. No hay duplicación automática en otras secciones. Cambiar categoría no cambia una sección ya seleccionada.
 Sin `section`, los recursos antiguos conservan su ubicación por categoría y las tarjetas mantienen su fallback previo. Seleccionar una sección elimina ese fallback para ese recurso. Los campos se conservan en las APIs públicas y administrativas sin cambiar permisos ni límites.
-
 
 ## Eliminación y orden de presentación
 
@@ -196,16 +205,16 @@ Sin `section`, los recursos antiguos conservan su ubicación por categoría y la
 - Las fotos y enlaces dejan de formar parte de la ficha, pero los archivos remotos no se destruyen (mismo alcance que la eliminación de referencias multimedia existente). Una URL de comunidad eliminada devuelve 404. No hay recuperación de esta acción en la interfaz.
 - Sin pruebas, compilación, envíos ni operaciones sobre datos de producción en esta entrega.
 
-
 ### Orden mediante flechas
+
 La interfaz reemplaza los campos numéricos por Subir/Bajar. `POST /communities/:id/move` recibe `{direction:"up"|"down"}` y `If-Match`. Verifica permiso de contenido y mueve una posición dentro de toda la iglesia, incluidos borradores y archivadas. Intercambia las posiciones de las dos comunidades involucradas en una transacción; admite cruces entre páginas. Si hay posiciones antiguas repetidas, normaliza únicamente las posiciones que cambian mediante una operación en bloque. Las flechas se deshabilitan con filtros para no confundir el orden parcial con el completo. El catálogo público conserva el orden relativo de las publicadas. `displayOrder` sigue siendo un dato interno compatible con el contrato previo.
 
-
 ### Fotos antes de completar la ficha
+
 La selección y el recorte están habilitados en comunidades nuevas. Al confirmar el recorte, si todavía no existe ID, se crea un borrador mínimo con el nombre escrito (o «Comunidad sin nombre») y tipo; luego se utiliza la subida autenticada existente. No se publica. Los campos locales se conservan y se guardan por separado; si falla la subida, el ID creado se conserva para reintentar sin duplicarlo. Se mantienen cuotas, permisos y límite de siete recursos.
 
-
 ### Limpieza de administración — 16 de noviembre de 2026
+
 El movimiento lee solo ID, nombre, versión y posición (máximo 10001 para detectar el límite), con el mismo orden MongoDB del listado. Con posiciones únicas escribe dos comunidades; con empates heredados normaliza las posiciones que realmente cambian. Todas las escrituras comprueban versiones dentro de la transacción y se revierten si existe un conflicto.
 
 `relationRevision` es un contador interno no editable y excluido de las lecturas de Mongoose y del listado de administración. La actualización de un evento asociado lo incrementa transaccionalmente para coordinarse con la eliminación de la comunidad, sin incrementar su `version` editorial ni `updatedAt`. Si falla la versión del evento, la excepción se produce dentro de la transacción y revierte también ese contador.

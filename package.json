@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "prettier": "3.10.1"
+  },
+  "scripts": {
+    "format:check": "prettier --check \"Backend/src/**/*.{js,cjs,mjs,jsx,css,html}\" \"Backend/scripts/**/*.{js,cjs,mjs,jsx,css,html}\" \"Backend/test/**/*.{js,cjs,mjs,jsx,css,html}\" \"Frontend/src/**/*.{js,cjs,mjs,jsx,css,html}\" \"Frontend/test/**/*.{js,cjs,mjs,jsx,css,html}\" \"Frontend/vite.config.js\"",
+    "format:write": "prettier --write \"Backend/src/**/*.{js,cjs,mjs,jsx,css,html}\" \"Backend/scripts/**/*.{js,cjs,mjs,jsx,css,html}\" \"Backend/test/**/*.{js,cjs,mjs,jsx,css,html}\" \"Frontend/src/**/*.{js,cjs,mjs,jsx,css,html}\" \"Frontend/test/**/*.{js,cjs,mjs,jsx,css,html}\" \"Frontend/vite.config.js\""
+  }
+}

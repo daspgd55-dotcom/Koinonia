@@ -20,18 +20,18 @@ Inicia sesión con tu administrador existente y su contraseña habitual. El pane
 
 El panel usa la API real y la base configurada en `.env`: los cambios que hagas aquí sí se guardan. Para este recorrido crea una comunidad ficticia propia, identificada como prueba.
 
-| Paso | Acción | Resultado esperado |
-|---|---|---|
-| Consulta pública | Abre Catálogo público; busca por nombre o comuna y cambia de página. | Solo aparecen fichas activas publicadas o verificadas. |
-| Consulta geográfica | Abre los filtros geográficos e indica latitud, longitud y radio en kilómetros. | Resultados dentro del radio, con distancia; por ejemplo Santiago: latitud -33.45, longitud -70.65. |
-| Crear | Inicia sesión, pulsa Nueva comunidad y completa nombre, comuna y coordenadas. | Guarda un borrador y abre su ficha con ID y versión. |
-| Consultar borrador | En Gestión privada, busca el nombre recién creado. | Se ve allí aunque todavía no aparezca en el catálogo público. |
-| Editar | Cambia descripción y guarda. Cierra y vuelve a abrir la ficha. | Persiste la descripción y aumenta la versión. |
-| Validar publicación | Intenta publicar una ficha incompleta. | La API enumera los datos esenciales faltantes. |
-| Publicar | Completa dirección, denominación, doctrina, reunión, responsable, fuente y autorización; guarda y pulsa Publicar como administrador. | Aparece en el catálogo público. Para el registro ficticio usa datos explícitamente de prueba. |
-| Verificar | Como administrador, pulsa Verificar. | Cambia a verificada. Es una decisión humana, no una validación automática de la información. |
-| Desactivar | Pulsa Desactivar y confirma. | Desaparece de la consulta pública y del filtro Activas, pero sus datos se conservan. |
-| Restaurar | En Gestión privada selecciona Desactivadas, abre la ficha y pulsa Restaurar como borrador. | Vuelve a Activas en borrador; requiere publicación de nuevo. |
+| Paso                | Acción                                                                                                                               | Resultado esperado                                                                                 |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------- |
+| Consulta pública    | Abre Catálogo público; busca por nombre o comuna y cambia de página.                                                                 | Solo aparecen fichas activas publicadas o verificadas.                                             |
+| Consulta geográfica | Abre los filtros geográficos e indica latitud, longitud y radio en kilómetros.                                                       | Resultados dentro del radio, con distancia; por ejemplo Santiago: latitud -33.45, longitud -70.65. |
+| Crear               | Inicia sesión, pulsa Nueva comunidad y completa nombre, comuna y coordenadas.                                                        | Guarda un borrador y abre su ficha con ID y versión.                                               |
+| Consultar borrador  | En Gestión privada, busca el nombre recién creado.                                                                                   | Se ve allí aunque todavía no aparezca en el catálogo público.                                      |
+| Editar              | Cambia descripción y guarda. Cierra y vuelve a abrir la ficha.                                                                       | Persiste la descripción y aumenta la versión.                                                      |
+| Validar publicación | Intenta publicar una ficha incompleta.                                                                                               | La API enumera los datos esenciales faltantes.                                                     |
+| Publicar            | Completa dirección, denominación, doctrina, reunión, responsable, fuente y autorización; guarda y pulsa Publicar como administrador. | Aparece en el catálogo público. Para el registro ficticio usa datos explícitamente de prueba.      |
+| Verificar           | Como administrador, pulsa Verificar.                                                                                                 | Cambia a verificada. Es una decisión humana, no una validación automática de la información.       |
+| Desactivar          | Pulsa Desactivar y confirma.                                                                                                         | Desaparece de la consulta pública y del filtro Activas, pero sus datos se conservan.               |
+| Restaurar           | En Gestión privada selecciona Desactivadas, abre la ficha y pulsa Restaurar como borrador.                                           | Vuelve a Activas en borrador; requiere publicación de nuevo.                                       |
 
 Editar una ficha publicada conserva su visibilidad; una verificada queda publicada hasta nueva verificación. El paso a borrador es explícito. Las iglesias importadas pueden carecer de información institucional requerida para publicar; no inventes esa información para superar la validación.
 
@@ -68,7 +68,6 @@ La prueba crea cuentas e iglesias ficticias en su base temporal, recorre creaci�
 
 `seed.js` vuelve a exigir un administrador activo existente y solo añade los tres registros ficticios si faltan. No crea cuentas, cambia contraseñas ni sobrescribe iglesias existentes. No necesitas ejecutarlo de nuevo para usar este panel.
 
-
 ## Buscar iglesias: filtros y presentación
 
 `GET /api/churches/search` acepta `sort=name|distance`. Sin `sort`, conserva el comportamiento anterior: nombre sin coordenadas y cercanía con coordenadas. `distance` requiere `lat` y `lng`; el radio sigue aplicándose incluso al ordenar por nombre. El orden se calcula en el servidor antes de paginar, con `_id` como desempate.
@@ -78,7 +77,6 @@ En escritorio se muestran los filtros laterales; en móvil están cerrados inici
 Las tarjetas usan fotos públicas (banner, instalaciones o imágenes antiguas sin categoría), respetando su punto focal, con ilustración de respaldo si faltan o fallan. Muestran un horario informado y hasta dos actividades. El mapa indica las ubicaciones de la página actual y el total de resultados.
 
 Verificación local: `cd Frontend`, `npm run test:explore`, `npm run build`; en Backend, `npm test`. La prueba de búsqueda utiliza MongoDB temporal y navegador aislado; cubre filtros removibles, datos de tarjetas, orden, paginación, GPS permitido/denegado, mapa sin red, reintento, regreso desde ficha y panel móvil.
-
 
 ## Para ti y navegación móvil
 

@@ -92,9 +92,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530b02a",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 11,
@@ -166,9 +164,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530af79",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 21,
@@ -195,9 +191,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530b01a",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 24,
@@ -206,9 +200,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afbc",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 26,
@@ -217,9 +209,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530b010",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 27,
@@ -264,9 +254,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afd0",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 32,
@@ -374,10 +362,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530af50",
-      "conflicts": [
-        "identification.name",
-        "identification.description"
-      ]
+      "conflicts": ["identification.name", "identification.description"]
     },
     {
       "row": 48,
@@ -395,10 +380,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530b011",
-      "conflicts": [
-        "identification.name",
-        "contact.phone"
-      ]
+      "conflicts": ["identification.name", "contact.phone"]
     },
     {
       "row": 50,
@@ -421,9 +403,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530b038",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 52,

@@ -16,13 +16,13 @@ Segundo informe report-2026-11-23T04-43-59-677Z.json: lote completo en 55,688 se
 
 ## Resultados separados
 
-| Medida | Ajuste | Final |
-|---|---:|---:|
-| Interpretación de condiciones/aclaración correcta | 19/20 | 8/8 |
-| Recuperaciones ejecutadas | 15 | 8 |
-| Diferencias frente a filtros esperados | 0/15 | 0/8 |
-| Etiqueta temática esperada en primeros 3 candidatos | 6/6 | 2/2 |
-| Consultas sin evidencia con abstención de resultados principales | 2/2 | 2/2 |
+| Medida                                                           | Ajuste | Final |
+| ---------------------------------------------------------------- | -----: | ----: |
+| Interpretación de condiciones/aclaración correcta                |  19/20 |   8/8 |
+| Recuperaciones ejecutadas                                        |     15 |     8 |
+| Diferencias frente a filtros esperados                           |   0/15 |   0/8 |
+| Etiqueta temática esperada en primeros 3 candidatos              |    6/6 |   2/2 |
+| Consultas sin evidencia con abstención de resultados principales |    2/2 |   2/2 |
 
 Cinco consultas fueron bloqueadas: cuatro correctamente por contradicción/condición desconocida y una por sinonimia no reconocida. Diez de once pares preservan interpretación de condiciones y aclaración. Esa comparación no exige igualdad de intereses textuales ni de rankings.
 

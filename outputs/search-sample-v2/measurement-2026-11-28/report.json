@@ -1,0 +1,60 @@
+{
+  "at": "2026-11-28T03:34:58.295Z",
+  "model": {
+    "model": "embeddinggemma:latest",
+    "digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "dimensions": 768,
+    "formatVersion": "embeddinggemma-retrieval-v1"
+  },
+  "planHash": "40e4c7a90368533fe0b6441a100f93b6b828c5aef8739e5cba8380bf96668f67",
+  "sourceStatus": "historical-preview-not-refreshed-missing-env",
+  "documents": 12,
+  "batches": [
+    {
+      "characters": 962,
+      "elapsedMs": 6275,
+      "batches": [
+        {
+          "count": 4,
+          "elapsedMs": 6275,
+          "promptTokens": 236,
+          "loadNs": 5714608400
+        }
+      ]
+    },
+    {
+      "characters": 939,
+      "elapsedMs": 448,
+      "batches": [
+        {
+          "count": 4,
+          "elapsedMs": 448,
+          "promptTokens": 230,
+          "loadNs": 9695600
+        }
+      ]
+    },
+    {
+      "characters": 401,
+      "elapsedMs": 261,
+      "batches": [
+        {
+          "count": 4,
+          "elapsedMs": 261,
+          "promptTokens": 117,
+          "loadNs": 10240200
+        }
+      ]
+    }
+  ],
+  "totalCorpus": 1092,
+  "totalInputCharacters": 160233,
+  "estimateMsByCharacters": 84779.99776119403,
+  "estimateMsByDocuments": 96778.5,
+  "limitations": [
+    "12 non-random documents, no retrieval evaluation",
+    "First batch includes possible model loading",
+    "Estimate excludes MongoDB and final validation",
+    "No full corpus or vectors activated"
+  ]
+}

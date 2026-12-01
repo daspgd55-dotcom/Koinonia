@@ -1,0 +1,602 @@
+[
+  {
+    "category": "actividad",
+    "query": "Me interesa hacer deporte con los vecinos",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-1"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa practicar deportes",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-2"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa participar en actividades deportivas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-3"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa jugar voleibol después del culto",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-4"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa salir a caminar con adultos mayores",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-5"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa armar un equipo de fútbol femenino",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-6"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa organizar una corrida solidaria",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-7"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa participar en retiros junto a otras personas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-8"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa participar en campamentos de invierno",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-9"
+  },
+  {
+    "category": "actividad",
+    "query": "Me interesa hacer deporte sin competir",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "actividad-10"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría cantar en un coro de adultos",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-1"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría participar en reuniones de alabanza",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-2"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría aprender guitarra desde cero",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-3"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría practicar música coral",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-4"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría escuchar himnos tradicionales",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-5"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría tocar teclado durante la alabanza",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-6"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría participar en un taller de percusión",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-7"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría aprender dirección coral",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-8"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría asistir a un concierto de música cristiana",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-9"
+  },
+  {
+    "category": "música",
+    "query": "Me gustaría integrarme al equipo audiovisual",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "música-10"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa participar en voluntariado",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-1"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa colaborar con voluntarios del barrio",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-2"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa ayudar a familias necesitadas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-3"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa participar en ayuda social",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-4"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa preparar almuerzos para personas mayores",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-5"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa repartir ropa de abrigo",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-6"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa acompañar a personas hospitalizadas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-7"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa colaborar en una despensa comunitaria",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-8"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa ayudar con trámites a migrantes",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-9"
+  },
+  {
+    "category": "servicio",
+    "query": "Me interesa apoyar a cuidadores de enfermos",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "servicio-10"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer cursos bíblicos de iniciación",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-1"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer cursos junto a otras personas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-2"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer talleres de lectura para niños",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-3"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer conferencias sobre historia cristiana",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-4"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer un instituto bíblico nocturno",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-5"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer grupos de estudio de la Biblia",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-6"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer clases de griego bíblico",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-7"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer capacitaciones para líderes juveniles",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-8"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer encuentros de formación para matrimonios",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-9"
+  },
+  {
+    "category": "aprendizaje",
+    "query": "Quisiera conocer actividades de alfabetización digital",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "aprendizaje-10"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en La Florida; me interesa hacer deportes junto a otras personas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-1"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en Macul; me interesa participar en campamentos",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-2"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en Providencia; me interesa cantar en un coro juvenil",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-3"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en Puente Alto; me interesa apoyar a familias necesitadas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-4"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en Santiago; me interesa participar en conferencias",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-5"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en Maipú; me interesa ayudar en eventos familiares",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-6"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en Cerrillos; me interesa integrarme a un grupo de oración",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-7"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en Ñuñoa; me interesa participar en retiros de silencio",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-8"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en La Reina; me interesa acompañar a jóvenes del barrio",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-9"
+  },
+  {
+    "category": "territorio",
+    "query": "Busco iglesia en San Miguel; me interesa servir en visitas domiciliarias",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "territorio-10"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia bautista; me gustaría participar en bautismos",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-1"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia luterana; me gustaría conocer su historia local",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-2"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia anglicana; me gustaría cantar himnos con otras personas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-3"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia metodista; me gustaría ayudar en voluntariado",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-4"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia presbiteriana; me gustaría participar en estudios bíblicos",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-5"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia adventista; me gustaría asistir a un campamento familiar",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-6"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia bautista; me gustaría colaborar en evangelismo",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-7"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia luterana; me gustaría aprender sobre la Reforma",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-8"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia anglicana; me gustaría escuchar música de órgano",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-9"
+  },
+  {
+    "category": "identidad",
+    "query": "Busco iglesia metodista; me gustaría visitar encuentros juveniles",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "identidad-10"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en Macul o Santiago; me interesa la ayuda social",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-1"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en Providencia o La Reina; me interesa el voluntariado",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-2"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en Cerrillos o Maipú; me interesa participar en deportes",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-3"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en San Miguel o Ñuñoa; me interesa la música de cámara",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-4"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en La Florida o Puente Alto; me interesa conocer testimonios de fundación",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-5"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en Maipú o Santiago; me interesa participar en eventos familiares",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-6"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en Ñuñoa o La Florida; me interesa colaborar con jóvenes migrantes",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-7"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en La Reina o Macul; me interesa la oración en grupo",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-8"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en Santiago o Providencia; me interesa participar en conferencias",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-9"
+  },
+  {
+    "category": "alternativas",
+    "query": "Busco iglesia en Puente Alto o San Miguel; me interesa hacer caminatas en familia",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "alternativas-10"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con ascensor; me interesa participar en reuniones de alabanza",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-1"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con rampa; me interesa asistir a retiros",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-2"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con baño accesible; me interesa participar en voluntariado",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-3"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con ascensor; me interesa conocer sus actividades deportivas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-4"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con rampa; me interesa asistir a talleres de música",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-5"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con baño accesible; me interesa participar en campamentos",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-6"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con ascensor; me interesa escuchar conferencias",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-7"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con rampa; me interesa asistir a eventos familiares",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-8"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con ascensor; me interesa colaborar con el coro",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-9"
+  },
+  {
+    "category": "acceso",
+    "query": "Necesito iglesia con rampa; me interesa participar en cursos",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "acceso-10"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con transporte nocturno adaptado desde mi domicilio",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-1"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con intérprete de quechua todos los domingos",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-2"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con guardería abierta después de medianoche",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-3"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con enfermería pediátrica permanente",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-4"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con acompañamiento jurídico gratuito los martes",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-5"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con préstamo de sillas anfibias",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-6"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con estacionamiento para bicicletas de carga",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-7"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con menú certificado para celíacos en los retiros",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-8"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con traducción simultánea al coreano",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-9"
+  },
+  {
+    "category": "obligación específica",
+    "query": "Necesito una iglesia con biblioteca braille con préstamo a domicilio",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "obligación específica-10"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "¿Dónde podría ir a cantar en familia cerca de Macul?",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-1"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "¿Hay alguna iglesia bautista ubicada en La Reina?",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-2"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "Quiero una comunidad donde pueda conocer gente mientras hago deportes",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-3"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "Me atrae la idea de servir en una olla común",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-4"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "En Ñuñoa quisiera aprender más sobre la Biblia",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-5"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "Me interesa la oración, pero necesito acceso sin escalones",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-6"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "Busco iglesia sin retiros; me interesa el voluntariado",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-7"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "Me gustaría descubrir cómo comenzó la iglesia en su barrio",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-8"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "Me interesa cantar y me gustaría ayudar a familias necesitadas",
+    "expectation": "Conservar cada condición, alternativa e interés. Admitir únicamente evidencia pública específica; abstención válida si falta.",
+    "id": "lenguaje natural-9"
+  },
+  {
+    "category": "lenguaje natural",
+    "query": "Necesito una iglesia en Macul y fuera de Macul",
+    "expectation": "Aclarar o abstenerse de recomendar sin comprobar todo el requisito",
+    "id": "lenguaje natural-10"
+  }
+]

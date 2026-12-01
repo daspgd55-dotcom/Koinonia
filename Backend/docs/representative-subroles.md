@@ -4,12 +4,12 @@ Implementado en backend y administración web. No cambia los roles globales `use
 
 ## Funciones
 
-| Subrol por iglesia | Ficha, imágenes y configuración de iglesia | Comunidades y eventos, incluidas colaboraciones | Experiencias | Visitas | Equipo |
-| --- | --- | --- | --- | --- | --- |
-| `administrator` | Sí | Sí | Sí | Sí* | Asigna usuarios existentes a editor, moderador o bienvenida |
-| `moderator` | No | No | Sí | Sí* | No |
-| `editor` | No | Sí | No | No | No |
-| `welcome` | No | No | No | Sí* | No |
+| Subrol por iglesia | Ficha, imágenes y configuración de iglesia | Comunidades y eventos, incluidas colaboraciones | Experiencias | Visitas | Equipo                                                      |
+| ------------------ | ------------------------------------------ | ----------------------------------------------- | ------------ | ------- | ----------------------------------------------------------- |
+| `administrator`    | Sí                                         | Sí                                              | Sí           | Sí*     | Asigna usuarios existentes a editor, moderador o bienvenida |
+| `moderator`        | No                                         | No                                              | Sí           | Sí*     | No                                                          |
+| `editor`           | No                                         | Sí                                              | No           | No      | No                                                          |
+| `welcome`          | No                                         | No                                              | No           | Sí*     | No                                                          |
 
 El administrador global conserva todas las funciones y es el único que asigna, sustituye o retira representantes administradores. Los responsables informativos del perfil no obtienen permisos.
 

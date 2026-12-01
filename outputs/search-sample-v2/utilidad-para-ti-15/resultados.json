@@ -1,0 +1,666 @@
+{
+  "timestamp": "2026-11-30T23:25:07.837Z",
+  "route": "/local/discovery-description",
+  "count": 101,
+  "planHash": "6afb4c45e5f13f8321eb658a1294682cad96cdb5977ae54770da14f89531a866",
+  "versions": {
+    "church-embedding-document.lab.js": "185e154b6e8fbdee4d3e6db63633db17a8f47def92eab3d7b5c83eb6038f9fb0",
+    "church.service.js": "6dcadeabf9a58763bb02f95003acd589214cc046580d09b1d2221fc926151790",
+    "local-embeddings.lab.js": "9d4ae7128561348fce90ff7b53628d117df9cfecb6a9770a6ef756242f04f7ba",
+    "selection": "f1cc15f780609a6eea75fd109674715576d404501e3e4f356d896a0dd90626ec",
+    "pipeline": "0ed58d28716476249e16819b22b9fe90467f73efccd015563ca10c4661d7f15c"
+  },
+  "expectationsHash": "e556f903779926d93007bf1e9add0b803313742abc94ab6fbce1d1d2b94ccae3",
+  "results": [
+    {
+      "query": "Me cambié a Providencia y quiero una iglesia con grupo chico.",
+      "status": "reformulate",
+      "total": 0,
+      "elapsedMs": 79,
+      "diagnostics": {
+        "query": "Me cambié a Providencia y quiero una iglesia con grupo chico.",
+        "interpretationMs": 4,
+        "pending": [
+          "Me cambié a Providencia",
+          "quiero una iglesia con grupo chico."
+        ],
+        "criteria": []
+      },
+      "top": []
+    },
+    {
+      "query": "¿Hay alguna iglesia en La Florida con estudio bíblico?",
+      "status": "results",
+      "total": 1,
+      "elapsedMs": 1719,
+      "diagnostics": {
+        "query": "¿Hay alguna iglesia en La Florida con estudio bíblico?",
+        "interpretationMs": 1,
+        "criteria": [
+          {
+            "field": "location.commune",
+            "value": "La Florida",
+            "polarity": "include"
+          },
+          {
+            "field": "meetingTypes",
+            "value": "Estudio bíblico",
+            "polarity": "include"
+          }
+        ],
+        "interests": [],
+        "retrievalMs": 1707,
+        "exploratory": 0,
+        "held": 100,
+        "reason": "not_requested"
+      },
+      "top": [
+        {
+          "position": 1,
+          "id": "6ac9b9225017eda79d91466c",
+          "name": "Iglesia Bíblica Alma",
+          "explanation": "La iglesia está en La Florida. La ficha declara «Estudio bíblico».",
+          "evidence": {
+            "churchId": "6ac9b9225017eda79d91466c",
+            "requirements": [
+              {
+                "field": "location.commune",
+                "value": "La Florida",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_single_value",
+                "evidence": {
+                  "field": "location.commune",
+                  "value": "La Florida",
+                  "updatedAt": "2026-11-15T19:14:26.208Z",
+                  "churchVersion": 64
+                }
+              },
+              {
+                "field": "meetingTypes",
+                "value": "Estudio bíblico",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "meetingTypes",
+                  "value": "Estudio bíblico",
+                  "updatedAt": "2026-11-15T19:14:26.208Z",
+                  "churchVersion": 64
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "Que tenga estacionamiento y reunión de oración en Providencia.",
+      "status": "results",
+      "total": 1,
+      "elapsedMs": 1501,
+      "diagnostics": {
+        "query": "Que tenga estacionamiento y reunión de oración en Providencia.",
+        "interpretationMs": 3,
+        "criteria": [
+          {
+            "field": "location.parkingAvailability",
+            "value": "yes",
+            "polarity": "include"
+          },
+          {
+            "field": "meetingTypes",
+            "value": "Reunión de oración",
+            "polarity": "include"
+          },
+          {
+            "field": "location.commune",
+            "value": "Providencia",
+            "polarity": "include"
+          }
+        ],
+        "interests": [],
+        "retrievalMs": 1490,
+        "exploratory": 0,
+        "held": 100,
+        "reason": "not_requested"
+      },
+      "top": [
+        {
+          "position": 1,
+          "id": "ecf847447c3510c9841b862b",
+          "name": "Iglesia Evangélica Senderos de Gracia",
+          "explanation": "La ficha indica que dispone de estacionamiento. La ficha declara «Reunión de oración». La iglesia está en Providencia.",
+          "evidence": {
+            "churchId": "ecf847447c3510c9841b862b",
+            "requirements": [
+              {
+                "field": "location.parkingAvailability",
+                "value": "yes",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_yes",
+                "evidence": {
+                  "field": "location.parkingAvailability",
+                  "value": "yes",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              },
+              {
+                "field": "meetingTypes",
+                "value": "Reunión de oración",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "meetingTypes",
+                  "value": "Reunión de oración",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              },
+              {
+                "field": "location.commune",
+                "value": "Providencia",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_single_value",
+                "evidence": {
+                  "field": "location.commune",
+                  "value": "Providencia",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "Busco una iglesia con retiros, me interesa la música y también me gustaría ayudar a mis vecinos.",
+      "status": "empty",
+      "total": 0,
+      "elapsedMs": 1396,
+      "diagnostics": {
+        "query": "Busco una iglesia con retiros, me interesa la música y también me gustaría ayudar a mis vecinos.",
+        "interpretationMs": 1,
+        "criteria": [
+          {
+            "field": "community.activities",
+            "value": "Retiros",
+            "polarity": "include"
+          }
+        ],
+        "interests": [
+          "la música",
+          "ayudar a mis vecinos"
+        ],
+        "retrievalMs": 1389,
+        "exploratory": 6,
+        "held": 95,
+        "reason": "insufficient_evidence"
+      },
+      "top": []
+    },
+    {
+      "query": "Quiero una comunidad con campamentos y bautismos.",
+      "status": "results",
+      "total": 2,
+      "elapsedMs": 1631,
+      "diagnostics": {
+        "query": "Quiero una comunidad con campamentos y bautismos.",
+        "interpretationMs": 1,
+        "criteria": [
+          {
+            "field": "community.activities",
+            "value": "Campamentos",
+            "polarity": "include"
+          },
+          {
+            "field": "community.activities",
+            "value": "Bautismos",
+            "polarity": "include"
+          }
+        ],
+        "interests": [],
+        "retrievalMs": 1623,
+        "exploratory": 0,
+        "held": 99,
+        "reason": "not_requested"
+      },
+      "top": [
+        {
+          "position": 1,
+          "id": "ecf847447c3510c9841b862b",
+          "name": "Iglesia Evangélica Senderos de Gracia",
+          "explanation": "La ficha declara «Campamentos». La ficha declara «Bautismos».",
+          "evidence": {
+            "churchId": "ecf847447c3510c9841b862b",
+            "requirements": [
+              {
+                "field": "community.activities",
+                "value": "Campamentos",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "community.activities",
+                  "value": "Campamentos",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              },
+              {
+                "field": "community.activities",
+                "value": "Bautismos",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "community.activities",
+                  "value": "Bautismos",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              }
+            ]
+          }
+        },
+        {
+          "position": 2,
+          "id": "6ac9b9225017eda79d91466c",
+          "name": "Iglesia Bíblica Alma",
+          "explanation": "La ficha declara «Campamentos». La ficha declara «Bautismos».",
+          "evidence": {
+            "churchId": "6ac9b9225017eda79d91466c",
+            "requirements": [
+              {
+                "field": "community.activities",
+                "value": "Campamentos",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "community.activities",
+                  "value": "Campamentos",
+                  "updatedAt": "2026-11-15T19:14:26.208Z",
+                  "churchVersion": 64
+                }
+              },
+              {
+                "field": "community.activities",
+                "value": "Bautismos",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "community.activities",
+                  "value": "Bautismos",
+                  "updatedAt": "2026-11-15T19:14:26.208Z",
+                  "churchVersion": 64
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "Mi mamá usa silla de ruedas. ¿Hay una iglesia con baño accesible y rampa en La Florida?",
+      "status": "reformulate",
+      "total": 0,
+      "elapsedMs": 7,
+      "diagnostics": {
+        "query": "Mi mamá usa silla de ruedas. ¿Hay una iglesia con baño accesible y rampa en La Florida?",
+        "interpretationMs": 1,
+        "pending": [
+          "Mi mamá usa silla de ruedas",
+          "¿Hay una iglesia con baño accesible y rampa en La Florida?"
+        ],
+        "criteria": []
+      },
+      "top": []
+    },
+    {
+      "query": "Busco una iglesia en Macul o Ñuñoa con reunión de jóvenes.",
+      "status": "results",
+      "total": 1,
+      "elapsedMs": 1877,
+      "diagnostics": {
+        "query": "Busco una iglesia en Macul o Ñuñoa con reunión de jóvenes.",
+        "interpretationMs": 2,
+        "criteria": [
+          {
+            "field": "location.commune",
+            "value": [
+              "Macul",
+              "Ñuñoa"
+            ],
+            "polarity": "include"
+          },
+          {
+            "field": "meetingTypes",
+            "value": "Reunión de jóvenes",
+            "polarity": "include"
+          }
+        ],
+        "interests": [],
+        "retrievalMs": 1867,
+        "exploratory": 0,
+        "held": 100,
+        "reason": "not_requested"
+      },
+      "top": [
+        {
+          "position": 1,
+          "id": "186c21a71a29a8fa20363ab9",
+          "name": "ARM Santiago",
+          "explanation": "La iglesia está en Ñuñoa. La ficha declara «Reunión de jóvenes».",
+          "evidence": {
+            "churchId": "186c21a71a29a8fa20363ab9",
+            "requirements": [
+              {
+                "field": "location.commune",
+                "value": [
+                  "Macul",
+                  "Ñuñoa"
+                ],
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_any_of",
+                "evidence": {
+                  "field": "location.commune",
+                  "value": "Ñuñoa",
+                  "updatedAt": null,
+                  "churchVersion": 1
+                }
+              },
+              {
+                "field": "meetingTypes",
+                "value": "Reunión de jóvenes",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "meetingTypes",
+                  "value": "Reunión de jóvenes",
+                  "updatedAt": null,
+                  "churchVersion": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "Una iglesia con voluntariado, me gustaría conocer su historia y también me interesa la oración.",
+      "status": "empty",
+      "total": 0,
+      "elapsedMs": 1331,
+      "diagnostics": {
+        "query": "Una iglesia con voluntariado, me gustaría conocer su historia y también me interesa la oración.",
+        "interpretationMs": 1,
+        "criteria": [
+          {
+            "field": "community.activities",
+            "value": "Voluntariado",
+            "polarity": "include"
+          }
+        ],
+        "interests": [
+          "conocer su historia",
+          "la oración"
+        ],
+        "retrievalMs": 1323,
+        "exploratory": 5,
+        "held": 96,
+        "reason": "insufficient_evidence"
+      },
+      "top": []
+    },
+    {
+      "query": "¿Hay una iglesia en Providencia con escuela dominical?",
+      "status": "results",
+      "total": 1,
+      "elapsedMs": 1567,
+      "diagnostics": {
+        "query": "¿Hay una iglesia en Providencia con escuela dominical?",
+        "interpretationMs": 1,
+        "criteria": [
+          {
+            "field": "location.commune",
+            "value": "Providencia",
+            "polarity": "include"
+          },
+          {
+            "field": "meetingTypes",
+            "value": "Escuela dominical",
+            "polarity": "include"
+          }
+        ],
+        "interests": [],
+        "retrievalMs": 1559,
+        "exploratory": 0,
+        "held": 100,
+        "reason": "not_requested"
+      },
+      "top": [
+        {
+          "position": 1,
+          "id": "ecf847447c3510c9841b862b",
+          "name": "Iglesia Evangélica Senderos de Gracia",
+          "explanation": "La iglesia está en Providencia. La ficha declara «Escuela dominical».",
+          "evidence": {
+            "churchId": "ecf847447c3510c9841b862b",
+            "requirements": [
+              {
+                "field": "location.commune",
+                "value": "Providencia",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_single_value",
+                "evidence": {
+                  "field": "location.commune",
+                  "value": "Providencia",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              },
+              {
+                "field": "meetingTypes",
+                "value": "Escuela dominical",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "meetingTypes",
+                  "value": "Escuela dominical",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "Necesito una iglesia que garantice un intérprete de señas en cada reunión, incluso entre semana.",
+      "status": "reformulate",
+      "total": 0,
+      "elapsedMs": 8,
+      "diagnostics": {
+        "query": "Necesito una iglesia que garantice un intérprete de señas en cada reunión, incluso entre semana.",
+        "interpretationMs": 0,
+        "pending": [
+          "Necesito una iglesia que garantice un intérprete de señas en cada reunión, incluso entre semana."
+        ],
+        "criteria": []
+      },
+      "top": []
+    },
+    {
+      "query": "Trabajo por turnos y necesito un grupo que termine antes de las siete de la mañana.",
+      "status": "reformulate",
+      "total": 0,
+      "elapsedMs": 7,
+      "diagnostics": {
+        "query": "Trabajo por turnos y necesito un grupo que termine antes de las siete de la mañana.",
+        "interpretationMs": 0,
+        "pending": [
+          "Trabajo por turnos",
+          "necesito un grupo que termine antes de las siete de la mañana."
+        ],
+        "criteria": []
+      },
+      "top": []
+    },
+    {
+      "query": "¿Me recomiendas una iglesia donde cuiden a mi guagua gratis durante todo el culto?",
+      "status": "reformulate",
+      "total": 0,
+      "elapsedMs": 5,
+      "diagnostics": {
+        "query": "¿Me recomiendas una iglesia donde cuiden a mi guagua gratis durante todo el culto?",
+        "interpretationMs": 0,
+        "pending": [
+          "¿Me recomiendas una iglesia donde cuiden a mi guagua gratis durante todo el culto?"
+        ],
+        "criteria": []
+      },
+      "top": []
+    },
+    {
+      "query": "Que tenga ministerio de matrimonios y cursos en Providencia.",
+      "status": "results",
+      "total": 1,
+      "elapsedMs": 1411,
+      "diagnostics": {
+        "query": "Que tenga ministerio de matrimonios y cursos en Providencia.",
+        "interpretationMs": 1,
+        "criteria": [
+          {
+            "field": "community.ministries",
+            "value": "Matrimonios",
+            "polarity": "include"
+          },
+          {
+            "field": "community.activities",
+            "value": "Cursos / institutos",
+            "polarity": "include"
+          },
+          {
+            "field": "location.commune",
+            "value": "Providencia",
+            "polarity": "include"
+          }
+        ],
+        "interests": [],
+        "retrievalMs": 1404,
+        "exploratory": 0,
+        "held": 100,
+        "reason": "not_requested"
+      },
+      "top": [
+        {
+          "position": 1,
+          "id": "ecf847447c3510c9841b862b",
+          "name": "Iglesia Evangélica Senderos de Gracia",
+          "explanation": "La ficha declara «Matrimonios». La ficha declara «Cursos / institutos». La iglesia está en Providencia.",
+          "evidence": {
+            "churchId": "ecf847447c3510c9841b862b",
+            "requirements": [
+              {
+                "field": "community.ministries",
+                "value": "Matrimonios",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "community.ministries",
+                  "value": "Matrimonios",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              },
+              {
+                "field": "community.activities",
+                "value": "Cursos / institutos",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_list_item",
+                "evidence": {
+                  "field": "community.activities",
+                  "value": "Cursos / institutos",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              },
+              {
+                "field": "location.commune",
+                "value": "Providencia",
+                "polarity": "include",
+                "status": "satisfied",
+                "reason": "explicit_single_value",
+                "evidence": {
+                  "field": "location.commune",
+                  "value": "Providencia",
+                  "updatedAt": "2026-11-13T19:31:16.020Z",
+                  "churchVersion": 27
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "query": "Busco una iglesia evangélica en La Florida, me interesa participar en campamentos.",
+      "status": "empty",
+      "total": 0,
+      "elapsedMs": 1083,
+      "diagnostics": {
+        "query": "Busco una iglesia evangélica en La Florida, me interesa participar en campamentos.",
+        "interpretationMs": 1,
+        "criteria": [
+          {
+            "field": "christianIdentity.denomination",
+            "value": "Evangélica",
+            "polarity": "include"
+          },
+          {
+            "field": "location.commune",
+            "value": "La Florida",
+            "polarity": "include"
+          }
+        ],
+        "interests": [
+          "participar en campamentos"
+        ],
+        "retrievalMs": 1076,
+        "exploratory": 0,
+        "held": 101,
+        "reason": "insufficient_evidence"
+      },
+      "top": []
+    },
+    {
+      "query": "Quisiera un grupo cerca de mi pega para ir caminando después del trabajo.",
+      "status": "reformulate",
+      "total": 0,
+      "elapsedMs": 5,
+      "diagnostics": {
+        "query": "Quisiera un grupo cerca de mi pega para ir caminando después del trabajo.",
+        "interpretationMs": 0,
+        "pending": [
+          "Quisiera un grupo cerca de mi pega para ir caminando después del trabajo."
+        ],
+        "criteria": []
+      },
+      "top": []
+    }
+  ]
+}

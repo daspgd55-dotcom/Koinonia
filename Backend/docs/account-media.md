@@ -72,8 +72,8 @@ Los registros de `leadership.mainLeader` y `leadership.otherLeaders[]` admiten `
 
 La ficha pública agrupa a todas las personas bajo Representantes, sin títulos de jerarquía. Los registros sin foto ocupan solo su nombre y cargo. Los retratos conservan el zoom al pulsar, sin el aviso superpuesto.
 
-
 ## Estilos musicales y culturales
+
 En Comunidad, musicalStyles es una selección múltiple opcional (máximo cinco, sin duplicados): Tradicional / Litúrgica, Himnodia Clásica, Góspel, Música Cristiana Contemporánea (MCC) / Worship, Géneros Urbanos y Alternativos. culturalStyle es una selección única opcional: Estilo Litúrgico, Estilo Conservador, Estilo Moderado o Estilo Contemporáneo. Los campos se guardan en community mediante los POST/PUT de iglesias existentes; una lista vacía y la ausencia de culturalStyle permiten quitar las selecciones. No se asignan estilos a fichas antiguas.
 
 privateFields.musicalStyles y privateFields.culturalStyle son booleanos independientes: true conserva el dato en administración y lo excluye de las respuestas públicas y de la vista previa. False o ausencia permite mostrarlo. Vida de comunidad muestra etiquetas musicales y el estilo cultural con su descripción; no crea apartados sin datos. No modifica el ranking ni añade filtros de búsqueda en esta entrega.

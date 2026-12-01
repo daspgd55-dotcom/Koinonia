@@ -58,27 +58,27 @@ La primera versión agenda una revisión administrativa de conservación a los 1
 
 Todas las rutas bajo `/api/church-registrations`; respuestas privadas con Cache-Control: no-store.
 
-| Método/ruta | Acceso | Acción |
-|---|---|---|
-| POST / | Público, cuotas | Crear solicitud y sesión inicial |
-| POST /confirm | Token de un uso | Confirmar/abrir seguimiento |
-| POST /recover | Referencia + correo, respuesta genérica | Renovar enlace |
-| GET /lookup?q=... | Público, cuotas | Compatibilidad histórica; no se consulta desde el formulario actual. Incluye borradores e inactivos con proyección mínima |
-| GET /track | X-Registration-Session | Seguimiento privado |
-| POST /respond | Sesión privada + versión | Responder, corregir correo, retirar o pedir privacidad |
-| POST /invitation | Token | Consultar función y destinatario de la invitación |
-| POST /decline | Token | Rechazar y registrar no contacto |
-| POST /accept | Token + cuenta autenticada del mismo correo | Aceptar y asignar |
-| GET / | Admin | Bandeja paginada |
-| GET /:id | Admin | Detalle y últimos 200 eventos |
-| GET /candidates?requestId=...&q=... | Admin | Coincidencias; q opcional |
-| GET /target/:id | Admin | Resolver principal y consultar campos/equipo |
-| PATCH /:id | Admin + versión | Revisar, convalidar y resolver estados |
-| POST /:id/approve | Admin + versión | Aprobar destino, datos y funciones |
-| POST /:id/invite | Admin + versión | Enviar/renovar invitación individual |
-| POST /:id/revoke | Admin + versión | Revocar invitación pendiente |
-| POST /:id/notify | Admin + versión | Enviar enlace de seguimiento al solicitante |
-| POST /:id/privacy | Admin + versión | Resolver petición y anonimizar si se solicita |
+| Método/ruta                         | Acceso                                      | Acción                                                                                                                    |
+| ----------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| POST /                              | Público, cuotas                             | Crear solicitud y sesión inicial                                                                                          |
+| POST /confirm                       | Token de un uso                             | Confirmar/abrir seguimiento                                                                                               |
+| POST /recover                       | Referencia + correo, respuesta genérica     | Renovar enlace                                                                                                            |
+| GET /lookup?q=...                   | Público, cuotas                             | Compatibilidad histórica; no se consulta desde el formulario actual. Incluye borradores e inactivos con proyección mínima |
+| GET /track                          | X-Registration-Session                      | Seguimiento privado                                                                                                       |
+| POST /respond                       | Sesión privada + versión                    | Responder, corregir correo, retirar o pedir privacidad                                                                    |
+| POST /invitation                    | Token                                       | Consultar función y destinatario de la invitación                                                                         |
+| POST /decline                       | Token                                       | Rechazar y registrar no contacto                                                                                          |
+| POST /accept                        | Token + cuenta autenticada del mismo correo | Aceptar y asignar                                                                                                         |
+| GET /                               | Admin                                       | Bandeja paginada                                                                                                          |
+| GET /:id                            | Admin                                       | Detalle y últimos 200 eventos                                                                                             |
+| GET /candidates?requestId=...&q=... | Admin                                       | Coincidencias; q opcional                                                                                                 |
+| GET /target/:id                     | Admin                                       | Resolver principal y consultar campos/equipo                                                                              |
+| PATCH /:id                          | Admin + versión                             | Revisar, convalidar y resolver estados                                                                                    |
+| POST /:id/approve                   | Admin + versión                             | Aprobar destino, datos y funciones                                                                                        |
+| POST /:id/invite                    | Admin + versión                             | Enviar/renovar invitación individual                                                                                      |
+| POST /:id/revoke                    | Admin + versión                             | Revocar invitación pendiente                                                                                              |
+| POST /:id/notify                    | Admin + versión                             | Enviar enlace de seguimiento al solicitante                                                                               |
+| POST /:id/privacy                   | Admin + versión                             | Resolver petición y anonimizar si se solicita                                                                             |
 
 Las rutas no permiten que el navegador establezca un rol global, falsee confirmaciones, publique la iglesia o cambie políticas de seguridad.
 
@@ -96,7 +96,6 @@ Implementación incorporada al checkout; sin pruebas ejecutadas por instrucción
 - Lookup: 60 consultas por IP en 15 minutos, además de la cuota general. Exige q de 3 a 120 caracteres, escapa expresiones regulares y no permite listar todos los registros con una consulta vacía. La selección de sugerencias acepta fichas que todavía no están publicadas.
 
 No se ejecutaron pruebas, compilación ni verificación visual en navegador en este refinamiento, siguiendo la instrucción vigente del usuario. La revisión realizada fue por lectura del código; no certifica el resultado desplegado.
-
 
 ## Ajustes del 12 de noviembre de 2026
 

@@ -19,48 +19,48 @@ El MVP se concentra en información verificable y búsqueda estructurada. Las pe
 
 ### Iglesia
 
-| Grupo | Atributos | Fuente / validación |
-|---|---|---|
-| Identificación | nombre oficial, nombre alternativo, descripción breve, estado de verificación | institución o moderación |
-| Ubicación | dirección, comuna, latitud, longitud, accesibilidad declarada | OpenStreetMap + institución |
-| Información esencial | denominación, rama cristiana, declaración doctrinal, etiquetas doctrinales, idiomas | institución; moderación para etiquetas |
-| Reuniones | nombre, día, hora de inicio/fin, público objetivo, modalidad, dirección o enlace | institución |
-| Comunidad | grupos/ministerios, rangos etarios, actividades de jóvenes, familias y acción social | institución |
-| Liderazgo y contacto | nombre/cargo público, canales oficiales, enlaces web/redes | institución |
-| Evidencia visual | fotos, enlaces de video, fuente, fecha de actualización | institución o moderación |
-| Calidad | fuente, fecha de actualización, nivel de verificación, reportes | sistema/moderación |
+| Grupo                | Atributos                                                                            | Fuente / validación                    |
+| -------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
+| Identificación       | nombre oficial, nombre alternativo, descripción breve, estado de verificación        | institución o moderación               |
+| Ubicación            | dirección, comuna, latitud, longitud, accesibilidad declarada                        | OpenStreetMap + institución            |
+| Información esencial | denominación, rama cristiana, declaración doctrinal, etiquetas doctrinales, idiomas  | institución; moderación para etiquetas |
+| Reuniones            | nombre, día, hora de inicio/fin, público objetivo, modalidad, dirección o enlace     | institución                            |
+| Comunidad            | grupos/ministerios, rangos etarios, actividades de jóvenes, familias y acción social | institución                            |
+| Liderazgo y contacto | nombre/cargo público, canales oficiales, enlaces web/redes                           | institución                            |
+| Evidencia visual     | fotos, enlaces de video, fuente, fecha de actualización                              | institución o moderación               |
+| Calidad              | fuente, fecha de actualización, nivel de verificación, reportes                      | sistema/moderación                     |
 
 ### Usuario
 
-| Grupo | Atributos | Uso |
-|---|---|---|
-| Cuenta | id, correo, nombre visible opcional, rol | acceso y privacidad |
-| Ubicación | coordenada aproximada o comuna, radio máximo | búsqueda y distancia |
-| Preferencias | ramas/denominaciones de interés, etiquetas doctrinales, actividades, idioma, rango de distancia | filtros y recomendación basada en contenido |
-| Contexto | situación de búsqueda, interés en primera visita, necesidades de contacto previo | personalización de la experiencia |
-| Interacciones | vistas, guardados, descartes con motivo opcional, solicitud de contacto, asistencia confirmada | aprendizaje futuro; no exponer públicamente |
+| Grupo         | Atributos                                                                                       | Uso                                         |
+| ------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| Cuenta        | id, correo, nombre visible opcional, rol                                                        | acceso y privacidad                         |
+| Ubicación     | coordenada aproximada o comuna, radio máximo                                                    | búsqueda y distancia                        |
+| Preferencias  | ramas/denominaciones de interés, etiquetas doctrinales, actividades, idioma, rango de distancia | filtros y recomendación basada en contenido |
+| Contexto      | situación de búsqueda, interés en primera visita, necesidades de contacto previo                | personalización de la experiencia           |
+| Interacciones | vistas, guardados, descartes con motivo opcional, solicitud de contacto, asistencia confirmada  | aprendizaje futuro; no exponer públicamente |
 
 ### Información aportada por usuarios
 
-| Entidad | Atributos mínimos | Regla |
-|---|---|---|
-| Reseña/experiencia | iglesia, texto, dimensiones opcionales (acogida, claridad de información), fecha, estado | moderación previa o posterior y opción de reporte |
-| Corrección de datos | campo propuesto, valor, evidencia/enlace, estado | nunca reemplaza un dato institucional sin revisión |
-| Solicitud de contacto | iglesia, usuario, canal elegido, consentimiento, estado | no revelar teléfono/correo sin consentimiento explícito |
+| Entidad               | Atributos mínimos                                                                        | Regla                                                   |
+| --------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Reseña/experiencia    | iglesia, texto, dimensiones opcionales (acogida, claridad de información), fecha, estado | moderación previa o posterior y opción de reporte       |
+| Corrección de datos   | campo propuesto, valor, evidencia/enlace, estado                                         | nunca reemplaza un dato institucional sin revisión      |
+| Solicitud de contacto | iglesia, usuario, canal elegido, consentimiento, estado                                  | no revelar teléfono/correo sin consentimiento explícito |
 
 ## Requisitos funcionales priorizados
 
-| ID | Prioridad | Requisito | Evidencia de encuesta |
-|---|---|---|---|
-| RF-01 | Must | Buscar iglesias por ubicación o comuna y radio de distancia. | 27 solicitan ubicación; 16 señalan distancia como dificultad. |
-| RF-02 | Must | Filtrar por rama, denominación y etiquetas/doctrina declarada. | Doctrina: 32 dificultades / 38 solicitudes; denominación: 19 / 24. |
-| RF-03 | Must | Mostrar ficha con ubicación, horario, declaración doctrinal, denominación, liderazgo y fuente/fecha de datos. | Los seis campos concentran la mayor demanda. |
-| RF-04 | Must | Permitir guardar, descartar y comparar iglesias; el descarte puede registrar motivo opcional. | Responde a la necesidad de evaluar alternativas antes de visitar. |
-| RF-05 | Should | Mostrar actividades, ministerios y eventos por público objetivo. | Jóvenes: 16; acción social: 12; familias: 10. |
-| RF-06 | Should | Mostrar enlaces oficiales, fotos y medios institucionales. | Redes: 10; fotos: 7; comentarios abiertos piden videos. |
-| RF-07 | Should | Permitir contacto o solicitud de primera visita solo mediante canales autorizados por la iglesia. | Aparece reiteradamente en respuestas abiertas. |
-| RF-08 | Could | Recibir reseñas y experiencias con reporte, moderación y separación de datos verificados. | 11 solicitan experiencias; existe preocupación explícita por confianza. |
-| RF-09 | Could | Recomendar inicialmente por coincidencia explícita de preferencias, distancia y completitud/verificación de ficha. | Reduce el problema sin necesitar historial suficiente. |
+| ID    | Prioridad | Requisito                                                                                                          | Evidencia de encuesta                                                   |
+| ----- | --------- | ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| RF-01 | Must      | Buscar iglesias por ubicación o comuna y radio de distancia.                                                       | 27 solicitan ubicación; 16 señalan distancia como dificultad.           |
+| RF-02 | Must      | Filtrar por rama, denominación y etiquetas/doctrina declarada.                                                     | Doctrina: 32 dificultades / 38 solicitudes; denominación: 19 / 24.      |
+| RF-03 | Must      | Mostrar ficha con ubicación, horario, declaración doctrinal, denominación, liderazgo y fuente/fecha de datos.      | Los seis campos concentran la mayor demanda.                            |
+| RF-04 | Must      | Permitir guardar, descartar y comparar iglesias; el descarte puede registrar motivo opcional.                      | Responde a la necesidad de evaluar alternativas antes de visitar.       |
+| RF-05 | Should    | Mostrar actividades, ministerios y eventos por público objetivo.                                                   | Jóvenes: 16; acción social: 12; familias: 10.                           |
+| RF-06 | Should    | Mostrar enlaces oficiales, fotos y medios institucionales.                                                         | Redes: 10; fotos: 7; comentarios abiertos piden videos.                 |
+| RF-07 | Should    | Permitir contacto o solicitud de primera visita solo mediante canales autorizados por la iglesia.                  | Aparece reiteradamente en respuestas abiertas.                          |
+| RF-08 | Could     | Recibir reseñas y experiencias con reporte, moderación y separación de datos verificados.                          | 11 solicitan experiencias; existe preocupación explícita por confianza. |
+| RF-09 | Could     | Recomendar inicialmente por coincidencia explícita de preferencias, distancia y completitud/verificación de ficha. | Reduce el problema sin necesitar historial suficiente.                  |
 
 ## Requisitos no funcionales y reglas de diseño
 
@@ -73,7 +73,7 @@ El MVP se concentra en información verificable y búsqueda estructurada. Las pe
 
 ## Criterios iniciales de compatibilidad
 
-Para resolver el *cold start*, la primera recomendación será explicable y no usará filtrado colaborativo:
+Para resolver el _cold start_, la primera recomendación será explicable y no usará filtrado colaborativo:
 
 `puntaje = 0,40 doctrina/denominación + 0,25 distancia + 0,20 actividades + 0,10 idioma/horario + 0,05 calidad de ficha`
 

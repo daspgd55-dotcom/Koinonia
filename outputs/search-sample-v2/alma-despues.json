@@ -1,0 +1,352 @@
+[
+  {
+    "query": "¿Hay alguna iglesia en La Florida?",
+    "expected": "La Florida",
+    "status": "results",
+    "pass": true,
+    "explanation": "La iglesia está en La Florida."
+  },
+  {
+    "query": "Quisiera encontrar una iglesia bautista en La Florida",
+    "expected": "Bautista",
+    "status": "results",
+    "pass": true,
+    "explanation": "Su denominación es Bautista. La iglesia está en La Florida."
+  },
+  {
+    "query": "Una comunidad bautista",
+    "expected": "Bautista",
+    "status": "results",
+    "pass": true,
+    "explanation": "Su denominación es Bautista."
+  },
+  {
+    "query": "Iglesia de rama independiente",
+    "expected": "Rama Independiente",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Rama Independiente»."
+  },
+  {
+    "query": "Una iglesia donde hablen español",
+    "expected": "Español",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Español»."
+  },
+  {
+    "query": "Una iglesia que sea bíblica neotestamentaria",
+    "expected": "Bíblica Neotestamentaria",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Bíblica Neotestamentaria»."
+  },
+  {
+    "query": "Busco una iglesia que crea en la autoridad de las Escrituras",
+    "expected": "Autoridad de las Escrituras",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Autoridad de las Escrituras»."
+  },
+  {
+    "query": "Iglesia que practique la predicación",
+    "expected": "Predicación",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Predicación»."
+  },
+  {
+    "query": "Una iglesia con culto contemporáneo",
+    "expected": "Culto contemporáneo",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Culto contemporáneo»."
+  },
+  {
+    "query": "Que practiquen la evangelización",
+    "expected": "Evangelización",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Evangelización»."
+  },
+  {
+    "query": "Que tenga formación bíblica",
+    "expected": "Formación bíblica",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Formación bíblica»."
+  },
+  {
+    "query": "Busco una comunidad con bautismo de creyentes",
+    "expected": "Bautismo de creyentes",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Bautismo de creyentes»."
+  },
+  {
+    "query": "Iglesia con ministerio de misiones",
+    "expected": "Misiones",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Misiones»."
+  },
+  {
+    "query": "Que tengan ministerio de jóvenes",
+    "expected": "Jóvenes",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Jóvenes»."
+  },
+  {
+    "query": "Una iglesia con ministerio de matrimonios",
+    "expected": "Matrimonios",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Matrimonios»."
+  },
+  {
+    "query": "Iglesia que tenga ministerio de adultos mayores",
+    "expected": "Adultos mayores",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Adultos mayores»."
+  },
+  {
+    "query": "Busco una iglesia con ministerio de acción social",
+    "expected": "Acción social",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Acción social»."
+  },
+  {
+    "query": "Que tengan ministerio de deportes",
+    "expected": "Deportes",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Deportes»."
+  },
+  {
+    "query": "Quiero una comunidad con ministerio de oración",
+    "expected": "Oración",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Oración»."
+  },
+  {
+    "query": "Una iglesia con ministerio de niños",
+    "expected": "Niños",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Niños»."
+  },
+  {
+    "query": "Que tenga ministerio de familias",
+    "expected": "Familias",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Familias»."
+  },
+  {
+    "query": "Una iglesia donde evangelicen",
+    "expected": "Evangelismo",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Evangelismo»."
+  },
+  {
+    "query": "Quisiera una iglesia con ministerio de ayuda comunitaria",
+    "expected": "Ayuda comunitaria",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Ayuda comunitaria»."
+  },
+  {
+    "query": "Iglesia con ministerio de consejería",
+    "expected": "Consejería",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Consejería»."
+  },
+  {
+    "query": "Una comunidad que tenga ministerio de streaming",
+    "expected": "Streaming",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Streaming»."
+  },
+  {
+    "query": "Que organicen reuniones de alabanza",
+    "expected": "Reuniones de Alabanza",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Reuniones de Alabanza»."
+  },
+  {
+    "query": "¿Hay una iglesia que organice retiros?",
+    "expected": "Retiros",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Retiros»."
+  },
+  {
+    "query": "Una comunidad que ofrezca voluntariado",
+    "expected": "Voluntariado",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Voluntariado»."
+  },
+  {
+    "query": "Que ofrezcan cursos",
+    "expected": "Cursos / institutos",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Cursos / institutos»."
+  },
+  {
+    "query": "Busco una iglesia que organice eventos familiares",
+    "expected": "Eventos familiares",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Eventos familiares»."
+  },
+  {
+    "query": "Que realicen bautismos",
+    "expected": "Bautismos",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Bautismos»."
+  },
+  {
+    "query": "Una iglesia que haga campamentos",
+    "expected": "Campamentos",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Campamentos»."
+  },
+  {
+    "query": "Iglesia que hagan evangelismos",
+    "expected": "Evangelismo",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Evangelismo»."
+  },
+  {
+    "query": "Que hagan ayuda social",
+    "expected": "Ayuda social",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Ayuda social»."
+  },
+  {
+    "query": "Que hagan Deportes",
+    "expected": "Actividades deportivas",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Actividades deportivas»."
+  },
+  {
+    "query": "Una iglesia con obras audiovisuales",
+    "expected": "Obras Audiovisuales",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Obras Audiovisuales»."
+  },
+  {
+    "query": "Busco una iglesia con culto principal",
+    "expected": "Culto principal",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Culto principal»."
+  },
+  {
+    "query": "Que tenga estudio bíblico",
+    "expected": "Estudio bíblico",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Estudio bíblico»."
+  },
+  {
+    "query": "Iglesia con reunión de oración",
+    "expected": "Reunión de oración",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Reunión de oración»."
+  },
+  {
+    "query": "Una iglesia que tenga células",
+    "expected": "Grupo pequeño / célula",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Grupo pequeño / célula»."
+  },
+  {
+    "query": "Busco comunidad con escuela dominical",
+    "expected": "Escuela dominical",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Escuela dominical»."
+  },
+  {
+    "query": "Que tengan reunión de jóvenes en La Florida",
+    "expected": "Reunión de jóvenes",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Reunión de jóvenes». La iglesia está en La Florida."
+  },
+  {
+    "query": "Una comunidad con estacionamiento",
+    "expected": "estacionamiento",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha indica que dispone de estacionamiento."
+  },
+  {
+    "query": "Iglesia con comunidad vinculada Cuenta Regresiva",
+    "expected": "Cuenta Regresiva",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Cuenta Regresiva»."
+  },
+  {
+    "query": "Que tenga un grupo llamado Cuenta Regresiva",
+    "expected": "Cuenta Regresiva",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Cuenta Regresiva»."
+  },
+  {
+    "query": "Busco una iglesia en La Florida con comunidad vinculada Cuenta Regresiva",
+    "expected": "Cuenta Regresiva",
+    "status": "results",
+    "pass": true,
+    "explanation": "La iglesia está en La Florida. La ficha declara «Cuenta Regresiva»."
+  },
+  {
+    "query": "Busco una iglesia bautista con ministerio de deportes",
+    "expected": "Deportes",
+    "status": "results",
+    "pass": true,
+    "explanation": "Su denominación es Bautista. La ficha declara «Deportes»."
+  },
+  {
+    "query": "Una iglesia con voluntariado y estacionamiento",
+    "expected": "Voluntariado",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Voluntariado». La ficha indica que dispone de estacionamiento."
+  },
+  {
+    "query": "Una comunidad en La Florida con reunión de oración",
+    "expected": "Reunión de oración",
+    "status": "results",
+    "pass": true,
+    "explanation": "La iglesia está en La Florida. La ficha declara «Reunión de oración»."
+  },
+  {
+    "query": "Una iglesia donde hagan deporte en La Florida",
+    "expected": "Actividades deportivas",
+    "status": "results",
+    "pass": true,
+    "explanation": "La ficha declara «Actividades deportivas». La iglesia está en La Florida."
+  }
+]

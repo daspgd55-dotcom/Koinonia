@@ -6,11 +6,11 @@ Implementado en código, pendiente de verificación en ejecución. No se ejecuta
 
 Todas las rutas siguientes tienen prefijo `/api`. Cuerpos estrictos: campos adicionales (incluidos iglesia, destinatario, usuario y permisos) se rechazan.
 
-| Método y ruta | Requisito / cuerpo | Resultado |
-| --- | --- | --- |
-| POST `/church-outreach-invitations/:id/link` | Admin autenticado, `If-Match: "version"`, `{}` | `path`, `expiresAt`, `version`, `delivery: not_sent`. Emite o renueva; el secreto solo se devuelve esta vez. |
-| POST `/church-outreach-access/begin` | `{token}` | Consume enlace y devuelve `sessionToken`, `expiresAt`, `church: {name, location}`, `legal`. |
-| POST `/church-outreach-access/response` | `X-Outreach-Session`, `{answer, submission}` para received; `{answer}` para retirada/corrección | Mensaje común de respuesta registrada, sin datos privados. |
+| Método y ruta                                | Requisito / cuerpo                                                                              | Resultado                                                                                                    |
+| -------------------------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| POST `/church-outreach-invitations/:id/link` | Admin autenticado, `If-Match: "version"`, `{}`                                                  | `path`, `expiresAt`, `version`, `delivery: not_sent`. Emite o renueva; el secreto solo se devuelve esta vez. |
+| POST `/church-outreach-access/begin`         | `{token}`                                                                                       | Consume enlace y devuelve `sessionToken`, `expiresAt`, `church: {name, location}`, `legal`.                  |
+| POST `/church-outreach-access/response`      | `X-Outreach-Session`, `{answer, submission}` para received; `{answer}` para retirada/corrección | Mensaje común de respuesta registrada, sin datos privados.                                                   |
 
 `path` es una ruta del **frontend** (`/#/invitacion-iglesia?token=…`), no del backend. La futura entrega debe unirla al origen HTTPS del frontend configurado por servidor, nunca al Host suministrado por el solicitante. No hay endpoint público para buscar correos ni recuperación por correo, ni se promete un envío inexistente. La renovación se solicita al administrador y se efectúa mediante el primer endpoint. La interfaz administrativa está disponible en la etapa 4; falta el transporte de correo.
 
@@ -28,13 +28,13 @@ Solo se emite/inicia sobre una invitación `ready`, sin respuesta o con aclaraci
 
 ## Respuestas y auditoría
 
-| answer | Cambio |
-| --- | --- |
-| received | Propuesta y aceptación versionada registradas (`response.state=received`); ciclo permanece ready para revisión administrativa, sin nuevas emisiones ni sesiones. No concede acceso. |
-| wrong_church | Respuesta iglesia incorrecta; ciclo cerrado. Admin debe investigar y preparar un nuevo ciclo si corresponde. |
-| wrong_contact | Contacto equivocado; ciclo cerrado. No modifica ni reemplaza el correo. |
-| declined | Rechazo de esta invitación; ciclo cerrado. No supone baja permanente. |
-| no_contact | Respuesta declined y marca explícita noContact; ciclo revocado, supresión persistente por iglesia+correo. |
+| answer        | Cambio                                                                                                                                                                              |
+| ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| received      | Propuesta y aceptación versionada registradas (`response.state=received`); ciclo permanece ready para revisión administrativa, sin nuevas emisiones ni sesiones. No concede acceso. |
+| wrong_church  | Respuesta iglesia incorrecta; ciclo cerrado. Admin debe investigar y preparar un nuevo ciclo si corresponde.                                                                        |
+| wrong_contact | Contacto equivocado; ciclo cerrado. No modifica ni reemplaza el correo.                                                                                                             |
+| declined      | Rechazo de esta invitación; ciclo cerrado. No supone baja permanente.                                                                                                               |
+| no_contact    | Respuesta declined y marca explícita noContact; ciclo revocado, supresión persistente por iglesia+correo.                                                                           |
 
 Todas consumen la sesión al revocar las credenciales y requieren una acción explícita en la interfaz. La retirada/corrección sigue permitida si la huella cambió después de iniciar, siempre que la sesión/ciclo sigan vigentes. Una repetición devuelve el mismo error genérico de acceso no disponible; no duplica respuestas. No se guardan comentarios libres en esta etapa. No se escriben Church ni User.
 

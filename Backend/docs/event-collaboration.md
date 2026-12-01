@@ -14,23 +14,23 @@ El evento mantiene un `churchId` propietario inmutable y un único `communityId`
 
 Todas las rutas de gestión requieren Bearer y rol admin/representative. Las escrituras exigen `If-Match: "<version del evento>"`; no se acepta versión en el cuerpo. `Cache-Control: no-store`.
 
-| Método y ruta | Entrada y respuesta |
-| --- | --- |
-| `GET /api/events/:id/collaborations` | Solo propietario/admin. `{version,canInvite,data:[{churchId,churchName,status,history}]}`; iglesias no públicas se identifican como no disponibles, sin devolver su nombre |
-| `POST /api/events/:id/collaborations` | Propietario/admin; `{churchId}`. 201 `{version,status:pending}` |
-| `PATCH /api/events/:id/collaborations/:churchId` | `{action}` según permisos y tabla de transiciones. 200 `{version,status}` |
-| `GET /api/event-collaborations` | Bandeja paginada de iglesias autorizadas: `direction=received|sent` (received por defecto), `churchId?`, `eventId?`, `page=1`, `limit=20` (máximo 50) |
+| Método y ruta                                    | Entrada y respuesta                                                                                                                                                        |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `GET /api/events/:id/collaborations`             | Solo propietario/admin. `{version,canInvite,data:[{churchId,churchName,status,history}]}`; iglesias no públicas se identifican como no disponibles, sin devolver su nombre |
+| `POST /api/events/:id/collaborations`            | Propietario/admin; `{churchId}`. 201 `{version,status:pending}`                                                                                                            |
+| `PATCH /api/events/:id/collaborations/:churchId` | `{action}` según permisos y tabla de transiciones. 200 `{version,status}`                                                                                                  |
+| `GET /api/event-collaborations`                  | Bandeja paginada de iglesias autorizadas: `direction=received                                                                                                              | sent`(received por defecto),`churchId?`, `eventId?`, `page=1`, `limit=20` (máximo 50) |
 
 La bandeja devuelve `{data:[{eventId,version,churchId,churchName,ownerSide,status,history,canAccept,event}],pagination}`. `event` usa el contrato público filtrado y es null si no está disponible; el receptor nunca recibe el contenido de un borrador. Los administradores pueden recorrer ambos sentidos e intervenir en nombre de cualquier iglesia; el historial deja explícito su rol. La bandeja enviada muestra a la invitada; la recibida se refiere a la iglesia del equipo receptor.
 
-| Acción | Actor autorizado | Estado previo | Estado resultante |
-| --- | --- | --- | --- |
-| invite (POST) | Propietario/admin | No existe | pending |
-| accept | Invitada/admin | pending | accepted |
-| reject | Invitada/admin | pending | rejected |
-| withdraw_owner | Propietario/admin | pending o accepted | withdrawn |
-| withdraw_guest | Invitada/admin | accepted | withdrawn |
-| reinvite | Propietario/admin | rejected o withdrawn | pending |
+| Acción         | Actor autorizado  | Estado previo        | Estado resultante |
+| -------------- | ----------------- | -------------------- | ----------------- |
+| invite (POST)  | Propietario/admin | No existe            | pending           |
+| accept         | Invitada/admin    | pending              | accepted          |
+| reject         | Invitada/admin    | pending              | rejected          |
+| withdraw_owner | Propietario/admin | pending o accepted   | withdrawn         |
+| withdraw_guest | Invitada/admin    | accepted             | withdrawn         |
+| reinvite       | Propietario/admin | rejected o withdrawn | pending           |
 
 Errores: 400 cuerpo inválido o `SELF_INVITATION`; 401 sin sesión; 403 sin rol/asignación; 404 evento/invitación/iglesia inexistente o iglesia invitada no pública; 409 `STALE_VERSION`, `DUPLICATE_INVITATION`, `INVALID_TRANSITION`, `EVENT_CLOSED` o `INVITATION_LIMIT`; 428 falta If-Match.
 
@@ -72,6 +72,7 @@ Frontend: `npm run test:event-collaboration`, `npm run test:events-admin`, `npm 
 Las pruebas crean MongoDB temporal, iglesias y usuarios ficticios. No cargan .env, no usan Atlas ni modifican datos de producción; multimedia usa proveedor simulado.
 
 Recorrido manual en base desechable:
+
 1. Crear iglesia A con representante A y B con representantes B1/B2, más admin y usuario normal. Publicar ambas y un evento futuro de A.
 2. Declarar invitación abierta: verificar texto público y ausencia de colaboradoras confirmadas.
 3. Invitar B; comprobar aviso de B1/B2, ausencia pública de B, imposibilidad de invitar A o duplicar B y denegación de edición del evento a B.
@@ -88,7 +89,6 @@ Terminados: administración de comunidades vinculadas; eventos únicos con propi
 Limitaciones comprobadas: 100 iglesias invitadas distintas por evento; invitación/aceptación solo antes del inicio y con evento/iglesias públicos; actualización periódica (no tiempo real por sockets); versión global que exige recargar ante cambios simultáneos. La invitación abierta es informativa y se canaliza por contactos oficiales, no por un chat o formulario de postulación.
 
 Mejoras futuras: equipos/roles de ministerio, solicitudes institucionales iniciadas por una iglesia interesada, correos, asistencia efectiva, cupos/entradas/pagos y escalado del historial a gran volumen. No hay permisos compartidos de edición ni inscripción oficial dentro de Koinonía. Render queda para verificación del propietario tras el push.
-
 
 ### Resultado de la revisión local
 

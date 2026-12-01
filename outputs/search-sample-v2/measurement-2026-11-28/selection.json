@@ -1,0 +1,216 @@
+{
+  "planHash": "40e4c7a90368533fe0b6441a100f93b6b828c5aef8739e5cba8380bf96668f67",
+  "model": {
+    "model": "embeddinggemma:latest",
+    "digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "dimensions": 768,
+    "formatVersion": "embeddinggemma-retrieval-v1"
+  },
+  "sourceStatus": "historical-preview-not-refreshed-missing-env",
+  "items": [
+    {
+      "_id": "31097046eefccc80ffa9b7a0:identification.description:0",
+      "churchId": "31097046eefccc80ffa9b7a0",
+      "title": "Parroquia de la Veracruz",
+      "text": "Iglesia: Parroquia de la Veracruz · Santiago · Santiago\nSobre la iglesia: Built in 1857, this small Catholic church with neoclassical architecture holds regular mass.",
+      "textHash": "2bda89b6f58cc2f06f1cdf55d5892c79f99ec6b6714f3103b089589ce377b20c",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "identification.description",
+        "part": 0,
+        "updatedAt": "2026-10-21T17:52:49.384Z",
+        "churchVersion": 2
+      },
+      "testData": true,
+      "inputHash": "3c0c19b20fbff5e92b5e3aab25a60ca5347b0c5211516198e3ff6ed92c42c522"
+    },
+    {
+      "_id": "28f6ea99cc25a2cd1462203d:identification.description:0",
+      "churchId": "28f6ea99cc25a2cd1462203d",
+      "title": "Church of the Blessed Sacrament",
+      "text": "Iglesia: Church of the Blessed Sacrament · Santiago · Santiago\nSobre la iglesia: Inspired by Paris’ Basilique du Sacré-Cœur, this grand Catholic church houses historic sculptures.",
+      "textHash": "d827c1b9239bbc5e59d987a8374a37ef411b0f02df9ab9905e382ccaef0c1749",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "identification.description",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "b8d80717e9e190a3f6259aecc66855c4d542b4518960c323de16d1fbed59fc1f"
+    },
+    {
+      "_id": "28b0a44ee748e09ae1506d1e:community.activities:0",
+      "churchId": "28b0a44ee748e09ae1506d1e",
+      "title": "Basílica Parroquia Santísima Agonía - Colegio Santa María",
+      "text": "Iglesia: Basílica Parroquia Santísima Agonía - Colegio Santa María · Santiago · Santiago\nActividades: Cursos / institutos, Conferencias, Obras Audiovisuales, Reuniones de Alabanza, Actividades deportivas",
+      "textHash": "3bd71266e60b866a800833d09a0b7363782404856711f6b005aa012e6ffe5f52",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "community.activities",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "7f5e799d46893ce2e436c9614a8497f9cf598f5ab66d71b3a549d1f028003190"
+    },
+    {
+      "_id": "28b0a44ee748e09ae1506d1e:community.ministries:0",
+      "churchId": "28b0a44ee748e09ae1506d1e",
+      "title": "Basílica Parroquia Santísima Agonía - Colegio Santa María",
+      "text": "Iglesia: Basílica Parroquia Santísima Agonía - Colegio Santa María · Santiago · Santiago\nMinisterios: Formación bíblica, Misiones, Consejería, Música / alabanza, Streaming, Deportes",
+      "textHash": "64113ec0507b6896e0eb91a2ac70471e91eb5ab2e4c50e9bdbfdf059b830225b",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "community.ministries",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "87154fcb9a620e6cea6d71345ec336c6575e6b11d633c5cd5c635d3bcb4cb7d8"
+    },
+    {
+      "_id": "14001ff4c6f8ebb1f0479dbf:doctrine.characteristics:0",
+      "churchId": "14001ff4c6f8ebb1f0479dbf",
+      "title": "Organizacion No Gubernamental de Desarrollo Ninos Para Cristo",
+      "text": "Iglesia: Organizacion No Gubernamental de Desarrollo Ninos Para Cristo · Santiago · Santiago\nDoctrinas y prácticas: Autoridad de las Escrituras, Sacramentos / ordenanzas, Prácticas carismáticas, Misiones, Predicación",
+      "textHash": "49bd24a0261ad89b0751e618605bbe4c1618652f6c91ff1b828acd288aa93b33",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "doctrine.characteristics",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "751cb82b8bdf14194e0537980faad826e7f1606d7d37a11f964217782bf0f0f6"
+    },
+    {
+      "_id": "0f77f0f1f1b11d352c0a74d5:community.targetGroups:0",
+      "churchId": "0f77f0f1f1b11d352c0a74d5",
+      "title": "Congregacion Misioneras Catequista de la Sagrada Familia",
+      "text": "Iglesia: Congregacion Misioneras Catequista de la Sagrada Familia · Santiago · Santiago\nGrupos: Familias intergeneracionales, Adolescentes, Jóvenes, Adultos",
+      "textHash": "9f7208ff7d31a7fb742e290ff493fde70a5493569576747ba839b0285d72a04f",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "community.targetGroups",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "a9938b6498490a86cb339ad919db674e3ed343bee73ecadd0c3afa929939b4e9"
+    },
+    {
+      "_id": "3b47e734d3ccfdbb29d69cc3:christianIdentity.denomination:0",
+      "churchId": "3b47e734d3ccfdbb29d69cc3",
+      "title": "Cruzada Religiosa Estudiantil y Profesional Para Cristo",
+      "text": "Iglesia: Cruzada Religiosa Estudiantil y Profesional Para Cristo · Santiago · Santiago\nDenominación: Ortodoxa (escenario sintético)",
+      "textHash": "c86c580e9656dc04751c2dc08d7fe7b6b50993155eae16efc8ec2882b4d70630",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "christianIdentity.denomination",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "a18dcc3e67d386c5d545d448ef6d185c48fa06456ddf5c5b7763fc84d61beb38"
+    },
+    {
+      "_id": "3ac0c8ddc96b40fcae8aceeb:location.commune:0",
+      "churchId": "3ac0c8ddc96b40fcae8aceeb",
+      "title": "Iglesia de la Santísima Agonía de las Hermanas de la Caridad del Buen Pastor",
+      "text": "Iglesia: Iglesia de la Santísima Agonía de las Hermanas de la Caridad del Buen Pastor · Santiago · Santiago\nComuna: Santiago",
+      "textHash": "4f117364168bc3e99635a856788a0945afeb1973f8449cc60fe5eb751fc0f9ab",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "location.commune",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "a4f116ef9ebcb410d47f8f53cbd4cc2c5b628194e08e73f4c9ed2482b9c71b42"
+    },
+    {
+      "_id": "306c02d8ba5fde003056f434:location.commune:0",
+      "churchId": "306c02d8ba5fde003056f434",
+      "title": "Capilla",
+      "text": "Iglesia: Capilla · Ñuñoa · Santiago\nComuna: Ñuñoa",
+      "textHash": "1cc3a70d1cedfd4017b03587b5e6380e22a7a3334145bdf2422111e5b388c01d",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "location.commune",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "c69690181709b4da4f5ce4f44986812efdcc1639ff394333b27ac781d4f6aa8a"
+    },
+    {
+      "_id": "23360380e6627bceb403c77e:christianIdentity.languages:0",
+      "churchId": "23360380e6627bceb403c77e",
+      "title": "CASA DE JAIRO",
+      "text": "Iglesia: CASA DE JAIRO · Santiago · Santiago\nIdiomas: Español, Inglés",
+      "textHash": "0be98c758268850dcd48e8934473524af84a0a61f71c80288b05ee108f879c7b",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "christianIdentity.languages",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "b74f02ead243987016c76444e28fb98a306c1bbe71fb24b68f47a76eff4b3a06"
+    },
+    {
+      "_id": "22c030959483ea78aadb9218:location.commune:0",
+      "churchId": "22c030959483ea78aadb9218",
+      "title": "Iglesia Ministerio De La Fe",
+      "text": "Iglesia: Iglesia Ministerio De La Fe · Santiago · Santiago\nComuna: Santiago",
+      "textHash": "960a64408ec2b028bbeb93d87010bcb3d18e43310d0662fef4ae6dddf691657b",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "location.commune",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "a626db6dcb6936117b75d914615616a0b7c2a02a44ef1791d800f287ec579462"
+    },
+    {
+      "_id": "3b5d4d1ae826f871c5694ede:community.culturalStyle:0",
+      "churchId": "3b5d4d1ae826f871c5694ede",
+      "title": "Impacto de Dios",
+      "text": "Iglesia: Impacto de Dios · Santiago · Santiago\nEstilo cultural: Estilo Conservador",
+      "textHash": "57799d2c741d0269350883995c800374f90d75ec2da2406b8c3cfd3143db68e6",
+      "documentVersion": "church-public-text-v1",
+      "source": {
+        "kind": "church-public-field",
+        "field": "community.culturalStyle",
+        "part": 0,
+        "updatedAt": null,
+        "churchVersion": 1
+      },
+      "testData": true,
+      "inputHash": "2cfbc0e961f8383abb13656a66b4edae699c5c5081be3b2d466257a5511d2fdf"
+    }
+  ]
+}

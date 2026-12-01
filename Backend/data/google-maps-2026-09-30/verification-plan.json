@@ -101,9 +101,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530af9a",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 22,
@@ -130,9 +128,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afc8",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 25,
@@ -150,9 +146,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afce",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 27,
@@ -161,9 +155,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afc6",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 28,
@@ -172,9 +164,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530b01d",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 29,
@@ -192,11 +182,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afc0",
-      "conflicts": [
-        "identification.name",
-        "location.address",
-        "location.coordinates"
-      ]
+      "conflicts": ["identification.name", "location.address", "location.coordinates"]
     },
     {
       "row": 32,
@@ -223,10 +209,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530af65",
-      "conflicts": [
-        "identification.name",
-        "contact.phone"
-      ]
+      "conflicts": ["identification.name", "contact.phone"]
     },
     {
       "row": 36,
@@ -244,9 +227,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afbd",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 40,
@@ -291,9 +272,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afda",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 46,
@@ -302,10 +281,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530af53",
-      "conflicts": [
-        "identification.name",
-        "identification.description"
-      ]
+      "conflicts": ["identification.name", "identification.description"]
     },
     {
       "row": 49,
@@ -341,9 +317,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afd0",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 54,
@@ -379,9 +353,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afc1",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 58,
@@ -408,10 +380,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530b004",
-      "conflicts": [
-        "location.address",
-        "location.postalCode"
-      ]
+      "conflicts": ["location.address", "location.postalCode"]
     },
     {
       "row": 64,
@@ -438,9 +407,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afc4",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 67,
@@ -458,9 +425,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530af7c",
-      "conflicts": [
-        "identification.name"
-      ]
+      "conflicts": ["identification.name"]
     },
     {
       "row": 71,
@@ -514,9 +479,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530b016",
-      "conflicts": [
-        "contact.website"
-      ]
+      "conflicts": ["contact.website"]
     },
     {
       "row": 77,
@@ -602,10 +565,7 @@
       "reason": "place_id",
       "action": "unchanged",
       "id": "6ab879f4a919e5b9f530afbe",
-      "conflicts": [
-        "location.address",
-        "location.coordinates"
-      ]
+      "conflicts": ["location.address", "location.coordinates"]
     },
     {
       "row": 91,

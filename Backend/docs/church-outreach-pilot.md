@@ -16,11 +16,11 @@ Antes de cualquier envío futuro deben existir textos definitivos versionados de
 4. Seleccionar explícitamente los tres contactos en «Correos y lotes». Ver correos y exclusiones. Revisar destinatario, iglesia, finalidad, instrucciones, retiro y enlace personal sustituido por marcador en la vista previa.
 5. Guardar el lote preparado y simular con el estado actual. Conservar fecha, versión/digest, exclusiones y copia de los textos para revisión. **Detenerse aquí; no pulsar Confirmar encolado.** Un lote preparado no es una campaña activa.
 
-| Fila a completar por admin | Iglesia/ID | Contacto y evidencia | Equipo actual | Exclusiones | Decisión |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Pendiente | Pendiente | Pendiente | Pendiente | Sin enviar |
-| 2 | Pendiente | Pendiente | Pendiente | Pendiente | Sin enviar |
-| 3 | Pendiente | Pendiente | Pendiente | Pendiente | Sin enviar |
+| Fila a completar por admin | Iglesia/ID | Contacto y evidencia | Equipo actual | Exclusiones | Decisión   |
+| -------------------------- | ---------- | -------------------- | ------------- | ----------- | ---------- |
+| 1                          | Pendiente  | Pendiente            | Pendiente     | Pendiente   | Sin enviar |
+| 2                          | Pendiente  | Pendiente            | Pendiente     | Pendiente   | Sin enviar |
+| 3                          | Pendiente  | Pendiente            | Pendiente     | Pendiente   | Sin enviar |
 
 Ejemplo técnico ya revisable: `outputs/invitaciones-verificacion/vista-previa-sintetica.json`. Muestra asunto y cuerpo completos de una invitación inicial a «QA Pilot · Vista previa ficticia», para `pilot@example.test`. No es una selección de iglesias reales.
 

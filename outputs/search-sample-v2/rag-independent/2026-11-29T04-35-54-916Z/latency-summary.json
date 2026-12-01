@@ -1,0 +1,38 @@
+{
+  "interpretation_ms": {
+    "n": 12,
+    "min": 4811,
+    "median": 5108.0,
+    "max": 9406
+  },
+  "rules_ms": {
+    "n": 12,
+    "min": 0.08940000001166482,
+    "median": 0.6374500000019907,
+    "max": 11.38070000000016
+  },
+  "retrieval_available_ms": {
+    "n": 8,
+    "min": 890,
+    "median": 1105.0,
+    "max": 2840
+  },
+  "rag_attempt_ms": {
+    "n": 3,
+    "min": 8324,
+    "median": 8349,
+    "max": 13904
+  },
+  "source_validation_ms": {
+    "n": 8,
+    "min": 829,
+    "median": 889.5,
+    "max": 1140
+  },
+  "query_embedding_ms": {
+    "n": 4,
+    "min": 197,
+    "median": 280.0,
+    "max": 1630
+  }
+}

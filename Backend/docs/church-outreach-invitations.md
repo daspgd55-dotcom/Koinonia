@@ -42,13 +42,13 @@ El alcance de esta supresión es esta iglesia y correo dentro del nuevo flujo. N
 
 ## Estados operativos y transiciones
 
-| Estado de vigencia | Operaciones permitidas | Resultado |
-|---|---|---|
-| draft | review_target, expire si venció, revoke, close, no_contact | ready, expired, revoked o closed |
-| ready | review_target, expire si venció, revoke, close, no_contact | ready, expired, revoked o closed |
-| expired | revoke, close, no_contact | revoked o closed |
-| revoked | no_contact para registrar una preferencia posterior | permanece revoked |
-| closed | no_contact para registrar una preferencia posterior | permanece closed |
+| Estado de vigencia | Operaciones permitidas                                     | Resultado                        |
+| ------------------ | ---------------------------------------------------------- | -------------------------------- |
+| draft              | review_target, expire si venció, revoke, close, no_contact | ready, expired, revoked o closed |
+| ready              | review_target, expire si venció, revoke, close, no_contact | ready, expired, revoked o closed |
+| expired            | revoke, close, no_contact                                  | revoked o closed                 |
+| revoked            | no_contact para registrar una preferencia posterior        | permanece revoked                |
+| closed             | no_contact para registrar una preferencia posterior        | permanece closed                 |
 
 Todas las operaciones expuestas requieren admin global y motivo. No hay reapertura ni extensión silenciosa; se prepara otro ciclo cuando el anterior dejó de estar activo y no existe no contacto.
 
@@ -60,11 +60,11 @@ ready significa que un administrador revisó el destino, no que se haya enviado 
 
 ### Estados previstos y activación por etapas
 
-| Dominio | Contrato previsto | Responsable futuro |
-|---|---|---|
-| Entrega | not_sent → queued → accepted → delivered; queued puede fallar/cancelarse; accepted puede terminar en bounced; failed puede reintentarse con límites | Cola/proveedor con evidencia, no un selector del navegador |
+| Dominio   | Contrato previsto                                                                                                                                                                       | Responsable futuro                                              |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| Entrega   | not_sent → queued → accepted → delivered; queued puede fallar/cancelarse; accepted puede terminar en bounced; failed puede reintentarse con límites                                     | Cola/proveedor con evidencia, no un selector del navegador      |
 | Respuesta | awaiting_response → received / declined / wrong_church / wrong_contact; received → needs_clarification / approved / rejected; needs_clarification → received; cierre explícito → closed | Destinatario autenticado por invitación y admin según operación |
-| Equipo | Propuesta → decisión individual → invitación individual → aceptación y asignación | Próximas etapas de revisión y equipos |
+| Equipo    | Propuesta → decisión individual → invitación individual → aceptación y asignación                                                                                                       | Próximas etapas de revisión y equipos                           |
 
 Los enums de entrega/respuesta reservan vocabulario, pero no implementan esos recorridos. En esta etapa solo close establece response.state=closed; ninguna ruta permite fingir recepción, entrega, aprobación o aceptación.
 
@@ -82,20 +82,20 @@ Los enums de entrega/respuesta reservan vocabulario, pero no implementan esos re
 
 Todas las rutas bajo `/api/church-outreach-invitations`, con auth + roles('admin') y Cache-Control: no-store. El acceso privado de etapa 2 se documenta en [church-outreach-private-access.md](church-outreach-private-access.md).
 
-| Método/ruta | Uso |
-|---|---|
-| POST / | Preparar invitación; devuelve 201 y ETag de versión |
-| GET / | Listar por churchId y lifecycle, page>=1, limit 1–50 (20 por defecto) |
-| GET /:id | Detalle, estado actual del destino y readiness; ETag |
-| GET /:id/events | Historial paginado; limit 1–100 (50 por defecto) |
-| POST /:id/actions | review_target, expire, revoke, close o no_contact |
+| Método/ruta       | Uso                                                                   |
+| ----------------- | --------------------------------------------------------------------- |
+| POST /            | Preparar invitación; devuelve 201 y ETag de versión                   |
+| GET /             | Listar por churchId y lifecycle, page>=1, limit 1–50 (20 por defecto) |
+| GET /:id          | Detalle, estado actual del destino y readiness; ETag                  |
+| GET /:id/events   | Historial paginado; limit 1–100 (50 por defecto)                      |
+| POST /:id/actions | review_target, expire, revoke, close o no_contact                     |
 
 Ejemplo conceptual del cuerpo de preparación (fechas futuras elegidas por admin):
 
 ```json
 {
   "churchId": "ObjectId de una iglesia existente",
-  "recipient": {"email": "contacto@example.test", "name": "Secretaría"},
+  "recipient": { "email": "contacto@example.test", "name": "Secretaría" },
   "contactSource": {
     "kind": "direct_contact",
     "collectedAt": "fecha ISO con zona horaria",

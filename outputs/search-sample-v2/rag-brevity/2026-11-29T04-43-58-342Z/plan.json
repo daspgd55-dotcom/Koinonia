@@ -1,0 +1,33 @@
+{
+  "sourceHash": "ebdc7ade88af370f42ec167886b47ab9264d691ca4949bfd8c2499b3a1849ba9",
+  "serviceHash": "15459381618ff7cd36e96fbef9a06a2a85cda574afcb1b6a72aa89fb1a547edd",
+  "model": {
+    "name": "lfm3:1.7b",
+    "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d"
+  },
+  "policy": "Reevaluación de tres casos de ajuste conocidos sobre recuperación histórica; no revalida visibilidad actual ni utilidad humana.",
+  "expectations": [
+    {
+      "id": "f01",
+      "maxQuoteCharacters": 160,
+      "maxOnePerChurch": true,
+      "literalQuotes": true,
+      "abstentionAllowed": true
+    },
+    {
+      "id": "f02",
+      "maxQuoteCharacters": 160,
+      "maxOnePerChurch": true,
+      "literalQuotes": true,
+      "abstentionAllowed": true
+    },
+    {
+      "id": "f06",
+      "maxQuoteCharacters": 160,
+      "maxOnePerChurch": true,
+      "literalQuotes": true,
+      "abstentionAllowed": true
+    }
+  ],
+  "rows": []
+}

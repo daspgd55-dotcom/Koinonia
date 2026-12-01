@@ -1,0 +1,72 @@
+[
+  [
+    "Busco iglesia en La Florida; me interesa participar en deportes con otras personas",
+    "La Florida",
+    "deportes",
+    "Actividad deportiva concreta",
+    "Solo convivencia o jóvenes"
+  ],
+  [
+    "Busco iglesia en La Florida; me gustaría conocer los orígenes de la congregación",
+    "La Florida",
+    "historia",
+    "Fundación u otro episodio histórico",
+    "Declaración de misión"
+  ],
+  [
+    "Me interesa colaborar en voluntariado con el barrio",
+    "Ninguno",
+    "voluntariado barrial",
+    "Acción voluntaria dirigida al barrio",
+    "Mención general de solidaridad"
+  ],
+  [
+    "Busco iglesia en Providencia o Macul; me interesa participar en un coro",
+    "Providencia o Macul",
+    "coro",
+    "Coro con participación descrita",
+    "Solo música en reuniones"
+  ],
+  [
+    "Busco iglesia bautista; me interesa participar en retiros",
+    "Bautista",
+    "retiros",
+    "Retiro mencionado explícitamente",
+    "Reunión habitual"
+  ],
+  [
+    "Busco iglesia en Puente Alto; me gustaría ayudar en un comedor comunitario",
+    "Puente Alto",
+    "comedor comunitario",
+    "Servicio de alimentación comunitaria",
+    "Ayuda social genérica"
+  ],
+  [
+    "Busco iglesia con ministerio de Oración; me interesa orar con otros",
+    "Ministerio de Oración",
+    "oración grupal",
+    "Espacio colectivo de oración",
+    "Mención individual de orar"
+  ],
+  [
+    "Me interesa aprender a reparar bicicletas en talleres comunitarios",
+    "Ninguno",
+    "taller de bicicletas",
+    "Taller de reparación de bicicletas",
+    "Actividad deportiva o taller sin tema"
+  ],
+  [
+    "Me gustaría participar en un huerto hidropónico comunitario",
+    "Ninguno",
+    "huerto hidropónico",
+    "Cultivo hidropónico comunitario",
+    "Jardín o actividad vecinal"
+  ],
+  [
+    "Busco iglesia en La Florida; me interesa el evangelismo fuera del templo",
+    "La Florida",
+    "evangelismo fuera del templo",
+    "Acción explícita de evangelización exterior",
+    "Solo mención de amor o alcance"
+  ]
+]

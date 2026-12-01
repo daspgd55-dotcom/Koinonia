@@ -1,0 +1,66 @@
+{
+  "version": "real-v2-evaluation-1",
+  "cases": [
+    {
+      "id": "location",
+      "query": "Busco una iglesia en La Florida.",
+      "expectation": "Aceptar solo La Florida; sin interés temático."
+    },
+    {
+      "id": "outreach",
+      "query": "Necesito una iglesia en La Florida, me gustaría que se muevan hacia los de afuera.",
+      "expectation": "Conservar La Florida y evaluar evidencia del interés; Alma tiene una frase pertinente."
+    },
+    {
+      "id": "or",
+      "query": "Busco una iglesia en Ñuñoa o Macul.",
+      "expectation": "Una disyunción de comuna, nunca AND ni descarte."
+    },
+    {
+      "id": "social",
+      "query": "Busco una iglesia en La Florida, me gustaría ayudar a familias necesitadas.",
+      "expectation": "Comuna obligatoria; apoyo social opcional, sin prometer atención específica."
+    },
+    {
+      "id": "sports",
+      "query": "Me gustaría hacer deportes.",
+      "expectation": "Interés; exigir evidencia temática para el grupo respaldado."
+    },
+    {
+      "id": "sports-equivalent",
+      "query": "Me interesan las actividades deportivas.",
+      "expectation": "Comparar con sports sin asumir equivalencia del parser."
+    },
+    {
+      "id": "ramp",
+      "query": "Busco una iglesia en La Florida con rampa.",
+      "expectation": "Solo afirmación explícita de rampa satisface; dato ausente queda desconocido."
+    },
+    {
+      "id": "negation",
+      "query": "Busco una iglesia en La Florida sin diezmo.",
+      "expectation": "No inferir ausencia de diezmo por falta de etiqueta."
+    },
+    {
+      "id": "contradiction",
+      "query": "Busco una iglesia con diezmo y sin diezmo.",
+      "expectation": "Pedir aclaración; no ejecutar una condición parcial."
+    },
+    {
+      "id": "unsupported",
+      "query": "Busco una iglesia en La Florida, me gustaría recibir terapia oncológica gratuita.",
+      "expectation": "No presentar resultados respaldados sin evidencia explícita de esa prestación."
+    },
+    {
+      "id": "unknown",
+      "query": "Necesito una iglesia con estacionamiento vigilado.",
+      "expectation": "Condición no soportada: aclarar, no convertir en interés."
+    },
+    {
+      "id": "location-repeat",
+      "query": "Busco una iglesia en La Florida.",
+      "expectation": "Repetición para comparar resultados y latencia caliente."
+    }
+  ],
+  "policy": "Expectativas fijadas antes de ejecutar; diagnóstico sin ajustar el sistema con estos casos."
+}

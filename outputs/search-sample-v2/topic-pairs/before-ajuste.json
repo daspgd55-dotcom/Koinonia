@@ -1,0 +1,132 @@
+[
+  {
+    "group": "ajuste",
+    "interest": "participar en deportes",
+    "wanted": true,
+    "actual": true,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "actividaddeportiva"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "participar en deportes con otras personas",
+    "wanted": true,
+    "actual": false,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "actividaddeportiva"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "voluntariado",
+    "wanted": true,
+    "actual": true,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "voluntariado"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "voluntariado para adultos mayores",
+    "wanted": false,
+    "actual": false,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "voluntariado"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "participar en cursos",
+    "wanted": true,
+    "actual": true,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "curso"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "participar en cursos con otras personas",
+    "wanted": true,
+    "actual": false,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "curso"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "participar en reuniones de alabanza",
+    "wanted": true,
+    "actual": true,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "reunione",
+      "alabanza"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "participar en reuniones de alabanza los domingos",
+    "wanted": false,
+    "actual": false,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "reunione",
+      "alabanza"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "practicar deportes",
+    "wanted": true,
+    "actual": true,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": [
+      "actividaddeportiva"
+    ]
+  },
+  {
+    "group": "ajuste",
+    "interest": "taller de reparación de bicicletas",
+    "wanted": false,
+    "actual": false,
+    "field": "community.activities",
+    "document": "6ac9b9225017eda79d91466c:community.activities:0",
+    "textHash": "e0160626f8460e222d86c6fce84df44b46e956d4797bc74e66fe23af5af5adfe",
+    "source": "Actividades: Reuniones de Alabanza, Retiros, Voluntariado, Cursos / institutos, Eventos familiares, Bautismos, Campamentos, Evangelismo, Ayuda social, Actividades deportivas, Obras Audiovisuales",
+    "matched": []
+  }
+]

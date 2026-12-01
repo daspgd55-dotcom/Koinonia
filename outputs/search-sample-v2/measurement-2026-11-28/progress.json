@@ -1,0 +1,41 @@
+{
+  "completed": 12,
+  "batches": [
+    {
+      "characters": 962,
+      "elapsedMs": 6275,
+      "batches": [
+        {
+          "count": 4,
+          "elapsedMs": 6275,
+          "promptTokens": 236,
+          "loadNs": 5714608400
+        }
+      ]
+    },
+    {
+      "characters": 939,
+      "elapsedMs": 448,
+      "batches": [
+        {
+          "count": 4,
+          "elapsedMs": 448,
+          "promptTokens": 230,
+          "loadNs": 9695600
+        }
+      ]
+    },
+    {
+      "characters": 401,
+      "elapsedMs": 261,
+      "batches": [
+        {
+          "count": 4,
+          "elapsedMs": 261,
+          "promptTokens": 117,
+          "loadNs": 10240200
+        }
+      ]
+    }
+  ]
+}

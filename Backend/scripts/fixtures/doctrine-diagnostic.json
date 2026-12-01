@@ -1,0 +1,60 @@
+[
+  ["Busco iglesia en Macul que crea en la Trinidad", "include", "Macul", "Santa Trinidad"],
+  [
+    "Quisiera una iglesia en San Miguel que profese Sola Scriptura",
+    "include",
+    "San Miguel",
+    "Sola Scriptura"
+  ],
+  [
+    "Una iglesia en La Reina que afirme la autoridad de las Escrituras",
+    "include",
+    "La Reina",
+    "Autoridad de las Escrituras"
+  ],
+  ["Busco iglesia en Pirque con Santa Cena", "include", "Pirque", "Santa Cena"],
+  ["Busco iglesia en Lo Prado con Diezmo", "include", "Lo Prado", "Diezmo"],
+  [
+    "Una iglesia en Lo Espejo que practique bautismo infantil",
+    "include",
+    "Lo Espejo",
+    "Bautismo infantil"
+  ],
+  ["Quisiera una iglesia que enseñe misiones", "include", null, "Misiones"],
+  [
+    "Necesito iglesia con separación de Iglesia y Estado",
+    "include",
+    null,
+    "Separación de Iglesia y Estado"
+  ],
+  ["Busco iglesia sin Eucaristía en Providencia", "exclude", "Providencia", "Eucaristía"],
+  ["Una iglesia que no profese Sola Scriptura", "exclude", null, "Sola Scriptura"],
+  ["Necesito iglesia en Maipú sin culto contemporáneo", "exclude", "Maipú", "Culto contemporáneo"],
+  ["Busco iglesia en Ñuñoa y que no sea de prosperidad", "unverifiable", "Ñuñoa", null],
+  [
+    "Iglesia en Cerrillos; que no enseñe teología de la prosperidad",
+    "unverifiable",
+    "Cerrillos",
+    null
+  ],
+  ["Busco iglesia en Santiago y que sea de sana doctrina", "ambiguous", "Santiago", null],
+  [
+    "Iglesia en Puente Alto; quiero una iglesia doctrinalmente sana",
+    "ambiguous",
+    "Puente Alto",
+    null
+  ],
+  ["Que sea fiel a la sana doctrina bíblica", "ambiguous", null, null],
+  [
+    "Busco iglesia en Macul o La Florida con formación bíblica",
+    "include",
+    "Macul o La Florida",
+    "Formación bíblica"
+  ],
+  [
+    "Busco iglesia en Santiago con Santa Trinidad y Sola Scriptura",
+    "include",
+    "Santiago",
+    "Santa Trinidad + Sola Scriptura"
+  ]
+]

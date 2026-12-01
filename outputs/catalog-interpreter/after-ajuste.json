@@ -1,0 +1,69 @@
+{
+  "fixtureHash": "e2c33603664d031f07d3bb242a4bdaa81c6698ea12d3102f34f23450650c8708",
+  "serviceHash": "72a75ad1b12a90a5aaa0762a1c5352399b211fede53de024b5ee48b73f6622f4",
+  "inventory": [
+    {
+      "name": "lfm3:1.7b",
+      "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d"
+    },
+    {
+      "name": "qwen2.5:1.5b",
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b"
+    },
+    {
+      "name": "embeddinggemma:latest",
+      "digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1"
+    },
+    {
+      "name": "qwen3:4b",
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7"
+    }
+  ],
+  "rows": [
+    {
+      "query": "¿Hay alguna comunidad metodista en Santiago?",
+      "expected": "Busco iglesia metodista en Santiago",
+      "interest": "",
+      "actual": null,
+      "actualInterest": [],
+      "status": "proposal",
+      "ms": 11020,
+      "rules": {
+        "criteria": [],
+        "unresolved": [
+          "¿Hay alguna comunidad metodista en Santiago?"
+        ]
+      }
+    },
+    {
+      "query": "Necesito una iglesia con ascensor y terapia respiratoria",
+      "expected": null,
+      "interest": null,
+      "actual": null,
+      "code": "LLM_UNSUPPORTED_REQUIREMENT",
+      "status": "unavailable",
+      "ms": 7698,
+      "rules": {
+        "criteria": [],
+        "unresolved": [
+          "Necesito una iglesia con ascensor y terapia respiratoria"
+        ]
+      }
+    },
+    {
+      "query": "Me interesa colaborar con mis vecinos",
+      "expected": "",
+      "interest": "colaborar con mis vecinos",
+      "actual": [],
+      "actualInterest": [
+        "colaborar con mis vecinos"
+      ],
+      "status": "proposal",
+      "ms": 7756,
+      "rules": {
+        "criteria": [],
+        "unresolved": []
+      }
+    }
+  ]
+}

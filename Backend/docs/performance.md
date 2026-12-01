@@ -14,10 +14,10 @@
 
 En `test/optimization.test.js`, con MongoDB temporal y datos sintéticos:
 
-| Operación | Antes, derivado del código | Después, medido |
-| --- | --- | --- |
-| Listar 30 amigos | 62 consultas de datos | 4 |
-| Respuesta de búsqueda para ficha extensa de prueba | 5.145 bytes (full) | 402 bytes (card) |
+| Operación                                          | Antes, derivado del código | Después, medido  |
+| -------------------------------------------------- | -------------------------- | ---------------- |
+| Listar 30 amigos                                   | 62 consultas de datos      | 4                |
+| Respuesta de búsqueda para ficha extensa de prueba | 5.145 bytes (full)         | 402 bytes (card) |
 
 Los bytes corresponden al JSON sin compresión de esa fixture, no a un promedio real. No se ha medido latencia de Render/Atlas, percentiles p50/p95, ancho de banda real de Cloudinary ni capacidad máxima. No se usaron cuentas ni bases de producción.
 

@@ -1,26 +1,95 @@
 @import './RepresentativeContents.css';
-.representative-assignment-card{display:grid!important;grid-template-columns:minmax(0,1fr);gap:14px!important;align-items:stretch!important;padding:20px!important}
-.representative-assignment-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;min-width:0}
-.representative-assignment-heading>div{min-width:0}
-.representative-assignment-heading .eyebrow{margin:0 0 5px}
-.representative-assignment-heading h2{margin:0 0 5px;font-size:22px}
-.representative-assignment-heading p{margin:0}
-.representative-assignment-heading>.status-pill{flex:none}
-.representative-assignment-role{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;color:var(--muted);font-size:13px}
-.representative-assignment-role strong{color:var(--navy)}
-.representative-assignment-role>div{display:flex;flex-wrap:wrap;gap:6px}
-.representative-assignment-role>div span{padding:3px 9px;border-radius:20px;background:#e6f0ec;color:var(--teal);font-size:11px}
-.representative-assignment-actions{display:flex;flex-wrap:wrap;gap:8px}
-.representative-assignment-actions :is(button,a){min-height:42px;padding:9px 13px;font-size:13px}
-.representative-assignment-card>.notice{margin:0}
-
-@media(max-width:700px){
-.representative-assignment-card{padding:16px!important;gap:12px!important}
-.representative-assignment-heading{display:block}
-.representative-assignment-heading>.status-pill{display:inline-flex;margin-top:8px}
-.representative-assignment-heading h2{font-size:20px}
-.representative-assignment-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-.representative-assignment-actions :is(button,a){width:100%;min-width:0;padding:8px 9px;font-size:12px;text-align:center}
-
+.representative-assignment-card {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px !important;
+  align-items: stretch !important;
+  padding: 20px !important;
+}
+.representative-assignment-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+}
+.representative-assignment-heading > div {
+  min-width: 0;
+}
+.representative-assignment-heading .eyebrow {
+  margin: 0 0 5px;
+}
+.representative-assignment-heading h2 {
+  margin: 0 0 5px;
+  font-size: 22px;
+}
+.representative-assignment-heading p {
+  margin: 0;
+}
+.representative-assignment-heading > .status-pill {
+  flex: none;
+}
+.representative-assignment-role {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.representative-assignment-role strong {
+  color: var(--navy);
+}
+.representative-assignment-role > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.representative-assignment-role > div span {
+  padding: 3px 9px;
+  border-radius: 20px;
+  background: #e6f0ec;
+  color: var(--teal);
+  font-size: 11px;
+}
+.representative-assignment-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.representative-assignment-actions :is(button, a) {
+  min-height: 42px;
+  padding: 9px 13px;
+  font-size: 13px;
+}
+.representative-assignment-card > .notice {
+  margin: 0;
 }
 
+@media (max-width: 700px) {
+  .representative-assignment-card {
+    padding: 16px !important;
+    gap: 12px !important;
+  }
+  .representative-assignment-heading {
+    display: block;
+  }
+  .representative-assignment-heading > .status-pill {
+    display: inline-flex;
+    margin-top: 8px;
+  }
+  .representative-assignment-heading h2 {
+    font-size: 20px;
+  }
+  .representative-assignment-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .representative-assignment-actions :is(button, a) {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 9px;
+    font-size: 12px;
+    text-align: center;
+  }
+}

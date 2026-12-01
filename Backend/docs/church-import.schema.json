@@ -39,12 +39,7 @@
           }
         }
       },
-      "required": [
-        "batchId",
-        "sourceFile",
-        "sourceRow",
-        "issues"
-      ],
+      "required": ["batchId", "sourceFile", "sourceRow", "issues"],
       "additionalProperties": false
     },
     "church": {
@@ -79,9 +74,7 @@
               "maxLength": 10000
             }
           },
-          "required": [
-            "name"
-          ],
+          "required": ["name"],
           "additionalProperties": false
         },
         "verification": {
@@ -96,10 +89,7 @@
               "const": false
             }
           },
-          "required": [
-            "source",
-            "authorized"
-          ],
+          "required": ["source", "authorized"],
           "additionalProperties": false
         },
         "location": {
@@ -159,10 +149,7 @@
                   "maxItems": 2
                 }
               },
-              "required": [
-                "type",
-                "coordinates"
-              ],
+              "required": ["type", "coordinates"],
               "additionalProperties": false
             },
             "parking": {
@@ -177,10 +164,7 @@
               "maxLength": 10000
             }
           },
-          "required": [
-            "commune",
-            "coordinates"
-          ],
+          "required": ["commune", "coordinates"],
           "additionalProperties": false
         },
         "christianIdentity": {
@@ -266,11 +250,7 @@
               },
               "modality": {
                 "type": "string",
-                "enum": [
-                  "Presencial",
-                  "Online",
-                  "Híbrida"
-                ]
+                "enum": ["Presencial", "Online", "Híbrida"]
               },
               "addressOrUrl": {
                 "type": "string",
@@ -306,20 +286,12 @@
                       "maximum": 1440
                     }
                   },
-                  "required": [
-                    "day",
-                    "startTime",
-                    "durationMinutes"
-                  ],
+                  "required": ["day", "startTime", "durationMinutes"],
                   "additionalProperties": false
                 }
               }
             },
-            "required": [
-              "type",
-              "modality",
-              "schedule"
-            ],
+            "required": ["type", "modality", "schedule"],
             "additionalProperties": false
           }
         },
@@ -383,10 +355,7 @@
                   "maxLength": 200
                 }
               },
-              "required": [
-                "name",
-                "role"
-              ],
+              "required": ["name", "role"],
               "additionalProperties": false
             },
             "otherLeaders": {
@@ -406,10 +375,7 @@
                     "maxLength": 200
                   }
                 },
-                "required": [
-                  "name",
-                  "role"
-                ],
+                "required": ["name", "role"],
                 "additionalProperties": false
               }
             }
@@ -479,10 +445,7 @@
             "properties": {
               "type": {
                 "type": "string",
-                "enum": [
-                  "image",
-                  "video"
-                ]
+                "enum": ["image", "video"]
               },
               "url": {
                 "type": "string",
@@ -500,11 +463,7 @@
                 "maxLength": 200
               }
             },
-            "required": [
-              "type",
-              "url",
-              "source"
-            ],
+            "required": ["type", "url", "source"],
             "additionalProperties": false
           }
         },
@@ -583,12 +542,7 @@
                   },
                   "status": {
                     "type": "string",
-                    "enum": [
-                      "closed",
-                      "open24h",
-                      "intervals",
-                      "unparsed"
-                    ]
+                    "enum": ["closed", "open24h", "intervals", "unparsed"]
                   },
                   "intervals": {
                     "maxItems": 20,
@@ -617,21 +571,12 @@
                           ]
                         }
                       },
-                      "required": [
-                        "startTime",
-                        "endTime",
-                        "endDayOffset"
-                      ],
+                      "required": ["startTime", "endTime", "endDayOffset"],
                       "additionalProperties": false
                     }
                   }
                 },
-                "required": [
-                  "day",
-                  "raw",
-                  "status",
-                  "intervals"
-                ],
+                "required": ["day", "raw", "status", "intervals"],
                 "additionalProperties": false
               }
             },
@@ -652,10 +597,7 @@
                     "format": "uri"
                   }
                 },
-                "required": [
-                  "kind",
-                  "url"
-                ],
+                "required": ["kind", "url"],
                 "additionalProperties": false
               }
             },
@@ -678,10 +620,7 @@
             },
             "capturedAtBasis": {
               "type": "string",
-              "enum": [
-                "scrapedAt",
-                "export_filename_timezone_unknown"
-              ]
+              "enum": ["scrapedAt", "export_filename_timezone_unknown"]
             }
           },
           "required": [
@@ -698,20 +637,10 @@
           "additionalProperties": false
         }
       },
-      "required": [
-        "identification",
-        "verification",
-        "location",
-        "externalProfile"
-      ],
+      "required": ["identification", "verification", "location", "externalProfile"],
       "additionalProperties": false
     }
   },
-  "required": [
-    "schemaVersion",
-    "externalKey",
-    "provenance",
-    "church"
-  ],
+  "required": ["schemaVersion", "externalKey", "provenance", "church"],
   "additionalProperties": false
 }

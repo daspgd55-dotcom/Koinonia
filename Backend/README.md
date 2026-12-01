@@ -68,11 +68,11 @@ La contraseña anterior es un ejemplo local: usa una propia. El comando `user:ro
 
 Ejecuta el bloque en orden y en la misma segunda terminal para conservar sus variables. El registro crea la cuenta, `user:role` la convierte en administrador, login obtiene el token y la última consulta muestra el perfil con `role: admin`. Si ya registraste ese correo, no repitas el registro: continúa con la asignación de rol y el login. Un error `CONFLICT` al registrar indica que esa cuenta ya existe.
 
-| Rol | Alcance |
-|---|---|
-| `user` | Perfil propio, preferencias, guardados, descartes y recomendaciones. |
-| `representative` | Consulta y actualiza solo las comunidades asignadas. |
-| `admin` | Administra todas las comunidades, asigna representantes y roles, publica/verifica fichas y aprueba fuentes. |
+| Rol              | Alcance                                                                                                     |
+| ---------------- | ----------------------------------------------------------------------------------------------------------- |
+| `user`           | Perfil propio, preferencias, guardados, descartes y recomendaciones.                                        |
+| `representative` | Consulta y actualiza solo las comunidades asignadas.                                                        |
+| `admin`          | Administra todas las comunidades, asigna representantes y roles, publica/verifica fichas y aprueba fuentes. |
 
 ## Datos de demostración
 
@@ -92,33 +92,33 @@ El backend de RF-05 dispone de eventos independientes de reuniones y primeras vi
 
 Las respuestas utilizan `{ "data": ... }`; las listas incorporan `pagination` donde corresponde. Login incluye además `token`, `tokenType` y `expiresIn`. Los errores tienen `{ "error": { "code", "message", "details"? } }`. Las eliminaciones exitosas responden `204` sin cuerpo.
 
-| Método y ruta, relativas a `/api` | Acceso | Operación |
-|---|---|---|
-| `POST /auth/register` | Público | email, password, name opcional. Piloto: 201 y acceso directo; modo estricto: 202 y verificación. |
-| `POST /auth/login` | Público | Obtener token. |
-| `GET /users/me` | Sesión | Perfil propio sin hash de contraseña. |
-| `PUT /users/me/preferences` | Sesión | Reemplazar preferencias propias. |
-| `PATCH /users/:id/role` | Admin | Body: `{ "role": "representative" }`. |
-| `GET /churches` | Público | Fichas publicadas/verificadas y activas. |
-| `GET /churches/search` | Público | Misma búsqueda, con filtros combinables. |
-| `GET /churches/nearby` | Público | Búsqueda geográfica; requiere lat y lng. |
-| `GET /churches/manage` | Representante/admin | Listado de gestión, incluidos borradores propios. |
-| `GET /churches/manage/:id` | Representante asignado/admin | Ficha completa, incluso desactivada; devuelve ETag de versión. |
-| `GET /churches/:id` | Público | Ficha pública individual. |
-| `POST /churches` | Admin | Crear borrador; asigna al creador. |
-| `PUT /churches/:id` | Representante asignado/admin | Reemplazar ficha editable y devolverla a borrador. |
-| `PATCH /churches/:id/status` | Admin | Body: `{ "status": "draft\|published\|verified" }`. |
-| `PUT /churches/:id/representatives` | Admin | Body: `{ "userIds": ["ObjectId"] }`. |
-| `DELETE /churches/:id` | Admin | Desactivación lógica, conserva los datos. |
-| `POST /churches/:id/restore` | Admin | Restaurar una ficha desactivada como borrador. |
-| `POST /interactions` | Sesión | Guardar o descartar una comunidad. |
-| `GET /users/me/interactions` | Sesión | Selecciones propias; filtro `type=saved` o `discarded`. |
-| `DELETE /interactions/:churchId` | Sesión | Quitar selección propia, de forma idempotente. |
-| `GET /churches/:id/sources` | Público | Fuentes aprobadas de ficha pública. |
-| `POST /churches/:id/sources` | Representante asignado/admin | Añadir fuente pendiente. |
-| `GET /sources/pending` | Admin | Revisar fuentes pendientes. |
-| `PATCH /sources/:sourceId/status` | Admin | Body: `{ "status": "approved" }` o `pending`. |
-| `POST /recommendations` | Sesión | Ranking estructurado e integración externa opcional. |
+| Método y ruta, relativas a `/api`   | Acceso                       | Operación                                                                                        |
+| ----------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------ |
+| `POST /auth/register`               | Público                      | email, password, name opcional. Piloto: 201 y acceso directo; modo estricto: 202 y verificación. |
+| `POST /auth/login`                  | Público                      | Obtener token.                                                                                   |
+| `GET /users/me`                     | Sesión                       | Perfil propio sin hash de contraseña.                                                            |
+| `PUT /users/me/preferences`         | Sesión                       | Reemplazar preferencias propias.                                                                 |
+| `PATCH /users/:id/role`             | Admin                        | Body: `{ "role": "representative" }`.                                                            |
+| `GET /churches`                     | Público                      | Fichas publicadas/verificadas y activas.                                                         |
+| `GET /churches/search`              | Público                      | Misma búsqueda, con filtros combinables.                                                         |
+| `GET /churches/nearby`              | Público                      | Búsqueda geográfica; requiere lat y lng.                                                         |
+| `GET /churches/manage`              | Representante/admin          | Listado de gestión, incluidos borradores propios.                                                |
+| `GET /churches/manage/:id`          | Representante asignado/admin | Ficha completa, incluso desactivada; devuelve ETag de versión.                                   |
+| `GET /churches/:id`                 | Público                      | Ficha pública individual.                                                                        |
+| `POST /churches`                    | Admin                        | Crear borrador; asigna al creador.                                                               |
+| `PUT /churches/:id`                 | Representante asignado/admin | Reemplazar ficha editable y devolverla a borrador.                                               |
+| `PATCH /churches/:id/status`        | Admin                        | Body: `{ "status": "draft\|published\|verified" }`.                                              |
+| `PUT /churches/:id/representatives` | Admin                        | Body: `{ "userIds": ["ObjectId"] }`.                                                             |
+| `DELETE /churches/:id`              | Admin                        | Desactivación lógica, conserva los datos.                                                        |
+| `POST /churches/:id/restore`        | Admin                        | Restaurar una ficha desactivada como borrador.                                                   |
+| `POST /interactions`                | Sesión                       | Guardar o descartar una comunidad.                                                               |
+| `GET /users/me/interactions`        | Sesión                       | Selecciones propias; filtro `type=saved` o `discarded`.                                          |
+| `DELETE /interactions/:churchId`    | Sesión                       | Quitar selección propia, de forma idempotente.                                                   |
+| `GET /churches/:id/sources`         | Público                      | Fuentes aprobadas de ficha pública.                                                              |
+| `POST /churches/:id/sources`        | Representante asignado/admin | Añadir fuente pendiente.                                                                         |
+| `GET /sources/pending`              | Admin                        | Revisar fuentes pendientes.                                                                      |
+| `PATCH /sources/:sourceId/status`   | Admin                        | Body: `{ "status": "approved" }` o `pending`.                                                    |
+| `POST /recommendations`             | Sesión                       | Ranking estructurado e integración externa opcional.                                             |
 
 Los campos no contemplados en los cuerpos se rechazan. Los IDs deben ser ObjectId de 24 caracteres hexadecimales. Las rutas anteriores sin `/api` y el formato antiguo de encuesta dejaron de ser el contrato vigente.
 
@@ -130,19 +130,32 @@ Ejemplo completo mínimo para poder publicar; puede enviarse como JSON a `POST /
 
 ```json
 {
-  "identification": { "name": "Comunidad ficticia de prueba", "description": "Datos de demostración" },
+  "identification": {
+    "name": "Comunidad ficticia de prueba",
+    "description": "Datos de demostración"
+  },
   "verification": { "authorized": true, "source": "formulario-institucional" },
   "location": {
     "address": "Dirección de prueba",
     "commune": "Santiago",
     "coordinates": { "type": "Point", "coordinates": [-70.65, -33.45] }
   },
-  "christianIdentity": { "branch": "Protestante", "denomination": "Bautista", "languages": ["Español"] },
-  "doctrine": { "officialStatement": "Declaración institucional de ejemplo", "characteristics": ["Formación bíblica"] },
-  "meetings": [{
-    "type": "Culto principal", "modality": "Presencial",
-    "schedule": [{ "day": "Domingo", "startTime": "10:00", "durationMinutes": 90 }]
-  }],
+  "christianIdentity": {
+    "branch": "Protestante",
+    "denomination": "Bautista",
+    "languages": ["Español"]
+  },
+  "doctrine": {
+    "officialStatement": "Declaración institucional de ejemplo",
+    "characteristics": ["Formación bíblica"]
+  },
+  "meetings": [
+    {
+      "type": "Culto principal",
+      "modality": "Presencial",
+      "schedule": [{ "day": "Domingo", "startTime": "10:00", "durationMinutes": 90 }]
+    }
+  ],
   "community": { "activities": ["Jóvenes", "Ayuda social"] },
   "leadership": { "mainLeader": { "name": "Responsable ficticio", "role": "Pastor" } }
 }
@@ -266,7 +279,6 @@ SR/                       # Adaptador Python opcional
 ## Perfil e incorporación
 
 La encuesta inicial v2 de cuatro pasos y la configuración detallada independiente disponen de guardado parcial mediante `PATCH /api/users/me`, contexto de búsqueda, estados `pending/completed/skipped` y modos `preferred/required/disabled` por criterio. El contrato, compatibilidad y ejemplos están en [Encuesta y perfil](docs/onboarding-profile.md). Las descripciones anteriores de filtros obligatorios y límite de 100 se refieren al contrato legado sin modos explícitos; el ranking personalizado evalúa todos los candidatos elegibles mediante cursor. El cliente React en Frontend usa estos endpoints, con dirección privada opcional, ubicación voluntaria y un deslizador de distancia. Las restricciones se editan mediante casillas en la configuración del perfil.
-
 
 ## Panel React de administración
 

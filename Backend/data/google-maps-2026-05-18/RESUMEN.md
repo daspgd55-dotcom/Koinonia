@@ -5,21 +5,21 @@ Origen: dataset_crawler-google-places_2026-05-18_18-10-12-993.xlsx; hoja Data.
 Filas originales: 495. Importables: 251.
 
 | Resultado | Filas |
-|---|---:|
-| accepted | 251 |
-| excluded | 13 |
-| review | 231 |
+| --------- | ----: |
+| accepted  |   251 |
+| excluded  |    13 |
+| review    |   231 |
 
 ## Cobertura del conjunto importable
 
-| Campo | Registros |
-|---|---:|
-| phone | 127 |
-| website | 72 |
-| facebook | 6 |
-| instagram | 6 |
-| youtube | 1 |
-| openingHours | 109 |
+| Campo        | Registros |
+| ------------ | --------: |
+| phone        |       127 |
+| website      |        72 |
+| facebook     |         6 |
+| instagram    |         6 |
+| youtube      |         1 |
+| openingHours |       109 |
 
 ## Criterios
 

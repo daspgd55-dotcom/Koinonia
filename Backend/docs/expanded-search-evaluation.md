@@ -22,14 +22,14 @@ Se revisaron los 30 fragmentos nuevos antes de generar vectores. Reutilizados lo
 
 Resultados: **Hit@1 7/8, Hit@3 8/8**. Consejería recuperó el primer fragmento pertinente en posición 3. Son métricas por fragmento; no estiman precisión del catálogo ni incluyen las consultas sin evidencia.
 
-| Consulta sin evidencia | Mejor coseno |
-| --- | ---: |
-| Atención neurológica gratuita | 0,368 |
-| Piscina temperada y natación | 0,361 |
-| Reuniones a medianoche los miércoles | 0,380 |
-| Ausencia de campamentos | 0,303 |
-| Transporte adaptado a domicilio | 0,320 |
-| Refinanciar préstamo hipotecario | 0,086 |
+| Consulta sin evidencia               | Mejor coseno |
+| ------------------------------------ | -----------: |
+| Atención neurológica gratuita        |        0,368 |
+| Piscina temperada y natación         |        0,361 |
+| Reuniones a medianoche los miércoles |        0,380 |
+| Ausencia de campamentos              |        0,303 |
+| Transporte adaptado a domicilio      |        0,320 |
+| Refinanciar préstamo hipotecario     |        0,086 |
 
 Mejores cosenos positivos: 0,240–0,463; sin evidencia: 0,086–0,380. Hay solapamiento; un corte que rechazase todas las negativas también perdería positivos. **No se implementó ni calibró un umbral de rechazo**. El modelo encuentra vecinos; no verifica disponibilidad ni negaciones. No hubo ajuste del corpus, consultas o puntajes tras observar resultados.
 

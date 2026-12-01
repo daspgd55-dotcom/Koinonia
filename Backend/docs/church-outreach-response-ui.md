@@ -20,10 +20,22 @@ POST `/api/church-outreach-access/response`, cabecera `X-Outreach-Session`:
 {
   "answer": "received",
   "submission": {
-    "respondent": {"name": "Nombre", "relationship": "Vínculo declarado"},
+    "respondent": { "name": "Nombre", "relationship": "Vínculo declarado" },
     "participates": false,
-    "representatives": [{"name": "Nombre representante", "email": "persona@example.org", "proposedSubrole": "administrator"}],
-    "consent": {"revision": "hash recibido del servidor", "terms": true, "privacy": true, "authorized": true, "communications": true}
+    "representatives": [
+      {
+        "name": "Nombre representante",
+        "email": "persona@example.org",
+        "proposedSubrole": "administrator"
+      }
+    ],
+    "consent": {
+      "revision": "hash recibido del servidor",
+      "terms": true,
+      "privacy": true,
+      "authorized": true,
+      "communications": true
+    }
   }
 }
 ```

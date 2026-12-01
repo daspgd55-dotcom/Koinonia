@@ -69,15 +69,15 @@ Las aperturas y clics no se procesan como estados de negocio. **Ningún resultad
 
 Todas las rutas requieren auth + admin global y no-store. Prefijo `/api/church-outreach-mail-batches`:
 
-| Ruta | Contrato |
-| --- | --- |
-| POST `/preview` | `{selections}`; lectura y exclusiones, sin guardar. |
-| POST `/` | `{selections}`, Idempotency-Key UUID; guarda preparación. |
-| GET `/` | page, 20 lotes; capacidades sin secretos. |
-| GET `/:id` | lote, preview y metadatos de mensajes. |
-| POST `/:id/simulate` | `{}`; evaluación actual sin token/outbox. |
-| POST `/:id/enqueue` | If-Match, `{confirm:true}`; habilitación explícita y transacción. |
-| POST `/:id/cancel` | If-Match, `{}`; detiene salida pendiente. |
+| Ruta                 | Contrato                                                          |
+| -------------------- | ----------------------------------------------------------------- |
+| POST `/preview`      | `{selections}`; lectura y exclusiones, sin guardar.               |
+| POST `/`             | `{selections}`, Idempotency-Key UUID; guarda preparación.         |
+| GET `/`              | page, 20 lotes; capacidades sin secretos.                         |
+| GET `/:id`           | lote, preview y metadatos de mensajes.                            |
+| POST `/:id/simulate` | `{}`; evaluación actual sin token/outbox.                         |
+| POST `/:id/enqueue`  | If-Match, `{confirm:true}`; habilitación explícita y transacción. |
+| POST `/:id/cancel`   | If-Match, `{}`; detiene salida pendiente.                         |
 
 Selección institucional: `{invitation,kind:"institutional",reminder:false}`. Individual: `{invitation,kind:"member",email,reminder:false}`; el servidor comprueba el correo aprobado. No acepta asuntos, textos, URLs de destino ni iglesias alternativas enviados por el cliente.
 

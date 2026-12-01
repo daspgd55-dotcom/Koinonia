@@ -91,7 +91,6 @@ Contrato, permisos, nuevos atributos y recorrido manual: `Backend/docs/community
 - Administración permite crear representantes con nombre, correo y cargo. La API fija su rol y genera contraseña inicial; se muestra una sola vez en la respuesta, no se almacena en el navegador. Selección de representantes existentes mediante lista con correo y cargo, paginada en grupos de 100 con Cargar más. Guardar asignaciones confirma la asociación.
 - La cuenta ficticia se creó con `Backend/scripts/create-representative-demo.js --create`. El script no reemplaza cuentas existentes. Las credenciales se entregaron en el chat, no se guardan en el repositorio.
 
-
 Actualización 2026-10-07: administración incluye casillas «Ocultar del perfil público» en soteriología, escatología, correo y teléfono; tipos de reuniones declarados sin horarios; consulta de cuenta por correo y promoción de usuario activo a representante. El recorrido `test:manage` verifica estos controles y su persistencia. La API filtra campos ocultos también fuera de la interfaz.
 
 El admin dispone de una barra de áreas: Comunidades (predeterminada) y Usuarios. Usuarios permite buscar, filtrar y paginar; editar nombre/cargo; cambiar rol y activar/desactivar cuentas, con protección de acceso propio y conflicto de edición. La API restringe estas operaciones a admin.
@@ -143,6 +142,7 @@ Cuenta y seguridad enlaza a Cuenta, donde administradores pueden inscribirse con
 CAPTCHA adaptativo: diálogo compartido en registro, login, recuperación y reenvío; conserva campos. Ver Backend/docs/adaptive-captcha.md. Prueba aislada: node test/captcha.cjs. No se configura ninguna clave secreta en Vite.
 
 Panel exclusivo admin: /#/administracion/seguridad. Métricas mínimas de correo, eventos del proveedor y reintentos elegibles. Configuración: Backend/docs/mail-observability.md. Prueba aislada: node test/security-mail.cjs.
+
 # Mantenimiento de seguridad
 
 En Administración → Seguridad, solo admin puede simular limpieza, consultar auditorías y revisar invitaciones pendientes/vencidas/revocadas. No existe aplicación de limpieza desde el navegador. Reenvío y revocación requieren confirmación; preservan cuentas y asignaciones. Véanse `../Backend/docs/security-maintenance.md` y `../Backend/docs/security-review.md` para contrato, retenciones y estado real del piloto.

@@ -15,28 +15,28 @@ Entidad independiente `Event`, colección `events`. No se modifica la estructura
 
 ## Datos editables
 
-| Campo | Tipo y reglas |
-| --- | --- |
-| `churchId` | ID de iglesia, solo al crear |
-| `communityId` | ID de comunidad vinculada o `null` |
-| `title` | 1–200 caracteres, sin espacios exteriores |
-| `description` | Hasta 10000 caracteres; obligatoria para publicar |
-| `category` | `gathering` encuentro, `community_service` servicio comunitario, `evangelism` evangelización, `retreat` retiro, `workshop` taller, `cultural` actividad cultural, `other` otro (predeterminado) |
-| `startsAt` | Fecha/hora, o `null` en borradores |
-| `endsAt` | Fecha/hora opcional, posterior al inicio; `null` elimina el término explícito |
-| `modality` | `in_person` presencial (predeterminado), `online` en línea, `hybrid` mixta |
-| `venue` | Nombre opcional del lugar, 1–200 caracteres, o `null` |
-| `location` | Ubicación propia del evento o `null`; comuna obligatoria cuando se informa el objeto; dirección, ciudad, región, countryCode `CL` y coordenadas opcionales. Publicar presencial/mixto exige dirección y comuna |
-| `location.coordinates` | GeoJSON `{type:"Point",coordinates:[longitud,latitud]}`, rangos −180…180 y −90…90 |
-| `onlineUrl` | Enlace HTTP/HTTPS o `null`, obligatorio para publicar en línea/mixto |
-| `audience` | Hasta 50 textos de 1–200 caracteres |
-| `cover` | Recurso opcional `{url,source,title?,frame?,focalX?,focalY?}` o `null`. URL HTTP/HTTPS, fuente obligatoria, marcos existentes y foco 0–100. Es una imagen; no contiene `type` ni `category` |
-| `participation` | `free` entrada libre (predeterminado), `registration` inscripción requerida, `invitation` invitación |
-| `participationConditions` | Hasta 10000 caracteres; obligatoria para publicar por invitación |
-| `registrationInstructions` | Hasta 10000 caracteres |
-| `registrationUrl` | Enlace HTTP/HTTPS opcional o `null`; inscripción requerida exige este enlace o instrucciones al publicar |
-| `contact` | website, instagram, facebook, youtube (HTTP/HTTPS), email y phone (máximo 40 caracteres) |
-| `privateFields` | `{email:boolean,phone:boolean}`. `true` oculta el contacto público; ambos por defecto `false` |
+| Campo                      | Tipo y reglas                                                                                                                                                                                                  |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `churchId`                 | ID de iglesia, solo al crear                                                                                                                                                                                   |
+| `communityId`              | ID de comunidad vinculada o `null`                                                                                                                                                                             |
+| `title`                    | 1–200 caracteres, sin espacios exteriores                                                                                                                                                                      |
+| `description`              | Hasta 10000 caracteres; obligatoria para publicar                                                                                                                                                              |
+| `category`                 | `gathering` encuentro, `community_service` servicio comunitario, `evangelism` evangelización, `retreat` retiro, `workshop` taller, `cultural` actividad cultural, `other` otro (predeterminado)                |
+| `startsAt`                 | Fecha/hora, o `null` en borradores                                                                                                                                                                             |
+| `endsAt`                   | Fecha/hora opcional, posterior al inicio; `null` elimina el término explícito                                                                                                                                  |
+| `modality`                 | `in_person` presencial (predeterminado), `online` en línea, `hybrid` mixta                                                                                                                                     |
+| `venue`                    | Nombre opcional del lugar, 1–200 caracteres, o `null`                                                                                                                                                          |
+| `location`                 | Ubicación propia del evento o `null`; comuna obligatoria cuando se informa el objeto; dirección, ciudad, región, countryCode `CL` y coordenadas opcionales. Publicar presencial/mixto exige dirección y comuna |
+| `location.coordinates`     | GeoJSON `{type:"Point",coordinates:[longitud,latitud]}`, rangos −180…180 y −90…90                                                                                                                              |
+| `onlineUrl`                | Enlace HTTP/HTTPS o `null`, obligatorio para publicar en línea/mixto                                                                                                                                           |
+| `audience`                 | Hasta 50 textos de 1–200 caracteres                                                                                                                                                                            |
+| `cover`                    | Recurso opcional `{url,source,title?,frame?,focalX?,focalY?}` o `null`. URL HTTP/HTTPS, fuente obligatoria, marcos existentes y foco 0–100. Es una imagen; no contiene `type` ni `category`                    |
+| `participation`            | `free` entrada libre (predeterminado), `registration` inscripción requerida, `invitation` invitación                                                                                                           |
+| `participationConditions`  | Hasta 10000 caracteres; obligatoria para publicar por invitación                                                                                                                                               |
+| `registrationInstructions` | Hasta 10000 caracteres                                                                                                                                                                                         |
+| `registrationUrl`          | Enlace HTTP/HTTPS opcional o `null`; inscripción requerida exige este enlace o instrucciones al publicar                                                                                                       |
+| `contact`                  | website, instagram, facebook, youtube (HTTP/HTTPS), email y phone (máximo 40 caracteres)                                                                                                                       |
+| `privateFields`            | `{email:boolean,phone:boolean}`. `true` oculta el contacto público; ambos por defecto `false`                                                                                                                  |
 
 La ubicación se guarda como información propia, no como referencia dinámica: cambiar la dirección de la iglesia no modifica el evento. La administración permite copiar explícitamente la dirección de la iglesia como datos propios del evento. Los contactos tampoco se heredan de la iglesia ni de la comunidad: son canales oficiales propios del evento.
 
@@ -57,16 +57,16 @@ No se acepta `location` presencial para modalidad `online`, ni `onlineUrl` para 
 
 Base `/api`. Todos los endpoints de gestión requieren `Authorization: Bearer <token>` y rol autorizado.
 
-| Método y ruta | Uso |
-| --- | --- |
-| `POST /events` | Crear borrador, 201 |
-| `GET /events/manage` | Listado de eventos administrables, 200 |
-| `GET /events/manage/:id` | Ficha administrativa, versión y ETag, 200 |
-| `PATCH /events/:id` | Editar contenido, 200 |
-| `PATCH /events/:id/publication` | Cambiar publicación, 200 |
-| `PATCH /events/:id/status` | Cancelar o volver a programado, 200 |
-| `GET /events` | Listado público, sin sesión |
-| `GET /events/:id` | Ficha pública, sin sesión; 404 si no está disponible |
+| Método y ruta                   | Uso                                                  |
+| ------------------------------- | ---------------------------------------------------- |
+| `POST /events`                  | Crear borrador, 201                                  |
+| `GET /events/manage`            | Listado de eventos administrables, 200               |
+| `GET /events/manage/:id`        | Ficha administrativa, versión y ETag, 200            |
+| `PATCH /events/:id`             | Editar contenido, 200                                |
+| `PATCH /events/:id/publication` | Cambiar publicación, 200                             |
+| `PATCH /events/:id/status`      | Cancelar o volver a programado, 200                  |
+| `GET /events`                   | Listado público, sin sesión                          |
+| `GET /events/:id`               | Ficha pública, sin sesión; 404 si no está disponible |
 
 Fichas y mutaciones devuelven `{data:{...}}`. Gestión incluye `version`, auditoría y banderas de privacidad. La ficha pública usa una lista explícita de campos: contenido del evento, fechas y término efectivo, estado del evento, motivo de cancelación, `displayStatus`, contacto filtrado, `church:{_id,name}` y `organizer:{type:"church"|"community",_id,name}`. Excluye versiones, autores, cuentas de representantes, banderas de privacidad, metadatos internos e insignias heredadas. Todas las respuestas llevan `Cache-Control: no-store`.
 
@@ -90,20 +90,21 @@ POST /api/events
 Authorization: Bearer <token>
 Content-Type: application/json
 ```
+
 ```json
 {
-  "churchId":"<id de iglesia asignada>",
-  "communityId":null,
-  "title":"Jornada de servicio",
-  "description":"Encuentro abierto para colaborar con el barrio.",
-  "category":"community_service",
-  "startsAt":"2026-11-21T10:00",
-  "endsAt":"2026-11-21T13:00",
-  "modality":"in_person",
-  "venue":"Sede comunitaria",
-  "location":{"address":"Dirección de ejemplo","commune":"Santiago"},
-  "audience":["Público general"],
-  "participation":"free"
+  "churchId": "<id de iglesia asignada>",
+  "communityId": null,
+  "title": "Jornada de servicio",
+  "description": "Encuentro abierto para colaborar con el barrio.",
+  "category": "community_service",
+  "startsAt": "2026-11-21T10:00",
+  "endsAt": "2026-11-21T13:00",
+  "modality": "in_person",
+  "venue": "Sede comunitaria",
+  "location": { "address": "Dirección de ejemplo", "commune": "Santiago" },
+  "audience": ["Público general"],
+  "participation": "free"
 }
 ```
 
@@ -121,8 +122,9 @@ Publicación:
 PATCH /api/events/<id>/publication
 If-Match: "1"
 ```
+
 ```json
-{"publicationStatus":"published"}
+{ "publicationStatus": "published" }
 ```
 
 Los otros valores son `draft` y `archived`. Cancelación es una acción separada:
@@ -131,8 +133,9 @@ Los otros valores son `draft` y `archived`. Cancelación es una acción separada
 PATCH /api/events/<id>/status
 If-Match: "2"
 ```
+
 ```json
-{"eventStatus":"cancelled","cancellationReason":"Suspendido por condiciones meteorológicas."}
+{ "eventStatus": "cancelled", "cancellationReason": "Suspendido por condiciones meteorológicas." }
 ```
 
 Motivo público obligatorio de 5–1000 caracteres. Para volver a programado, envía `{"eventStatus":"scheduled"}` con la versión actual; se limpia el motivo. Esta acción no cambia fechas ni publicación. Reprogramar fechas requiere PATCH de contenido. No hay eliminación física. La cancelación y la vuelta a programado generan avisos internos para participantes, según el contrato de participación.
@@ -151,7 +154,6 @@ node --test --test-concurrency=1 test/*.test.js
 `events.test.js` utiliza MongoDB temporal y usuarios ficticios, sin cargar `.env` ni usar Atlas. Cubre calendario real, verano/invierno fijo, cambio de año, cierre sin término, roles y asignaciones, iglesia/comunidad ajenas, publicación inicial, validación de modalidad y participación, conservación de campos, conflictos simultáneos entre operaciones, cancelación visible, privacidad, ocultación dinámica y filtros con límites locales.
 
 Para probar manualmente, utiliza una base desechable: crea dos iglesias con representantes distintos; crea un evento con el representante A; comprueba que B no puede consultarlo en gestión; publica primero iglesia y comunidad organizadora si corresponde; completa y publica el evento; consulta sin sesión; cancélalo y verifica el aviso público; archívalo y comprueba 404. Ninguna prueba necesita enviar correos ni crear avisos de primera visita.
-
 
 ## Administración web
 
@@ -173,7 +175,6 @@ El recortador compartido permite zoom y desplazamiento antes de subir. El formul
 
 Desde `Frontend`: `npm.cmd run test:events-admin`. Arranca API, Vite y MongoDB temporales y simula Cloudinary. Cubre ambos roles, aislamiento de iglesias, preparación incompleta, organizador vinculado, privacidad de vista previa, portada y recorte, publicación, copia independiente de ubicación, edición, conservación ante errores, conflicto, confirmación de salida, cancelación pública, archivo, búsqueda y vista móvil. No usa cuentas ni servicios de producción. Regresión de navegación compartida: `npm.cmd run test:linked`.
 
-
 ## Interfaz pública y alcance de RF-05
 
 - `/#/eventos`: accesible sin sesión y con cualquier rol. Búsqueda parcial por nombre y comuna visibles inicialmente; periodo (próximos/pasados/todos), fecha desde/hasta, categoría y público en “Más filtros”. Próximos primero (incluye los que ya comenzaron y no terminaron). Comuna y público usan coincidencia exacta sin distinguir mayúsculas, conforme al contrato de API. Cada filtro aplicado se puede retirar individualmente y los cambios sin aplicar se señalan.
@@ -190,16 +191,15 @@ Desde `Frontend`: `npm.cmd run test:events-admin`. Arranca API, Vite y MongoDB t
 
 Verificación aislada desde `Frontend`: `npm.cmd run test:public-events`, `npm.cmd run test:public-communities`, `npm.cmd run test:events-admin` y `npm.cmd run test:linked`. Desde `Backend`: `node --test --test-concurrency=1 test/*.test.js`. Se usan MongoDB temporal, usuarios ficticios y proveedores multimedia simulados; no Atlas ni datos de producción.
 
-
 ## Participación personal y notificaciones internas
 
 Colección independiente `eventparticipations`, sin registros en `visits`. Índice único compuesto `(event,user)`; estado compatible `interested`, `going`, `both` o `withdrawn`, con interés y asistencia independientes. PUT atómico y repetible: ante peticiones simultáneas permanece una sola fila y cada cambio conserva la otra opción. Activar interés o intención conserva el inicio de la suscripción; retirar conserva la fila, excluye conteos y avisos. Reactivar inicia una nueva suscripción y no recupera avisos anteriores. No se recogen datos personales adicionales.
 
-| Método y ruta | Contrato |
-| --- | --- |
-| `GET /api/events/:id/participation` | Sesión; `{data:{status:null|interested|going|both,interested:boolean,going:boolean,canParticipate:boolean}}`; 404 si evento no público |
-| `PUT /api/events/:id/participation` | Sesión; cuerpo estricto `{status:interested|going|withdrawn,enabled?:boolean}` (por defecto true; false desactiva solo esa opción; withdrawn retira ambas); usuario tomado del token, no del cliente |
-| `GET /api/events/mine?view=upcoming|history&page=1&limit=20` | Solo registros del usuario; paginación máximo 50. `{data:[{eventId,status,pending,event}],pagination}` |
+| Método y ruta                              | Contrato                                                                                            |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| `GET /api/events/:id/participation`        | Sesión; `{data:{status:null                                                                         | interested                                                                                             | going                                                                                                                                              | both,interested:boolean,going:boolean,canParticipate:boolean}}`; 404 si evento no público |
+| `PUT /api/events/:id/participation`        | Sesión; cuerpo estricto `{status:interested                                                         | going                                                                                                  | withdrawn,enabled?:boolean}` (por defecto true; false desactiva solo esa opción; withdrawn retira ambas); usuario tomado del token, no del cliente |
+| `GET /api/events/mine?view=upcoming        | history&page=1&limit=20`                                                                            | Solo registros del usuario; paginación máximo 50. `{data:[{eventId,status,pending,event}],pagination}` |
 | `GET /api/events/:id/participation-counts` | Admin o representante actualmente asignado; `{data:{interested,going}}`, sin identidades ni correos |
 
 Crear/cambiar opción exige evento visible, no cancelado e inicio estrictamente futuro; se valida también después de escribir. 401 sin sesión, 400 estado/cuerpo inválido, 409 no disponible para participar. Retirar se permite incluso si ya comenzó o dejó de ser público. El público nunca recibe listas ni conteos de asistentes; sí puede consultar el total agregado de Me interesa mediante `/api/events/:id/interest-count`. Los conteos administrativos expresan intención, no inscripciones ni asistencia real.
@@ -216,12 +216,12 @@ Interfaz: botones “Me interesa” y “Voy a asistir” en ficha pública; ini
 
 Pruebas nuevas: `Backend/test/event-participation.test.js` (concurrencia, aislamiento, privacidad, cambios, deduplicación, lecturas, archivo e historial) y `Frontend/test/event-participation.cjs` (`npm run test:event-participation`: sesión con regreso, opciones, retiro, vista personal, lectura desde campana e historial móvil). Regresión: suite completa backend y `npm run test:visits`, además de comunidades y eventos.
 
-
 ## Colaboración institucional (RF-05)
 
 Implementada: invitación abierta informativa, invitaciones a iglesias publicadas, aceptación/rechazo por representantes asignados, intervención auditada de admin, retiradas y reenvío; notificaciones compartidas y presencia en la iglesia colaboradora. Se conserva un evento y propietario únicos, sin transferir permisos. `openCollaboration` es editable; `collaborations` es interno y solo el DTO `collaborators` con iglesias aceptadas/públicas se expone públicamente. `associatedChurchId` busca eventos propios y colaboraciones visibles.
 
 Contrato completo, transiciones, limitaciones, pruebas y estado actualizado de RF-05: [event-collaboration.md](event-collaboration.md). La colaboración institucional ya no está pendiente; siguen fuera de alcance roles de ministerio, correos, entradas, pagos y edición compartida.
+
 # Visibilidad reciente en el directorio
 
 La página Eventos solicita `view=all` por defecto: muestra primero próximos eventos y después los finalizados recientemente, con etiqueta «Evento Finalizado». Las consultas públicas `view=all` y `view=past` excluyen eventos cuyo `effectiveEndsAt` es anterior a las últimas 72 horas; se filtra antes de paginar y contar. `upcoming` conserva únicamente eventos que no han terminado. En ausencia de término explícito sigue aplicándose el cierre del día local fijo UTC−3.
@@ -233,16 +233,17 @@ Esta ventana no borra eventos ni cambia su publicación. Administración conserv
 El directorio usa recomendaciones por pertenencia, seguimiento y popularidad; los botones de participación se muestran en la cabecera. Para inscripción requerida, `going` devuelve 409 `REGISTRATION_REQUIRED`; interés y retirada siguen disponibles. Contrato, privacidad de visualizaciones y pruebas: [event-recommendations.md](event-recommendations.md).
 
 ### Interés independiente de asistencia
+
 Los registros anteriores conservan su significado sin migración destructiva. `both` cuenta una vez en cada total; el ranking suma ese interés una sola vez. GET/PUT y Mis eventos incluyen booleanos `interested` y `going`. Me interesa expresa afinidad, no asistencia ni inscripción. Se conservan avisos de cambios para cualquiera de las opciones activas, sin duplicarlos por activar ambas. La ficha permite desactivar cada botón al pulsarlo de nuevo; la eliminación conjunta queda en Mis eventos.
 
-
 ### Fechas separadas y festividades
+
 La categoría `festivities` se muestra como «Festividades». La edición separa fecha y hora de inicio y término; por defecto el término usa el día de inicio, con «Termina otro día» para indicar una fecha distinta. Si se indica una fecha se exige su hora; no se inventa medianoche. La API conserva startsAt/endsAt y la zona fija UTC-3 del piloto, con término posterior al inicio. No cambia la política de finalización sin término explícito.
 
 Los recursos de iglesias, comunidades y eventos añaden marcos classic (4:3), cinema (21:9), banner (3:1), poster (2:3) y story (9:16), además de los existentes. La foto de perfil sigue circular y no recibe nuevas opciones. No se ejecutaron pruebas, compilación ni envíos en esta entrega.
 
-
 ### Carga del editor — 16 de noviembre de 2026
+
 El listado de eventos y las referencias (iglesia y comunidades organizadoras) se cargan por separado. Filtrar, paginar o guardar un evento recarga solo el listado. Las referencias se consultan al entrar/cambiar iglesia y mediante «Actualizar iglesia y organizadores», que conserva el borrador. Cada carga utiliza AbortController para cancelar peticiones obsoletas y evitar que una respuesta anterior reemplace el estado actual. Las comunidades continúan paginadas para no truncar organizadores. La API conserva la validación autoritativa de permisos y publicación aunque los datos de referencia del cliente hayan cambiado.
 
 La limpieza también corrige la navegación del checklist de ficha: elimina la variable inexistente en jumpSection, sale de vista previa y añade destinos para mapa, tipos/horarios y multimedia. No se ejecutaron pruebas ni compilación en esta entrega, ni se accedió a producción.

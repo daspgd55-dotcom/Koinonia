@@ -32,17 +32,17 @@ Los primeros intentos de MongoDB dentro del sandbox fallaron por restricciones d
 
 ## Cobertura
 
-| Área | Comprobaciones realizadas |
-| --- | --- |
-| Acceso privado | GET sin consumo/respuesta, token manipulado, propósito incorrecto, destino inyectado, reutilización, vencimiento, revocación, renovación de enlace y sesión, cuotas y concurrencia al iniciar |
-| Respuesta | Iglesia/contacto incorrectos, rechazo y no contacto; coordinador externo al equipo; correo inicial compartido con representante; duplicados; consentimiento y bloqueo sin textos legales |
-| Revisión | Permiso admin, versiones concurrentes, doble aprobación idempotente, cambios de payload, destino cambiado, requisito de administrador y límite de equipo |
-| Aceptación | Cuenta habitual nueva y existente, correo destinatario, verificación y MFA, vencimiento/rechazo/revocación, aceptación concurrente, subroles y conservación del equipo anterior |
-| Church | Conservación de publicación, actividad, verificación y relaciones existentes; no creación de iglesia; registros anteriores conservados |
-| Correo | Preparación/vista previa/simulación, digest y cuotas, idempotencia, token cifrado, reintentos y límite de fallos, cancelación por token revocado/no contacto, bloqueo cuando deshabilitado |
-| Entrega | Aceptación del proveedor separada de entrega; webhook firmado simulado; apertura ignorada; rebote permanente y exclusiones |
-| Recordatorios | Plazo mínimo, máximo de dos, parada ante respuesta y no contacto incluso mediante ficha fusionada; exclusión de datos de prueba |
-| Interfaz | Retroceso y error 503 sin perder respuestas; casillas legibles; teclado Enter/Espacio; foco; movimiento reducido; ausencia de desbordamiento; borrador administrativo conservado ante conflicto; selección y simulación sin encolado; registro, aceptación y reingreso a iglesia correcta |
+| Área           | Comprobaciones realizadas                                                                                                                                                                                                                                                                 |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Acceso privado | GET sin consumo/respuesta, token manipulado, propósito incorrecto, destino inyectado, reutilización, vencimiento, revocación, renovación de enlace y sesión, cuotas y concurrencia al iniciar                                                                                             |
+| Respuesta      | Iglesia/contacto incorrectos, rechazo y no contacto; coordinador externo al equipo; correo inicial compartido con representante; duplicados; consentimiento y bloqueo sin textos legales                                                                                                  |
+| Revisión       | Permiso admin, versiones concurrentes, doble aprobación idempotente, cambios de payload, destino cambiado, requisito de administrador y límite de equipo                                                                                                                                  |
+| Aceptación     | Cuenta habitual nueva y existente, correo destinatario, verificación y MFA, vencimiento/rechazo/revocación, aceptación concurrente, subroles y conservación del equipo anterior                                                                                                           |
+| Church         | Conservación de publicación, actividad, verificación y relaciones existentes; no creación de iglesia; registros anteriores conservados                                                                                                                                                    |
+| Correo         | Preparación/vista previa/simulación, digest y cuotas, idempotencia, token cifrado, reintentos y límite de fallos, cancelación por token revocado/no contacto, bloqueo cuando deshabilitado                                                                                                |
+| Entrega        | Aceptación del proveedor separada de entrega; webhook firmado simulado; apertura ignorada; rebote permanente y exclusiones                                                                                                                                                                |
+| Recordatorios  | Plazo mínimo, máximo de dos, parada ante respuesta y no contacto incluso mediante ficha fusionada; exclusión de datos de prueba                                                                                                                                                           |
+| Interfaz       | Retroceso y error 503 sin perder respuestas; casillas legibles; teclado Enter/Espacio; foco; movimiento reducido; ausencia de desbordamiento; borrador administrativo conservado ante conflicto; selección y simulación sin encolado; registro, aceptación y reingreso a iglesia correcta |
 
 La cobertura de teclado incluye acciones concretas del recorrido, no una auditoría completa con lector de pantalla. No se certifican otros navegadores, dispositivos físicos, entregabilidad de Resend, configuración de Render ni comportamiento bajo carga sostenida. La suite de MFA existente ejercita TOTP; el caso dirigido comprueba también el bloqueo del middleware y la sesión con segundo factor.
 
@@ -61,4 +61,5 @@ También se ejecutó `git diff --check` desde la raíz: salida vacía, código 0
 `outputs/invitaciones-verificacion/ui-results.json` contiene los seis recorridos. Las capturas en esa carpeta muestran formulario, revisión móvil, administración, simulación, aceptación y bloqueo legal. `vista-previa-sintetica.json` contiene el correo inicial renderizado, exclusiones y capacidades; no contiene token utilizable ni destinatario real. Las capturas son evidencia de pruebas con textos ficticios, no textos legales para publicar.
 
 ## Corrección posterior del recorrido público
+
 Por aclaración del usuario, se restauró el apartado público de inscripción. Las invitaciones dirigidas quedan sin enlace en el inicio. Se actualizó la expectativa correspondiente del recorrido de navegador; no se volvió a ejecutar la suite en esta corrección. Los resultados anteriores describen la versión verificada antes de esta aclaración.

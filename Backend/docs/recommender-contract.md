@@ -11,20 +11,30 @@ La API Node filtra comunidades activas/publicadas, restricciones explícitas y d
   "version": "1",
   "query": "Actividades para jóvenes",
   "preferences": { "activities": ["Jóvenes"], "radiusKm": 5 },
-  "candidates": [{
-    "churchId": "000000000000000000000101",
-    "score": 0.72,
-    "components": { "doctrine": 1, "distance": 0.5, "activities": 0.8, "availability": 0.1, "quality": 0.5 },
-    "identification": { "name": "Comunidad de ejemplo" },
-    "doctrine": { "officialStatement": "Texto institucional" },
-    "community": { "activities": ["Jóvenes"] },
-    "sources": [{
-      "id": "000000000000000000000201",
-      "title": "Programa institucional",
-      "url": "https://example.org/programa",
-      "text": "Texto aprobado para recuperación."
-    }]
-  }]
+  "candidates": [
+    {
+      "churchId": "000000000000000000000101",
+      "score": 0.72,
+      "components": {
+        "doctrine": 1,
+        "distance": 0.5,
+        "activities": 0.8,
+        "availability": 0.1,
+        "quality": 0.5
+      },
+      "identification": { "name": "Comunidad de ejemplo" },
+      "doctrine": { "officialStatement": "Texto institucional" },
+      "community": { "activities": ["Jóvenes"] },
+      "sources": [
+        {
+          "id": "000000000000000000000201",
+          "title": "Programa institucional",
+          "url": "https://example.org/programa",
+          "text": "Texto aprobado para recuperación."
+        }
+      ]
+    }
+  ]
 }
 ```
 
@@ -35,11 +45,13 @@ No se envían correo, contraseña, ID de usuario, roles, representantes ni motiv
 ```json
 {
   "engine": "rag",
-  "results": [{
-    "churchId": "000000000000000000000101",
-    "explanation": "La fuente institucional declara actividades para jóvenes.",
-    "sourceIds": ["000000000000000000000201"]
-  }]
+  "results": [
+    {
+      "churchId": "000000000000000000000101",
+      "explanation": "La fuente institucional declara actividades para jóvenes.",
+      "sourceIds": ["000000000000000000000201"]
+    }
+  ]
 }
 ```
 
@@ -69,8 +81,8 @@ La API pública acepta `criterionModes` y reutiliza preferencias guardadas, seg�
 
 `GET /api/recommendations/capabilities`, público, devuelve `{traditional:true,semantic:false,semanticStatus:"not_implemented"}`. La pestaña semántica del frontend es una interfaz preparada y explícitamente pendiente de integración. No interpreta ni transmite consultas al LLM.
 
-
 ## Ficha de ejemplo no listada y completitud (12-11-2026)
-Senderos de Gracia se excluye del descubrimiento por el ID determinístico del script create-showcase-church.js y por su batch showcase-senderos-2026-11-05. No se usa una comparación por nombre ni se excluyen todas las fichas sintéticas. La búsqueda (incluida geográfica), recomendaciones, selección pública de inscripción e iglesias del inicio aplican la exclusión antes de paginar. Administración y GET directo de la iglesia conservan el criterio de publicación existente. Es una URL pública no listada, no un enlace privado o exclusivo del correo; puede compartirse. No requiere migración ni escrituras en la base.
+
+Senderos de Gracia participa en el descubrimiento con los mismos criterios de publicación que las demás iglesias.
 
 Con criterios activos, ranking = 0.92 afinidad + 0.05 calidad existente + 0.03 completitud pública. Antes era 0.95 afinidad + 0.05 calidad. Dado que calidad incluye 60% completitud, el aporte máximo de completitud pasa de 3 a 6 puntos porcentuales. Sin criterios activos se conserva la calidad existente. No cambia filtros indispensables ni premia revelar campos privados. Sin pruebas, compilación ni despliegue en esta modificación.

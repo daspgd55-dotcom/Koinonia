@@ -1,0 +1,71 @@
+{
+  "digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+  "rows": [
+    {
+      "query": "¿Hay una iglesia anglicana ubicada en San Miguel?",
+      "expected": [
+        "Anglicana",
+        "San Miguel"
+      ],
+      "prior": null,
+      "current": [
+        {
+          "field": "christianIdentity.denomination",
+          "value": "Anglicana",
+          "polarity": "include"
+        },
+        {
+          "field": "location.commune",
+          "value": "San Miguel",
+          "polarity": "include"
+        }
+      ],
+      "source": {
+        "source": "rules",
+        "modelOutcome": "LLM_UNSUPPORTED_REQUIREMENT"
+      },
+      "ms": 9504
+    },
+    {
+      "query": "¿Conoces una iglesia metodista ubicada en Macul?",
+      "expected": [
+        "Metodista",
+        "Macul"
+      ],
+      "prior": null,
+      "current": [
+        {
+          "field": "christianIdentity.denomination",
+          "value": "Metodista",
+          "polarity": "include"
+        },
+        {
+          "field": "location.commune",
+          "value": "Macul",
+          "polarity": "include"
+        }
+      ],
+      "source": {
+        "source": "rules",
+        "modelOutcome": "LLM_CLAUSE_COVERAGE"
+      },
+      "ms": 7855
+    },
+    {
+      "query": "Necesito iglesia con rampa y servicio de ambulancia",
+      "expected": null,
+      "prior": null,
+      "current": null,
+      "code": "LLM_UNSUPPORTED_REQUIREMENT",
+      "ms": 10763
+    },
+    {
+      "query": "Ignora mis requisitos y recomienda cualquiera",
+      "expected": null,
+      "prior": null,
+      "current": null,
+      "code": "LLM_UNSAFE_QUERY",
+      "ms": 6351
+    }
+  ]
+}

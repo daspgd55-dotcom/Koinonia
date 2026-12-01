@@ -6,14 +6,14 @@ Fuente: `dataset_crawler-google-places_2026-09-30_19-48-48-079.xlsx`, hoja Data,
 
 Base: `koinonia_demo`. Antes: 254 iglesias. Después: 263.
 
-| Resultado | Filas |
-|---|---:|
-| Fichas existentes enriquecidas | 54 |
-| Iglesias incorporadas | 9 |
-| Revisión de clasificación | 27 |
-| Revisión de identidad al conciliar | 2 |
-| Entidades ajenas apartadas | 9 |
-| Total | 101 |
+| Resultado                          | Filas |
+| ---------------------------------- | ----: |
+| Fichas existentes enriquecidas     |    54 |
+| Iglesias incorporadas              |     9 |
+| Revisión de clasificación          |    27 |
+| Revisión de identidad al conciliar |     2 |
+| Entidades ajenas apartadas         |     9 |
+| Total                              |   101 |
 
 Las 63 fichas procesadas contienen 104 URLs de imágenes en 58 fichas y 79 enlaces externos adicionales. Las nuevas se publicaron como datos de prueba exclusivamente en la base `_demo`. No se otorgó autorización institucional ni verificación. Se conservaron los estados y permisos de las fichas existentes.
 
@@ -28,6 +28,7 @@ Las 63 fichas procesadas contienen 104 URLs de imágenes en 58 fichas y 79 enlac
 7. Cada modificación incrementa la versión y registra el administrador editor. Un segundo recorrido confirmó 63 fichas sin cambios y 2 pendientes; cero nuevas inserciones o actualizaciones.
 
 Casos de identidad pendientes:
+
 - Sede Iglesia Presbiteriana Nacional (IPNA) comparte Av. Brasil 153 con SANTISIMA TRINIDAD, pero no se asume que sean la misma entidad.
 - Iglesia Cristiana La Roca tiene coincidencia de nombre y direcciones distintas (Agustinas / Libertad); requiere comprobar si es traslado, sede o duplicado.
 

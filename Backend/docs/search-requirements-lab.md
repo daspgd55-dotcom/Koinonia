@@ -40,13 +40,13 @@ Campos admitidos: actividades, ministerios, grupos destinatarios, característic
 
 `evaluateChurch(church, request)` aplica elegibilidad y serialización pública existentes. Devuelve requisitos con evidencia del campo, valor, fecha y versión cuando está disponible:
 
-| Estado | Significado |
-| --- | --- |
-| `satisfied` | Todos los requisitos tienen evidencia explícita compatible. |
-| `not_satisfied` | Hay al menos un requisito contradicho por datos explícitos. |
-| `unknown` | Falta evidencia, hay información parcial o no hay criterios. |
-| `needs_clarification` | Queda alguna parte de la consulta sin resolver. |
-| `ineligible` | Ficha inactiva, borrador, fusionada o ejemplo excluido. |
+| Estado                | Significado                                                  |
+| --------------------- | ------------------------------------------------------------ |
+| `satisfied`           | Todos los requisitos tienen evidencia explícita compatible.  |
+| `not_satisfied`       | Hay al menos un requisito contradicho por datos explícitos.  |
+| `unknown`             | Falta evidencia, hay información parcial o no hay criterios. |
+| `needs_clarification` | Queda alguna parte de la consulta sin resolver.              |
+| `ineligible`          | Ficha inactiva, borrador, fusionada o ejemplo excluido.      |
 
 Las listas no se consideran exhaustivas: que falte “Actividades deportivas” no demuestra que no haya deportes. Si la etiqueta existe, cumple la petición positiva y contradice la negativa. En accesibilidad `yes` y `no` son evidencia; `partial`, `unknown` y campos ocultos no prueban cumplimiento completo. La comuna es un valor único: una comuna distinta contradice la solicitada. No se infieren hechos a partir de nombres, textos libres ni puntuaciones vectoriales.
 

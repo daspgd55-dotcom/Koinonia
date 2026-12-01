@@ -1,0 +1,94 @@
+{
+  "cases": [
+    [
+      "Busco iglesia en La Florida; me interesa participar en deportes con otras personas",
+      "La Florida",
+      "deportes",
+      "Actividad deportiva concreta",
+      "Solo convivencia o jóvenes"
+    ],
+    [
+      "Busco iglesia en La Florida; me gustaría conocer los orígenes de la congregación",
+      "La Florida",
+      "historia",
+      "Fundación u otro episodio histórico",
+      "Declaración de misión"
+    ],
+    [
+      "Me interesa colaborar en voluntariado con el barrio",
+      "Ninguno",
+      "voluntariado barrial",
+      "Acción voluntaria dirigida al barrio",
+      "Mención general de solidaridad"
+    ],
+    [
+      "Busco iglesia en Providencia o Macul; me interesa participar en un coro",
+      "Providencia o Macul",
+      "coro",
+      "Coro con participación descrita",
+      "Solo música en reuniones"
+    ],
+    [
+      "Busco iglesia bautista; me interesa participar en retiros",
+      "Bautista",
+      "retiros",
+      "Retiro mencionado explícitamente",
+      "Reunión habitual"
+    ],
+    [
+      "Busco iglesia en Puente Alto; me gustaría ayudar en un comedor comunitario",
+      "Puente Alto",
+      "comedor comunitario",
+      "Servicio de alimentación comunitaria",
+      "Ayuda social genérica"
+    ],
+    [
+      "Busco iglesia con ministerio de Oración; me interesa orar con otros",
+      "Ministerio de Oración",
+      "oración grupal",
+      "Espacio colectivo de oración",
+      "Mención individual de orar"
+    ],
+    [
+      "Me interesa aprender a reparar bicicletas en talleres comunitarios",
+      "Ninguno",
+      "taller de bicicletas",
+      "Taller de reparación de bicicletas",
+      "Actividad deportiva o taller sin tema"
+    ],
+    [
+      "Me gustaría participar en un huerto hidropónico comunitario",
+      "Ninguno",
+      "huerto hidropónico",
+      "Cultivo hidropónico comunitario",
+      "Jardín o actividad vecinal"
+    ],
+    [
+      "Busco iglesia en La Florida; me interesa el evangelismo fuera del templo",
+      "La Florida",
+      "evangelismo fuera del templo",
+      "Acción explícita de evangelización exterior",
+      "Solo mención de amor o alcance"
+    ]
+  ],
+  "model": "local-rag-extractive-v5",
+  "corpus": "f5ea2bad35294dbc82800ed0cf2743d6f541ec91944dcbab98601f51999c96fe",
+  "models": [
+    [
+      "lfm3:1.7b",
+      "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d"
+    ],
+    [
+      "qwen2.5:1.5b",
+      "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b"
+    ],
+    [
+      "embeddinggemma:latest",
+      "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1"
+    ],
+    [
+      "qwen3:4b",
+      "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7"
+    ]
+  ]
+}

@@ -4,13 +4,13 @@
 
 Fuente: `dataset_crawler-google-places_2026-05-18_18-10-12-993.xlsx`, hoja `Data`, 495 filas de datos y 31 columnas. El original no se modifica. La captura es del 18 de mayo de 2026, no una comprobación de vigencia actual.
 
-| Destino | Filas | Significado |
-|---|---:|---|
-| Importables | 251 | Categoría explícita de iglesia/comunidad y nombre compatible según las reglas conservadoras. |
-| Revisión | 231 | 169 nombres ambiguos bajo categoría genérica, 54 categorías no concluyentes y 8 conflictos entre nombre y categoría. |
-| Apartadas | 13 | Categorías ajenas al catálogo, como comercios, plazas o instituciones educativas. |
-| Rechazo técnico | 0 | Ninguna fila de este lote carece de identidad, fecha, localidad o coordenadas estructuralmente válidas. |
-| Duplicado por Place ID | 0 | Hay 495 identificadores externos diferentes. |
+| Destino                | Filas | Significado                                                                                                          |
+| ---------------------- | ----: | -------------------------------------------------------------------------------------------------------------------- |
+| Importables            |   251 | Categoría explícita de iglesia/comunidad y nombre compatible según las reglas conservadoras.                         |
+| Revisión               |   231 | 169 nombres ambiguos bajo categoría genérica, 54 categorías no concluyentes y 8 conflictos entre nombre y categoría. |
+| Apartadas              |    13 | Categorías ajenas al catálogo, como comercios, plazas o instituciones educativas.                                    |
+| Rechazo técnico        |     0 | Ninguna fila de este lote carece de identidad, fecha, localidad o coordenadas estructuralmente válidas.              |
+| Duplicado por Place ID |     0 | Hay 495 identificadores externos diferentes.                                                                         |
 
 Los 231 registros en revisión **no equivalen a 231 iglesias inválidas**. Son casos que la regla automática no puede resolver con suficiente claridad. Se conserva su transformación y fila original en `review.ndjson`, junto con las 13 apartadas. No se excluyen comunidades por sus creencias. La clasificación tampoco certifica que las 251 aceptadas sean instituciones reales/verificadas.
 
@@ -40,18 +40,18 @@ Todas las comunas proceden del texto de Google y están marcadas como no verific
 
 ## Cambios en el modelo Iglesia
 
-| Campo | Uso |
-|---|---|
-| `location.postalCode` / `countryCode` | Código postal textual y país (`CL`). |
-| `externalProfile.provider` / `placeId` | Identidad de la fuente, con índice único compuesto parcial. |
-| `externalProfile.mapsUrl` | Enlace para abrir Maps desde la ficha. |
-| `externalProfile.sourceTitle` / `subtitle` | Nombre y subtítulo originales del proveedor. |
-| `externalProfile.categories` | Categorías externas, sin presentarlas como declaración institucional. |
-| `externalProfile.sourceAddress` / `sourceCity` | Evidencia de la localización aportada por el proveedor. |
-| `externalProfile.capturedAt` | Fecha histórica de captura; se persiste como Date en MongoDB. |
-| `externalProfile.openingHours` | Apertura por día, intervalos y texto original. |
-| `importInfo` | Lote, archivo, fila, versión de contrato, fecha de importación y alertas. Se omite de respuestas públicas. |
-| `metadata.testData` | Identifica fichas publicadas excepcionalmente para pruebas. |
+| Campo                                          | Uso                                                                                                        |
+| ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `location.postalCode` / `countryCode`          | Código postal textual y país (`CL`).                                                                       |
+| `externalProfile.provider` / `placeId`         | Identidad de la fuente, con índice único compuesto parcial.                                                |
+| `externalProfile.mapsUrl`                      | Enlace para abrir Maps desde la ficha.                                                                     |
+| `externalProfile.sourceTitle` / `subtitle`     | Nombre y subtítulo originales del proveedor.                                                               |
+| `externalProfile.categories`                   | Categorías externas, sin presentarlas como declaración institucional.                                      |
+| `externalProfile.sourceAddress` / `sourceCity` | Evidencia de la localización aportada por el proveedor.                                                    |
+| `externalProfile.capturedAt`                   | Fecha histórica de captura; se persiste como Date en MongoDB.                                              |
+| `externalProfile.openingHours`                 | Apertura por día, intervalos y texto original.                                                             |
+| `importInfo`                                   | Lote, archivo, fila, versión de contrato, fecha de importación y alertas. Se omite de respuestas públicas. |
+| `metadata.testData`                            | Identifica fichas publicadas excepcionalmente para pruebas.                                                |
 
 Los datos externos se conservan cuando se edita la ficha institucional. La API normal rechaza intentos de enviar `externalProfile` o `importInfo` desde el formulario público de comunidades: los controla el importador. La información de Maps no crea representantes autorizados ni se convierte automáticamente en fuentes aprobadas para RAG.
 

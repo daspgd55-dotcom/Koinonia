@@ -6,14 +6,14 @@ Panel React: `http://127.0.0.1:5173/#/administracion`. El enlace Administración
 
 ## Permisos
 
-| Acción | Representante | Administrador |
-| --- | --- | --- |
-| Listar y consultar fichas privadas | Solo asignadas, incluidas inactivas | Todas |
-| Editar ficha activa | Solo asignadas | Todas |
-| Crear | No | Sí, inicialmente borrador |
-| Publicar / pasar a borrador | Solo asignadas con primera publicación previa del admin | Sí |
-| Verificar, asignar representantes | No | Sí |
-| Dar de baja y restaurar | No | Sí |
+| Acción                             | Representante                                           | Administrador             |
+| ---------------------------------- | ------------------------------------------------------- | ------------------------- |
+| Listar y consultar fichas privadas | Solo asignadas, incluidas inactivas                     | Todas                     |
+| Editar ficha activa                | Solo asignadas                                          | Todas                     |
+| Crear                              | No                                                      | Sí, inicialmente borrador |
+| Publicar / pasar a borrador        | Solo asignadas con primera publicación previa del admin | Sí                        |
+| Verificar, asignar representantes  | No                                                      | Sí                        |
+| Dar de baja y restaurar            | No                                                      | Sí                        |
 
 La eliminación usa `active=false`, conserva relaciones y datos, y exige confirmación en pantalla. Restaurar vuelve a borrador. Una ficha fusionada no se restaura. No hay borrado físico desde este panel. Un usuario común recibe 403 en los endpoints privados aunque invoque la API directamente.
 

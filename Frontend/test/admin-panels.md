@@ -10,6 +10,7 @@ Se comparten estilos acotados a `.admin-panel` y estados vacíos `PersonalEmpty`
 - Paginadores aparecen solo cuando permiten recorrer páginas (también conservan regreso desde una página posterior vacía).
 
 ## Comprobaciones
+
 `node Frontend/test/admin-panels.cjs`: respuestas API simuladas, cinco paneles, vacíos, errores, registros con títulos largos y sin avatar, anchos 320/390/1440, desplegables con teclado, movimiento reducido, ninguna petición de escritura.
 `npm --prefix Frontend run build` y `npm --prefix Frontend run test:motion`.
 

@@ -1,1 +1,2 @@
-export const openChat=id=>window.dispatchEvent(new CustomEvent('open-chat',{detail:{id}}));
+export const openChat = (id) =>
+  window.dispatchEvent(new CustomEvent('open-chat', { detail: { id } }));

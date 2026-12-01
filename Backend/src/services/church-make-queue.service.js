@@ -1,69 +1,314 @@
-const {randomBytes}=require('node:crypto'),Message=require('../models/church-make-message.model'),Invitation=require('../models/church-outreach-invitation.model'),Access=require('../models/church-outreach-access.model'),Church=require('../models/church.model'),base=require('./church-outreach.service'),mail=require('./church-outreach-mail.service'),queue=require('./mail-queue.service'),{hash}=require('./account-security.service'),{HttpError}=require('../utils/errors');
-async function eligible(row,session,lock=true){
- if(!row||row.trashedAt||row.initialChannel!=='make'||row.lifecycle!=='ready'||row.expiresAt<=new Date()||row.noContact?.requested||!['awaiting_response','needs_clarification'].includes(row.response.state))return false;
- const c=await Church.findById(row.church).session(session).lean();if(!c||c.mergedInto||await mail.suppressed(row.church,row.recipient.email,session))return false;
- const target=await base.inspectTarget(row.church,session),contact=lock?await base.lockContact(row,session):await require('../models/church-outreach-contact.model').findById(row.contactKey).session(session);return base.readiness(row,target,contact).preparationReady;
+const { randomBytes } = require('node:crypto'),
+  Message = require('../models/church-make-message.model'),
+  Invitation = require('../models/church-outreach-invitation.model'),
+  Access = require('../models/church-outreach-access.model'),
+  Church = require('../models/church.model'),
+  base = require('./church-outreach.service'),
+  mail = require('./church-outreach-mail.service'),
+  queue = require('./mail-queue.service'),
+  { hash } = require('./account-security.service'),
+  { HttpError } = require('../utils/errors');
+async function eligible(row, session, lock = true) {
+  if (
+    !row ||
+    row.trashedAt ||
+    row.initialChannel !== 'make' ||
+    row.lifecycle !== 'ready' ||
+    row.expiresAt <= new Date() ||
+    row.noContact?.requested ||
+    !['awaiting_response', 'needs_clarification'].includes(row.response.state)
+  )
+    return false;
+  const c = await Church.findById(row.church).session(session).lean();
+  if (!c || c.mergedInto || (await mail.suppressed(row.church, row.recipient.email, session)))
+    return false;
+  const target = await base.inspectTarget(row.church, session),
+    contact = lock
+      ? await base.lockContact(row, session)
+      : await require('../models/church-outreach-contact.model')
+          .findById(row.contactKey)
+          .session(session);
+  return base.readiness(row, target, contact).preparationReady;
 }
-async function prepare(id,cfg){
- if(!cfg.mailQueue||!cfg.mail?.appUrl||!/^https:\/\//.test(cfg.mail.appUrl))throw new HttpError(409,'QUEUE_CONFIG','Configura el cifrado de cola y el origen HTTPS del frontend');
- const templates=require('./church-outreach-mail-templates');
- return Message.db.transaction(async session=>{
- const m=await Message.findById(id).session(session);if(!m)throw new HttpError(404,'NOT_FOUND','Mensaje no encontrado');
- const row=await Invitation.findById(m.invitation).session(session);
- if(m.trashedAt)throw new HttpError(409,'MESSAGE_TRASHED','Restaura el mensaje desde la papelera antes de prepararlo.');
- if(!await eligible(row,session))throw new HttpError(409,'INVITATION_UNAVAILABLE','No se puede preparar: el ciclo venció, está cerrado, requiere revisión o el contacto está detenido. Abre la invitación para revisar su estado.');
- if(m.state==='prepared'&&(m.expiresAt<=new Date()||!await Access.exists({_id:m.access,revokedAt:null,consumedAt:null,expiresAt:{$gt:new Date()}}).session(session))){m.state='cancelled';m.payload=undefined;m.reason='Mensaje vencido o enlace no disponible';await m.save({session});return m;}
- if(['pending','blocked','cancelled'].includes(m.state)){
-  const others=await Message.find({invitation:row._id,_id:{$ne:m._id}}).session(session);
-  if(others.some(x=>['reserved','uncertain'].includes(x.state)||(x.state==='accepted'&&x.resultAt>=m.createdAt)))throw new HttpError(409,'DELIVERY_REVIEW_REQUIRED','Revisa Gmail: hay un envío reservado, incierto o aceptado después de esta solicitud. No se preparó otro correo.');
-  await Message.updateMany({invitation:row._id,_id:{$ne:m._id},state:{$in:['pending','prepared']}},{$set:{state:'cancelled',reason:'Reemplazado por la renovación solicitada'},$unset:{payload:1}},{session});
-  m.state='pending';m.reason=undefined;
- }
- if(m.state==='prepared'&&m.templateVersion===templates.version)return m;
- if(m.state==='prepared'){m.state='pending';m.payload=undefined;}
- if(m.state!=='pending')throw new HttpError(409,'MESSAGE_NOT_PREPARABLE','Este mensaje ya fue enviado o requiere revisar su entrega en Gmail.');
- const raw=randomBytes(32).toString('hex'),expiresAt=new Date(Math.min(Date.now()+7*86400000,row.expiresAt.getTime()));
- await Access.updateMany({invitation:row._id,revokedAt:null},{$set:{revokedAt:new Date()}},{session});
- const [access]=await Access.create([{invitation:row._id,tokenHash:hash(raw),purpose:'institutional_link',expiresAt}],{session});
- const church=await Church.findById(row.church).session(session),content=templates.render({kind:m.kind==='renewal'?'renewal':'institutional',church,source:row.contactSource.kind,link:cfg.mail.appUrl.replace(/\/$/,'')+'/#/invitacion-iglesia?token='+raw,reminder:false});
- const entry=queue.entry(cfg,row.recipient.email,content.subject,content.text,{expiresAt},content.html);
- m.payload=entry.payload;m.payloadId=entry.id;m.templateVersion=templates.version;m.expiresAt=entry.expiresAt;m.access=access._id;m.state='prepared';await m.save({session});row.lastLinkIssuedAt=new Date();row.version++;await row.save({session});return m;
- });
+async function prepare(id, cfg) {
+  if (!cfg.mailQueue || !cfg.mail?.appUrl || !/^https:\/\//.test(cfg.mail.appUrl))
+    throw new HttpError(
+      409,
+      'QUEUE_CONFIG',
+      'Configura el cifrado de cola y el origen HTTPS del frontend',
+    );
+  const templates = require('./church-outreach-mail-templates');
+  return Message.db.transaction(async (session) => {
+    const m = await Message.findById(id).session(session);
+    if (!m) throw new HttpError(404, 'NOT_FOUND', 'Mensaje no encontrado');
+    const row = await Invitation.findById(m.invitation).session(session);
+    if (m.trashedAt)
+      throw new HttpError(
+        409,
+        'MESSAGE_TRASHED',
+        'Restaura el mensaje desde la papelera antes de prepararlo.',
+      );
+    if (!(await eligible(row, session)))
+      throw new HttpError(
+        409,
+        'INVITATION_UNAVAILABLE',
+        'No se puede preparar: el ciclo venció, está cerrado, requiere revisión o el contacto está detenido. Abre la invitación para revisar su estado.',
+      );
+    if (
+      m.state === 'prepared' &&
+      (m.expiresAt <= new Date() ||
+        !(await Access.exists({
+          _id: m.access,
+          revokedAt: null,
+          consumedAt: null,
+          expiresAt: { $gt: new Date() },
+        }).session(session)))
+    ) {
+      m.state = 'cancelled';
+      m.payload = undefined;
+      m.reason = 'Mensaje vencido o enlace no disponible';
+      await m.save({ session });
+      return m;
+    }
+    if (['pending', 'blocked', 'cancelled'].includes(m.state)) {
+      const others = await Message.find({ invitation: row._id, _id: { $ne: m._id } }).session(
+        session,
+      );
+      if (
+        others.some(
+          (x) =>
+            ['reserved', 'uncertain'].includes(x.state) ||
+            (x.state === 'accepted' && x.resultAt >= m.createdAt),
+        )
+      )
+        throw new HttpError(
+          409,
+          'DELIVERY_REVIEW_REQUIRED',
+          'Revisa Gmail: hay un envío reservado, incierto o aceptado después de esta solicitud. No se preparó otro correo.',
+        );
+      await Message.updateMany(
+        { invitation: row._id, _id: { $ne: m._id }, state: { $in: ['pending', 'prepared'] } },
+        {
+          $set: { state: 'cancelled', reason: 'Reemplazado por la renovación solicitada' },
+          $unset: { payload: 1 },
+        },
+        { session },
+      );
+      m.state = 'pending';
+      m.reason = undefined;
+    }
+    if (m.state === 'prepared' && m.templateVersion === templates.version) return m;
+    if (m.state === 'prepared') {
+      m.state = 'pending';
+      m.payload = undefined;
+    }
+    if (m.state !== 'pending')
+      throw new HttpError(
+        409,
+        'MESSAGE_NOT_PREPARABLE',
+        'Este mensaje ya fue enviado o requiere revisar su entrega en Gmail.',
+      );
+    const raw = randomBytes(32).toString('hex'),
+      expiresAt = new Date(Math.min(Date.now() + 7 * 86400000, row.expiresAt.getTime()));
+    await Access.updateMany(
+      { invitation: row._id, revokedAt: null },
+      { $set: { revokedAt: new Date() } },
+      { session },
+    );
+    const [access] = await Access.create(
+      [{ invitation: row._id, tokenHash: hash(raw), purpose: 'institutional_link', expiresAt }],
+      { session },
+    );
+    const church = await Church.findById(row.church).session(session),
+      content = templates.render({
+        kind: m.kind === 'renewal' ? 'renewal' : 'institutional',
+        church,
+        source: row.contactSource.kind,
+        link: cfg.mail.appUrl.replace(/\/$/, '') + '/#/invitacion-iglesia?token=' + raw,
+        reminder: false,
+      });
+    const entry = queue.entry(
+      cfg,
+      row.recipient.email,
+      content.subject,
+      content.text,
+      { expiresAt },
+      content.html,
+    );
+    m.payload = entry.payload;
+    m.payloadId = entry.id;
+    m.templateVersion = templates.version;
+    m.expiresAt = entry.expiresAt;
+    m.access = access._id;
+    m.state = 'prepared';
+    await m.save({ session });
+    row.lastLinkIssuedAt = new Date();
+    row.version++;
+    await row.save({ session });
+    return m;
+  });
 }
-const unavailable={recorded:false,message:'No se puede renovar este enlace. Contacta a quien te invitó para revisar la invitación.'};
-async function renew(token){
- if(!/^[a-f0-9]{64}$/.test(token))return unavailable;
- return Message.db.transaction(async session=>{
- const access=await Access.findOne({tokenHash:hash(token),purpose:'institutional_link',revokedAt:null}).session(session);if(!access)return unavailable;
- if(access.expiresAt>new Date()&&!access.consumedAt)return {recorded:false,message:'Este enlace todavía está vigente. Pulsa Comenzar para continuar.'};
- const row=await Invitation.findById(access.invitation).session(session);if(!await eligible(row,session))return unavailable;
- const key='renewal:'+access.id,prior=await Message.findOne({key}).session(session);
- if(prior)return {recorded:true,message:prior.reason||'Solicitud Enviada. Espere a que le envíen otra vez el enlace'};
- const existing=await Message.findOne({invitation:row._id,state:{$in:['pending','prepared','reserved','uncertain']},$or:[{state:{$in:['reserved','uncertain']}},{expiresAt:{$gt:new Date()}},{expiresAt:{$exists:false}}]}).session(session);
- const reason=existing?'Solicitud registrada: ya existe un mensaje pendiente o en revisión. El administrador revisará el estado de esta invitación.':undefined;
- await Message.create([{key,invitation:row._id,kind:'renewal',state:existing?'blocked':'pending',reason}],{session});
- return {recorded:true,message:reason||'Solicitud Enviada. Espere a que le envíen otra vez el enlace'};
- });
+const unavailable = {
+  recorded: false,
+  message:
+    'No se puede renovar este enlace. Contacta a quien te invitó para revisar la invitación.',
+};
+async function renew(token) {
+  if (!/^[a-f0-9]{64}$/.test(token)) return unavailable;
+  return Message.db.transaction(async (session) => {
+    const access = await Access.findOne({
+      tokenHash: hash(token),
+      purpose: 'institutional_link',
+      revokedAt: null,
+    }).session(session);
+    if (!access) return unavailable;
+    if (access.expiresAt > new Date() && !access.consumedAt)
+      return {
+        recorded: false,
+        message: 'Este enlace todavía está vigente. Pulsa Comenzar para continuar.',
+      };
+    const row = await Invitation.findById(access.invitation).session(session);
+    if (!(await eligible(row, session))) return unavailable;
+    const key = 'renewal:' + access.id,
+      prior = await Message.findOne({ key }).session(session);
+    if (prior)
+      return {
+        recorded: true,
+        message: prior.reason || 'Solicitud Enviada. Espere a que le envíen otra vez el enlace',
+      };
+    const existing = await Message.findOne({
+      invitation: row._id,
+      state: { $in: ['pending', 'prepared', 'reserved', 'uncertain'] },
+      $or: [
+        { state: { $in: ['reserved', 'uncertain'] } },
+        { expiresAt: { $gt: new Date() } },
+        { expiresAt: { $exists: false } },
+      ],
+    }).session(session);
+    const reason = existing
+      ? 'Solicitud registrada: ya existe un mensaje pendiente o en revisión. El administrador revisará el estado de esta invitación.'
+      : undefined;
+    await Message.create(
+      [
+        {
+          key,
+          invitation: row._id,
+          kind: 'renewal',
+          state: existing ? 'blocked' : 'pending',
+          reason,
+        },
+      ],
+      { session },
+    );
+    return {
+      recorded: true,
+      message: reason || 'Solicitud Enviada. Espere a que le envíen otra vez el enlace',
+    };
+  });
 }
-async function canPrepare(m){
- if(m.trashedAt||!['pending','blocked','cancelled'].includes(m.state))return false;
- const row=await Invitation.findById(m.invitation);if(!await eligible(row,null,false))return false;
- return !await Message.exists({invitation:m.invitation,_id:{$ne:m._id},$or:[{state:{$in:['reserved','uncertain']}},{state:'accepted',resultAt:{$gte:m.createdAt}}]});
+async function canPrepare(m) {
+  if (m.trashedAt || !['pending', 'blocked', 'cancelled'].includes(m.state)) return false;
+  const row = await Invitation.findById(m.invitation);
+  if (!(await eligible(row, null, false))) return false;
+  return !(await Message.exists({
+    invitation: m.invitation,
+    _id: { $ne: m._id },
+    $or: [
+      { state: { $in: ['reserved', 'uncertain'] } },
+      { state: 'accepted', resultAt: { $gte: m.createdAt } },
+    ],
+  }));
 }
-async function canPrepareMany(messages,session=null){
- const candidates=messages.filter(m=>!m.trashedAt&&['pending','blocked','cancelled'].includes(m.state));if(!candidates.length)return new Map();
- const invitationIds=[...new Set(candidates.map(m=>String(m.invitation)))],rows=await Invitation.find({_id:{$in:invitationIds}}).session(session).lean(),rowById=new Map(rows.map(r=>[String(r._id),r]));
- const churchIds=[...new Set(rows.map(r=>String(r.church)))],contactIds=[...new Set(rows.map(r=>r.contactKey))],emailPairs=rows.map(r=>({church:String(r.church),email:r.recipient.email}));
- let churches,contacts,blocked,conflicts;if(session){churches=await Church.find({_id:{$in:churchIds}}).select('identification.name location active metadata mergedInto representatives representativeRoles updatedAt __v').session(session).lean();contacts=await require('../models/church-outreach-contact.model').find({_id:{$in:contactIds}}).select('_id noContact').session(session).lean();blocked=await mail.suppressedMany(emailPairs,session);conflicts=await Message.find({invitation:{$in:invitationIds},$or:[{state:{$in:['reserved','uncertain']}},{state:'accepted'}]}).select('invitation _id state resultAt createdAt').session(session).lean();}else [churches,contacts,blocked,conflicts]=await Promise.all([
-  Church.find({_id:{$in:churchIds}}).select('identification.name location active metadata mergedInto representatives representativeRoles updatedAt __v').lean(),
-  require('../models/church-outreach-contact.model').find({_id:{$in:contactIds}}).select('_id noContact').lean(),mail.suppressedMany(emailPairs),
-  Message.find({invitation:{$in:invitationIds},$or:[{state:{$in:['reserved','uncertain']}},{state:'accepted'}]}).select('invitation _id state resultAt createdAt').lean()
- ]);
- const churchById=new Map(churches.map(c=>[String(c._id),c])),contactById=new Map(contacts.map(c=>[c._id,c])),blockedMap=blocked,conflictByInvitation=new Map();
- for(const x of conflicts){const key=String(x.invitation),arr=conflictByInvitation.get(key)||[];arr.push(x);conflictByInvitation.set(key,arr);}
- const result=new Map(),now=new Date();for(const m of candidates){const row=rowById.get(String(m.invitation)),church=row&&churchById.get(String(row.church)),contact=row&&contactById.get(row.contactKey),other=(conflictByInvitation.get(String(m.invitation))||[]).some(x=>String(x._id)!==String(m._id)&&(x.state==='reserved'||x.state==='uncertain'||x.resultAt>=m.createdAt)),ok=!!row&&row.initialChannel==='make'&&row.lifecycle==='ready'&&row.expiresAt>now&&!row.trashedAt&&!row.noContact?.requested&&['awaiting_response','needs_clarification'].includes(row.response?.state)&&!!church&&!church.mergedInto&&!contact?.noContact&&!blockedMap.get(String(row.church)+'|'+row.recipient.email)&&base.readiness(row,base.targetFromChurch(church),contact).preparationReady&&!other;
-  result.set(String(m._id),ok);
- }
- return result;
+async function canPrepareMany(messages, session = null) {
+  const candidates = messages.filter(
+    (m) => !m.trashedAt && ['pending', 'blocked', 'cancelled'].includes(m.state),
+  );
+  if (!candidates.length) return new Map();
+  const invitationIds = [...new Set(candidates.map((m) => String(m.invitation)))],
+    rows = await Invitation.find({ _id: { $in: invitationIds } })
+      .session(session)
+      .lean(),
+    rowById = new Map(rows.map((r) => [String(r._id), r]));
+  const churchIds = [...new Set(rows.map((r) => String(r.church)))],
+    contactIds = [...new Set(rows.map((r) => r.contactKey))],
+    emailPairs = rows.map((r) => ({ church: String(r.church), email: r.recipient.email }));
+  let churches, contacts, blocked, conflicts;
+  if (session) {
+    churches = await Church.find({ _id: { $in: churchIds } })
+      .select(
+        'identification.name location active metadata mergedInto representatives representativeRoles updatedAt __v',
+      )
+      .session(session)
+      .lean();
+    contacts = await require('../models/church-outreach-contact.model')
+      .find({ _id: { $in: contactIds } })
+      .select('_id noContact')
+      .session(session)
+      .lean();
+    blocked = await mail.suppressedMany(emailPairs, session);
+    conflicts = await Message.find({
+      invitation: { $in: invitationIds },
+      $or: [{ state: { $in: ['reserved', 'uncertain'] } }, { state: 'accepted' }],
+    })
+      .select('invitation _id state resultAt createdAt')
+      .session(session)
+      .lean();
+  } else
+    [churches, contacts, blocked, conflicts] = await Promise.all([
+      Church.find({ _id: { $in: churchIds } })
+        .select(
+          'identification.name location active metadata mergedInto representatives representativeRoles updatedAt __v',
+        )
+        .lean(),
+      require('../models/church-outreach-contact.model')
+        .find({ _id: { $in: contactIds } })
+        .select('_id noContact')
+        .lean(),
+      mail.suppressedMany(emailPairs),
+      Message.find({
+        invitation: { $in: invitationIds },
+        $or: [{ state: { $in: ['reserved', 'uncertain'] } }, { state: 'accepted' }],
+      })
+        .select('invitation _id state resultAt createdAt')
+        .lean(),
+    ]);
+  const churchById = new Map(churches.map((c) => [String(c._id), c])),
+    contactById = new Map(contacts.map((c) => [c._id, c])),
+    blockedMap = blocked,
+    conflictByInvitation = new Map();
+  for (const x of conflicts) {
+    const key = String(x.invitation),
+      arr = conflictByInvitation.get(key) || [];
+    arr.push(x);
+    conflictByInvitation.set(key, arr);
+  }
+  const result = new Map(),
+    now = new Date();
+  for (const m of candidates) {
+    const row = rowById.get(String(m.invitation)),
+      church = row && churchById.get(String(row.church)),
+      contact = row && contactById.get(row.contactKey),
+      other = (conflictByInvitation.get(String(m.invitation)) || []).some(
+        (x) =>
+          String(x._id) !== String(m._id) &&
+          (x.state === 'reserved' || x.state === 'uncertain' || x.resultAt >= m.createdAt),
+      ),
+      ok =
+        !!row &&
+        row.initialChannel === 'make' &&
+        row.lifecycle === 'ready' &&
+        row.expiresAt > now &&
+        !row.trashedAt &&
+        !row.noContact?.requested &&
+        ['awaiting_response', 'needs_clarification'].includes(row.response?.state) &&
+        !!church &&
+        !church.mergedInto &&
+        !contact?.noContact &&
+        !blockedMap.get(String(row.church) + '|' + row.recipient.email) &&
+        base.readiness(row, base.targetFromChurch(church), contact).preparationReady &&
+        !other;
+    result.set(String(m._id), ok);
+  }
+  return result;
 }
-module.exports={prepare,renew,eligible,canPrepare,canPrepareMany};
+module.exports = { prepare, renew, eligible, canPrepare, canPrepareMany };
