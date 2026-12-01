@@ -3804,7 +3804,7 @@ nav .user-avatar {
   line-height: 1.5;
 }
 .search-card-photo,
-.explore .church-art {
+:is(.explore,.church-card-preview) .church-art {
   width: 100%;
   height: auto;
   aspect-ratio: 16/10;
@@ -3813,18 +3813,18 @@ nav .user-avatar {
 .explore .church-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-.explore .church-card-body {
+:is(.explore,.church-card-preview) .church-card-body {
   gap: 10px;
 }
-.explore .church-card h3,
-.explore .church-card p {
+:is(.explore,.church-card-preview) .church-card h3,
+:is(.explore,.church-card-preview) .church-card p {
   margin: 0;
 }
-.explore .church-card p {
-  font-size: 13px;
+:is(.explore,.church-card-preview) .church-card p {
+  font-size: 15px;
   line-height: 1.5;
 }
-.explore .church-card small {
+:is(.explore,.church-card-preview) .church-card small {
   padding-top: 8px;
   margin-bottom: 0;
 }
@@ -3886,13 +3886,13 @@ nav .user-avatar {
     grid-template-columns: 1fr;
     gap: 18px;
   }
-  .explore .church-card-body {
+  :is(.explore,.church-card-preview) .church-card-body {
     padding: 18px;
   }
-  .explore .church-card h3 {
+  :is(.explore,.church-card-preview) .church-card h3 {
     font-size: 22px;
   }
-  .explore .church-card .secondary {
+  :is(.explore,.church-card-preview) .church-card .secondary {
     font-size: 14px;
     min-height: 44px;
   }
@@ -5257,3 +5257,5 @@ textarea:focus-visible {
 @media(max-width:620px){.auth-layout .auth-story:has(.auth-verse){display:block;order:1;padding:0}.auth-story:has(.auth-verse)>:not(.auth-verse){display:none}.auth-story .auth-verse{margin:12px 0 0}}
 
 .community-verse{margin:1rem 0;padding:.3rem 1rem;border-inline-start:3px solid var(--gold);max-width:62ch}.community-verse blockquote{margin:0;font:italic 1rem/1.55 Georgia,serif}.community-verse figcaption{margin-top:.35rem;font-size:.82rem}
+
+.church-card-preview{max-width:30rem;margin:1rem auto}.church-card-description{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.church-card-preview .secondary.full{text-align:center}

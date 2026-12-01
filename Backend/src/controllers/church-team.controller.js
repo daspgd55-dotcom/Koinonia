@@ -6,7 +6,7 @@ const Church = require('../models/church.model'),
   { HttpError } = require('../utils/errors');
 const get = (req, session = null) => svc.managed(req, { permission: 'team', session });
 async function view(c) {
-  const users = await User.find({ _id: { $in: c.representatives } })
+  const users = await User.find({ role:{$ne:'admin'}, _id: { $in: c.representatives } })
     .select('_id name username email role active')
     .lean();
   return {
@@ -27,7 +27,7 @@ exports.lookup = async (req, res) => {
       .parse(v.z.strictObject({ identifier: v.z.string().trim().min(3).max(254) }), req.query)
       .identifier.toLowerCase(),
     u = await User.findOne({
-      active: true,
+      role:{$ne:'admin'}, active: true,
       ...(query.includes('@') ? { email: query } : { username: query.replace(/^@/, '') }),
     })
       .select('_id name username email role')

@@ -14,7 +14,7 @@ import { VisitRequest } from './Visits';
 import { MembershipButton, SessionContext } from './Membership';
 import Experiences from './Experiences';
 import { catalog } from './catalog';
-import React, { useState, useContext, useId, useEffect } from 'react';
+import React, { useState, useContext, useId, useRef, useEffect } from 'react';
 import Photos from './Photos';
 import { sectionOf } from './mediaPlacement';
 const url = (v) => (/^https?:\/\//i.test(v || '') ? v : null);
@@ -36,9 +36,29 @@ const glossary = {
   'Postura escatológica':'Qué enseña la iglesia sobre la esperanza futura, la resurrección y el regreso de Cristo.'
 };
 function TermHelp({term,value}){
-  const id=useId();
+  const id=useId(), trigger=useRef(null), bubble=useRef(null);
+  useEffect(()=>{
+    const panel=bubble.current;
+    function position(){
+      if(!panel.matches(':popover-open'))return;
+      const rect=trigger.current.getBoundingClientRect(), gap=8;
+      const left=Math.max(gap,Math.min(rect.left+rect.width/2-panel.offsetWidth/2,window.innerWidth-panel.offsetWidth-gap));
+      const above=rect.bottom+gap+panel.offsetHeight>window.innerHeight && rect.top>window.innerHeight-rect.bottom;
+      panel.style.left=left+'px';
+      panel.style.top=Math.max(gap,above?rect.top-panel.offsetHeight-gap:rect.bottom+gap)+'px';
+      panel.style.setProperty('--tip',Math.max(8,Math.min(panel.offsetWidth-14,rect.left+rect.width/2-left-5))+'px');
+      panel.dataset.above=String(above);
+    }
+    function toggle(){
+      if(panel.matches(':popover-open')){position();window.addEventListener('resize',position);window.addEventListener('scroll',position,true);}
+      else detach();
+    }
+    function detach(){window.removeEventListener('resize',position);window.removeEventListener('scroll',position,true);}
+    panel.addEventListener('toggle',toggle);
+    return ()=>{panel.removeEventListener('toggle',toggle);detach();};
+  },[]);
   const explanation=explainChurchTerm(value)||glossary[term];
-  return <sup className="term-help"><button type="button" popoverTarget={id} aria-label={'¿Qué significa '+(value||term)+'?'}>?</button><span id={id} popover="auto" className="term-bubble"><strong>{value||term}</strong> · {explanation}</span></sup>;
+  return <sup className="term-help"><button ref={trigger} type="button" popoverTarget={id} aria-label={'¿Qué significa '+(value||term)+'?'}>?</button><span ref={bubble} id={id} popover="auto" className="term-bubble"><strong>{value||term}</strong> · {explanation}</span></sup>;
 }
 const text = (label, value) =>
   value ? (
@@ -368,7 +388,6 @@ export default function ChurchPresentation({ c }) {
           <>
             <h3>Ministerios y participación</h3>
             {tags(community.ministries)}
-<BibleVerse place="ministries" />
           </>
         )}
         {[c.leadership?.mainLeader, ...(c.leadership?.otherLeaders || [])].some((l) => l?.name) && (

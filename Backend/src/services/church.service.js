@@ -215,6 +215,7 @@ function filters(q, concepts = false) {
 
 //funcion para buscar iglesias según parámetros de búsqueda, con paginación y ordenamiento por distancia si se proveen coordenadas
 const cardProjection = {
+  'identification.description': 1,
   'identification.name': 1,
   'location.address': 1,
   'location.commune': 1,
@@ -233,7 +234,9 @@ function cardChurch(c) {
       (m) => m.type === 'image' && /^https?:\/\//i.test(m.url || ''),
     ),
     photo =
+      images.find((m) => m.cardCover) ||
       images.find((m) => m.section === 'recommendation') ||
+      images.find((m) => (m.section || m.category) === 'banner') ||
       images.find((m) => !m.section && ['banner', 'logo'].includes(m.category)) ||
       images.find((m) => !m.section && (!m.category || m.category === 'facilities')),
     meeting = (c.meetings || [])
@@ -241,7 +244,7 @@ function cardChurch(c) {
       .find((t) => t.day && t.startTime);
   return {
     _id: c._id,
-    identification: { name: c.identification?.name },
+    identification: { name: c.identification?.name, description: c.identification?.description?.slice(0,400) },
     location: c.location,
     christianIdentity: { denomination: c.christianIdentity?.denomination },
     community: { activities: (c.community?.activities || []).slice(0, 2) },

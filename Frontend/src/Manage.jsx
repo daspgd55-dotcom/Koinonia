@@ -1,3 +1,4 @@
+import Card from './ChurchSearchCard';
 import { reportRecoverable } from './recoverableError';
 import { statuses, sections } from './churchEditorConfig';
 import { get, set, editable, payload } from './churchEditorData';
@@ -1674,6 +1675,10 @@ export default function Manage({
                               />
                             ))}
                         </div>
+                      </section>
+                      <section className="church-card-preview" aria-label="Vista previa de la tarjeta de búsqueda">
+                        <h3>Así se verá en Buscar iglesias</h3>
+                        <Card church={{...draft,metadata:selected.metadata}} preview />
                       </section>
                       <MediaEditor
                         leadership={draft.leadership}

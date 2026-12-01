@@ -154,6 +154,7 @@ const ChurchSchema = new Schema(
             'gallery',
           ],
         },
+        cardCover: Boolean,
         leaderId: String,
         frame: {
           type: String,

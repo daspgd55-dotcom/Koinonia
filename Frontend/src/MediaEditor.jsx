@@ -157,6 +157,13 @@ export default function MediaEditor({
                 ))}
             </select>
           </label>
+          {!linked && m.type === 'image' && <label className="check-option">
+            <input type="checkbox" checked={!!m.cardCover} onChange={e=>{
+              const checked=e.target.checked;
+              onChange(value.map((item,n)=>n===i?{...item,cardCover:checked}:checked&&item.cardCover?{...item,cardCover:false}:item));
+            }}/>
+            Usar como portada de la tarjeta de iglesia
+          </label>}
           <label>
             Marco
             <select

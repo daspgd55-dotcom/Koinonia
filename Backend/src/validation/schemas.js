@@ -246,6 +246,7 @@ const church = z.strictObject({
             'recommendation',
           ])
           .optional(),
+        cardCover: z.boolean().optional(),
         leaderId: z.string().uuid().optional(),
         frame: z
           .enum([

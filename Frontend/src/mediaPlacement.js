@@ -21,7 +21,9 @@ export const sectionOf = (m, linked = false) =>
 export const cardPhoto = (media = [], includeIdentity = false) => {
   const images = media.filter((m) => m.type === 'image' && /^https?:\/\//i.test(m.url || ''));
   return (
+    images.find((m) => m.cardCover) ||
     images.find((m) => m.section === 'recommendation') ||
+    images.find((m) => sectionOf(m) === 'banner') ||
     (includeIdentity &&
       (images.find((m) => sectionOf(m) === 'banner') ||
         images.find((m) => sectionOf(m) === 'logo'))) ||

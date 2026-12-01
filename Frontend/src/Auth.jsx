@@ -1,3 +1,4 @@
+import BibleVerse from './BibleVerse';
 import React, { useState } from 'react';
 import { api } from './api';
 import Loading from './Loading';
@@ -89,10 +90,7 @@ export default function Auth({
           Explora iglesias por ubicación, actividades y creencias para encontrar una comunidad que
           se ajuste a lo que buscas.
         </p>
-        {!register && <figure className="auth-verse">
-          <blockquote>«No dejemos de congregarnos, como acostumbran hacer algunos, sino animémonos unos a otros, y con mayor razón ahora que vemos que aquel día se acerca».</blockquote>
-          <figcaption><a href="https://www.biblegateway.com/passage/?search=Hebreos%2010%3A25&amp;version=NVI" target="_blank" rel="noopener noreferrer">Hebreos 10:25 (NVI)</a></figcaption>
-        </figure>}
+        <BibleVerse place="home" className="auth-verse" />
         <Landscape />
       </section>
       <section className="auth-card">
