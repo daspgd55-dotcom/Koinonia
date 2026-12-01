@@ -53,7 +53,7 @@ export const catalog = {
   doctrinalTags: [
     'Diezmo',
     'Dones espirituales',
-    'Separación de Iglesia y Estado',
+    'El Día de reposo',
     'Santa Trinidad',
     'Sola Scriptura',
     'Autoridad de las Escrituras',
@@ -176,7 +176,7 @@ export const catalog = {
       'Reunión de jóvenes',
       'Reunión de oración',
       'Escuela dominical',
-      'Grupo pequeño / célula',
+      'Grupo pequeño / Célula',
     ],
     modalities: ['Presencial', 'Online', 'Híbrida'],
     memberRanges: [

@@ -396,9 +396,9 @@ function build(row, index) {
                 'Reunión de jóvenes',
                 'Estudio bíblico',
                 'Reunión de oración',
-                'Grupo pequeño / célula',
+                'Grupo pequeño / Célula',
               ]
-            : ['Estudio bíblico', 'Reunión de oración', 'Grupo pequeño / célula'],
+            : ['Estudio bíblico', 'Reunión de oración', 'Grupo pequeño / Célula'],
           'extraType' + i,
         ),
         modality: pick(['Presencial', 'Online', 'Híbrida'], 'extraMode' + i),

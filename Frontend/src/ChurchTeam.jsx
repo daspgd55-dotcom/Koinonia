@@ -1,3 +1,4 @@
+import BibleVerse from './BibleVerse';
 import { teamRoleLabels as labels } from './representativeRoles';
 import React, { useState, useEffect } from 'react';
 import { api } from './api';
@@ -69,6 +70,7 @@ export default function ChurchTeam({ church, token, admin, onClose }) {
         Volver a la ficha
       </button>
       <h2>Equipo de administración de {church.identification.name}</h2>
+<BibleVerse place="team" />
       <p>
         Los permisos se aplican solo a esta iglesia. El administrador global designa representantes
         administradores; estos organizan las demás funciones de su equipo.

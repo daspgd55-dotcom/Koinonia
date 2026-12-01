@@ -299,7 +299,7 @@
     "explanation": "La ficha declara «Escuela dominical»."
   },
   {
-    "query": "Una iglesia con células",
+    "query": "Una iglesia con Células",
     "expected": "Grupo pequeño / célula",
     "status": "results",
     "pass": true,

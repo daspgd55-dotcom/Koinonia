@@ -269,7 +269,7 @@
     "explanation": "La ficha declara «Reunión de oración»."
   },
   {
-    "query": "Una iglesia que tenga células",
+    "query": "Una iglesia que tenga Células",
     "expected": "Grupo pequeño / célula",
     "status": "results",
     "pass": true,

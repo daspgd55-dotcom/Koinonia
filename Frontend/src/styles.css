@@ -5250,3 +5250,10 @@ textarea:focus-visible {
 .visit-map{display:flex;flex-direction:column;min-width:0}
 .visit-map-canvas{min-height:240px;flex:1;border-radius:10px;isolation:isolate}
 @media(max-width:640px){.church-visit-section .visit-info-grid{grid-template-columns:minmax(0,1fr)}}
+
+.auth-verse{max-width:40ch;margin:20px 0;padding-left:15px;border-left:3px solid var(--gold)}.auth-verse blockquote{margin:0;font:italic 1rem/1.55 Georgia,serif}.auth-verse figcaption{margin-top:6px;font-size:.8rem}
+.auth-card label.auth-remember{display:flex;align-items:center;gap:10px;min-height:40px;margin:10px 0;cursor:pointer;line-height:1.4}.auth-card .auth-remember input{flex:0 0 18px;width:18px;height:18px;min-height:0;margin:0;padding:0;accent-color:var(--teal)}
+
+@media(max-width:620px){.auth-layout .auth-story:has(.auth-verse){display:block;order:1;padding:0}.auth-story:has(.auth-verse)>:not(.auth-verse){display:none}.auth-story .auth-verse{margin:12px 0 0}}
+
+.community-verse{margin:1rem 0;padding:.3rem 1rem;border-inline-start:3px solid var(--gold);max-width:62ch}.community-verse blockquote{margin:0;font:italic 1rem/1.55 Georgia,serif}.community-verse figcaption{margin-top:.35rem;font-size:.82rem}

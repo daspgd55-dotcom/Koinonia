@@ -22,10 +22,10 @@
   ],
   ["Quisiera una iglesia que enseñe misiones", "include", null, "Misiones"],
   [
-    "Necesito iglesia con separación de Iglesia y Estado",
+    "Necesito iglesia con El Día de reposo",
     "include",
     null,
-    "Separación de Iglesia y Estado"
+    "El Día de reposo"
   ],
   ["Busco iglesia sin Eucaristía en Providencia", "exclude", "Providencia", "Eucaristía"],
   ["Una iglesia que no profese Sola Scriptura", "exclude", null, "Sola Scriptura"],

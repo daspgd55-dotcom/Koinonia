@@ -1,3 +1,4 @@
+import BibleVerse from './BibleVerse';
 import PersonalEmpty from './PersonalEmpty';
 import './AdminPanels.css';
 import Loading from './Loading';
@@ -218,6 +219,7 @@ export default function Experiences({ id, inline = false, onAvailability }) {
               <>
                 {belongs && (
                   <section className="experience-form">
+<BibleVerse place="testimony" />
                     <h3>Comparte tu experiencia</h3>
                     <>
                       <p>

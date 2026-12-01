@@ -10,7 +10,7 @@ Se fijaron 18 consultas en el archivo doctrine-diagnostic.json de fixtures antes
 |---|---:|
 | Diezmo | 0 |
 | Dones espirituales | 0 |
-| Separación de Iglesia y Estado | 0 |
+| El Día de reposo | 0 |
 | Santa Trinidad | 0 |
 | Sola Scriptura | 0 |
 | Autoridad de las Escrituras | 7 |
@@ -40,7 +40,7 @@ La línea base reproduce los avisos doctrinales de revisión existentes antes de
 | Busco iglesia en Lo Prado con Diezmo | vacío sin diagnóstico | unconfirmed |
 | Una iglesia en Lo Espejo que practique bautismo infantil | vacío sin diagnóstico | location |
 | Quisiera una iglesia que enseñe misiones | 5 resultados | 5 resultados |
-| Necesito iglesia con separación de Iglesia y Estado | vacío sin diagnóstico | unconfirmed |
+| Necesito iglesia con El Día de reposo | vacío sin diagnóstico | unconfirmed |
 | Busco iglesia sin Eucaristía en Providencia | vacío sin diagnóstico | unverifiable |
 | Una iglesia que no profese Sola Scriptura | vacío sin diagnóstico | unverifiable |
 | Necesito iglesia en Maipú sin culto contemporáneo | vacío sin diagnóstico | unverifiable |

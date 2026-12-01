@@ -1,3 +1,4 @@
+import BibleVerse from './BibleVerse';
 import PersonalEmpty from './PersonalEmpty';
 import Loading from './Loading';
 import { openChat } from './chatActions';
@@ -259,7 +260,7 @@ export default function Friends({ route }) {
           ))
         ) : (
           data && (
-            <PersonalEmpty
+            <><PersonalEmpty
               title={
                 {
                   friends: 'Aún no tienes amigos en Koinonía',
@@ -282,7 +283,7 @@ export default function Friends({ route }) {
                   : view === 'history'
                     ? 'Aquí podrás consultar tus vínculos anteriores.'
                     : 'Si bloqueas a alguien, podrás revisar esa decisión aquí.'}
-            </PersonalEmpty>
+            </PersonalEmpty>{view === 'friends' && <BibleVerse place="friends" />}</>
           )
         )}
         {data && (page > 1 || data.hasMore) && (

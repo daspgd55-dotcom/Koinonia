@@ -40,12 +40,12 @@ for (const value of publicCatalog.future.meetingTypes) {
   const aliases =
     value === 'Grupo pequeño / célula'
       ? [
-          'grupos pequeños o células',
-          'células o grupos pequeños',
+          'grupos pequeños o Células',
+          'Células o grupos pequeños',
           'grupo pequeño',
           'grupos pequeños',
           'célula',
-          'células',
+          'Células',
         ]
       : [];
   add('meetingTypes', value, [value, ...aliases]);

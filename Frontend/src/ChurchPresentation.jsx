@@ -1,3 +1,4 @@
+import BibleVerse from './BibleVerse';
 import VisitMap from './VisitMap';
 import {explainChurchTerm} from './churchGlossary';
 import ResourceVideo from './ResourceVideo';
@@ -236,6 +237,7 @@ export default function ChurchPresentation({ c }) {
                   availability(visit.welcomeSupport, visit.newVisitorSupport),
                 )}
               {visit.welcomeProcess && <p>{visit.welcomeProcess}</p>}
+<BibleVerse place="visit" />
             </div>
           )}
           </div>
@@ -366,6 +368,7 @@ export default function ChurchPresentation({ c }) {
           <>
             <h3>Ministerios y participación</h3>
             {tags(community.ministries)}
+<BibleVerse place="ministries" />
           </>
         )}
         {[c.leadership?.mainLeader, ...(c.leadership?.otherLeaders || [])].some((l) => l?.name) && (

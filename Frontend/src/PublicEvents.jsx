@@ -1,3 +1,4 @@
+import BibleVerse from './BibleVerse';
 import { imageProps } from './imageDelivery';
 import Loading from './Loading';
 import ShareButton from './ShareButton';
@@ -775,6 +776,7 @@ function CollaborationPublic({ event: e }) {
       {e.collaborators?.length > 0 && (
         <div className="event-collaboration-inline">
           <strong>Iglesias colaboradoras</strong>
+<BibleVerse place="collaboration" />
           <ul>
             {e.collaborators.map((c) => (
               <li key={c._id}>

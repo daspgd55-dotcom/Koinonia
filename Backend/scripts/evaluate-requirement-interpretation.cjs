@@ -52,8 +52,8 @@ const examples = [
     ],
   ],
   [
-    'Busco una iglesia con Separación de Iglesia y Estado',
-    [c('doctrine.characteristics', 'Separación de Iglesia y Estado')],
+    'Busco una iglesia con El Día de reposo',
+    [c('doctrine.characteristics', 'El Día de reposo')],
   ],
   [
     'Busco un ministerio de jóvenes en Ñuñoa',

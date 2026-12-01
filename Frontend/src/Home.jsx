@@ -1,3 +1,4 @@
+import BibleVerse from './BibleVerse';
 import { cardPhoto } from './mediaPlacement';
 import { api } from './api';
 import React, { useState, useEffect } from 'react';
@@ -89,6 +90,7 @@ function WelcomeHome({ user, art }) {
             Consulta sus creencias, actividades y horarios. Explora también los eventos que publican
             las comunidades.
           </p>
+          <BibleVerse place="home" />
           <div className="landing-actions">
             <a className="primary" href="#/explorar">
               Buscar iglesias →

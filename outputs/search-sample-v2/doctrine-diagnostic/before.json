@@ -8,7 +8,7 @@
   "counts": {
     "Diezmo": 0,
     "Dones espirituales": 0,
-    "Separación de Iglesia y Estado": 0,
+    "El Día de reposo": 0,
     "Santa Trinidad": 0,
     "Sola Scriptura": 0,
     "Autoridad de las Escrituras": 7,
@@ -134,11 +134,11 @@
       "diagnostic": null
     },
     {
-      "query": "Necesito iglesia con separación de Iglesia y Estado",
+      "query": "Necesito iglesia con El Día de reposo",
       "criteria": [
         {
           "field": "doctrine.characteristics",
-          "value": "Separación de Iglesia y Estado",
+          "value": "El Día de reposo",
           "polarity": "include"
         }
       ],
