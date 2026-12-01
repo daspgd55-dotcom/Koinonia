@@ -257,6 +257,9 @@ router.get('/auth/capabilities', (req, res) =>
   }),
 );
 router.post('/auth/register', authController.register);
+const browserSession=require('../services/browser-session');
+router.post('/auth/refresh',browserSession.guard,browserSession.refresh);
+router.post('/auth/logout',browserSession.guard,browserSession.logout);
 router.post('/auth/login', authController.login);
 const mfa = require('../controllers/mfa.controller');
 router.post('/auth/mfa/login', mfa.login);

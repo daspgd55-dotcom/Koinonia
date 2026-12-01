@@ -1,6 +1,19 @@
 import { requestCaptcha } from './Captcha';
 import { beginRequest } from './requestActivity';
 const base = (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/, '');
+let renewal,epoch=0;
+export function stopRenewal(){epoch++;renewal=null;}
+export function renewSession(subject){
+  if(renewal)return renewal;
+  const started=epoch;
+  const task=request('/auth/refresh',{method:'POST',body:{subject},background:true}).then(result=>{
+    if(epoch!==started)throw Error('La sesión cambió.');
+    storage.set('koinonia-session',result.token);
+    window.dispatchEvent(new CustomEvent('session-renewed',{detail:result.token}));
+    return result;
+  }).finally(()=>{if(renewal===task)renewal=null;});
+  renewal=task;return task;
+}
 async function request(
   path,
   {
@@ -9,7 +22,7 @@ async function request(
     method = 'GET',
     headers = {},
     raw = false,
-    captchaAttempts = 0,
+    retried=false, captchaAttempts = 0,
     background = false,
     signal,
     timeoutMs,
@@ -22,10 +35,13 @@ async function request(
   if (signal?.aborted) abort();
   else signal?.addEventListener('abort', abort, { once: true });
   try {
+    const cookieRequest=['/auth/login','/auth/mfa/login','/auth/logout','/auth/refresh'].includes(path);
     const response = await fetch(base + path, {
       method,
+      credentials:cookieRequest?'include':'same-origin',
       signal: controller.signal,
       headers: {
+        ...(cookieRequest?{'X-Session-Request':'1'}:{}),
         ...(body && !raw ? { 'Content-Type': 'application/json' } : {}),
         ...(token ? { Authorization: 'Bearer ' + token } : {}),
         ...headers,
@@ -33,6 +49,11 @@ async function request(
       body: body ? (raw ? body : JSON.stringify(body)) : undefined,
     });
     const data = await response.json().catch(() => ({}));
+    if(response.status===401&&token&&!retried&&storage.get('koinonia-session')===token){
+      const payload=JSON.parse(atob(token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')));
+      const result=await renewSession(payload.sub);
+      return request(path,{token:result.token,body,method,headers,raw,background,signal,timeoutMs,retried:true});
+    }
     if (!response.ok) {
       if (
         data.error?.code === 'CAPTCHA_REQUIRED' &&

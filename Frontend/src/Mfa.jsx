@@ -1,7 +1,7 @@
 import Loading from './Loading';
 import React, { useEffect, useState } from 'react';
 import { api } from './api';
-export function MfaChallenge({ challenge, onSession, onBack }) {
+export function MfaChallenge({ remember, challenge, onSession, onBack }) {
   const [busy, setBusy] = useState(false),
     [error, setError] = useState('');
   async function submit(e) {
@@ -10,7 +10,7 @@ export function MfaChallenge({ challenge, onSession, onBack }) {
     setBusy(true);
     setError('');
     try {
-      onSession(await api('/auth/mfa/login', { method: 'POST', body: { challenge, code } }));
+      onSession(await api('/auth/mfa/login', { method: 'POST', body: { challenge, code, remember } }));
     } catch (e) {
       setError(e.message);
     } finally {

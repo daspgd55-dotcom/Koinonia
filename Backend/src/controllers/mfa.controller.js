@@ -95,7 +95,7 @@ exports.confirm = async (req, res) => {
 };
 exports.login = async (req, res) => {
   const data = v.parse(
-      v.z.strictObject({ challenge: v.z.string().regex(/^[a-f0-9]{64}$/), code }),
+      v.z.strictObject({ remember:v.z.boolean().optional(), challenge: v.z.string().regex(/^[a-f0-9]{64}$/), code }),
       req.body,
     ),
     cfg = req.app.locals.config;
@@ -132,6 +132,7 @@ exports.login = async (req, res) => {
     },
   );
   if (!updated.modifiedCount) throw m.invalid();
+  if(req.get('X-Session-Request')==='1')return require('../services/browser-session').start(req,res,user,true,data.remember);
   res.json(require('./auth.controller').session(user, cfg, true));
 };
 exports.manage = async (req, res) => {

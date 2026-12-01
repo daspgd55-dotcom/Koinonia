@@ -5242,3 +5242,11 @@ textarea:focus-visible {
   min-height: 0;
   margin: 0;
 }
+
+.experiences-inline .experience-by .user-avatar { width: 42px; height: 42px; }
+.experiences-inline .experience-author-name { font-size: 1rem; font-weight: 600; overflow-wrap: anywhere; }
+
+.visit-info-stack{display:grid;gap:12px;align-content:start;min-width:0}
+.visit-map{display:flex;flex-direction:column;min-width:0}
+.visit-map-canvas{min-height:240px;flex:1;border-radius:10px;isolation:isolate}
+@media(max-width:640px){.church-visit-section .visit-info-grid{grid-template-columns:minmax(0,1fr)}}

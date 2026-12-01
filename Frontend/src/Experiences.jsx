@@ -32,7 +32,8 @@ function Entry({ item, children }) {
       <h3>{item.title}</h3>
       <p className="experience-by">
         <Avatar url={item.avatarUrl} />
-        {item.displayName} · {new Date(item.createdAt).toLocaleDateString('es-CL')}
+        <span className="experience-author-name">{item.displayName}</span>
+        <span>· {new Date(item.createdAt).toLocaleDateString('es-CL')}</span>
       </p>
       <p className="experience-body">{item.body}</p>
       {children}

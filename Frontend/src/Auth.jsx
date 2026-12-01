@@ -12,6 +12,7 @@ export default function Auth({
   registrationReturn = '',
   teamReturn = '',
 }) {
+  const [remember,setRemember]=useState(false);
   const [challenge, setChallenge] = useState(null);
   const [busy, setBusy] = useState(false),
     [error, setError] = useState(''),
@@ -47,7 +48,7 @@ export default function Auth({
       }
       const result = await api('/auth/login', {
         method: 'POST',
-        body: register ? { email, password } : { identifier, password },
+        body: {identifier:register?email:identifier,password,remember},
       });
       if (result.mfaRequired) {
         setChallenge(result.challenge);
@@ -73,7 +74,7 @@ export default function Auth({
   }
   if (challenge)
     return (
-      <MfaChallenge challenge={challenge} onSession={onSession} onBack={() => setChallenge(null)} />
+      <MfaChallenge remember={remember} challenge={challenge} onSession={onSession} onBack={() => setChallenge(null)} />
     );
   return (
     <main className="auth-layout">
@@ -162,6 +163,7 @@ export default function Auth({
               />
             </label>
             {register && <small>Usa al menos 8 caracteres.</small>}
+            {!register&&<label className="check-option"><input type="checkbox" checked={remember} onChange={e=>setRemember(e.target.checked)}/>Mantener mi sesión en este dispositivo</label>}
             <button className="primary full" type="submit">
               {busy ? (
                 <Loading inline label="Un momento…" />

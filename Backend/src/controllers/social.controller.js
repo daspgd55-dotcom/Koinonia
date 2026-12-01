@@ -103,11 +103,15 @@ exports.search = async (req, res) => {
     .sort({ username: 1 })
     .limit(20)
     .lean();
-  respond(res, { data: users.map(dto) });
+  const ids=users.map(u=>u._id), me=req.user._id;
+  const relations=await Friend.find({$or:[{a:me,b:{$in:ids}},{b:me,a:{$in:ids}}],status:{$in:['accepted','pending']}}).select('a b requestedBy status').lean();
+  const byPeer=new Map(relations.map(f=>[String(peer(f,me)),{id:f._id,status:f.status,incoming:!same(f.requestedBy,me)}]));
+  respond(res,{data:users.map(u=>({...dto(u),relationship:byPeer.get(String(u._id))||null}))});
 };
 exports.list = async (req, res) => {
   const q = v.parse(
       v.z.strictObject({
+        direction:v.z.enum(['incoming','outgoing']).optional(),
         view: v.z.enum(['friends', 'requests', 'history', 'blocked']).default('friends'),
         page: v.z.coerce.number().int().min(1).max(1000).default(1),
       }),
@@ -127,6 +131,7 @@ exports.list = async (req, res) => {
                   : { $in: ['removed', 'rejected'] },
           }),
     };
+  if(q.view==='requests'&&q.direction)filter.requestedBy=q.direction==='incoming'?{$ne:req.user._id}:req.user._id;
   const rows = await Friend.find(filter)
     .sort({ updatedAt: -1, _id: 1 })
     .skip((q.page - 1) * 30)

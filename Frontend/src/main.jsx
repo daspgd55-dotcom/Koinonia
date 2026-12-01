@@ -21,7 +21,7 @@ import Navigation from './Navigation';
 import { SessionContext } from './Membership';
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { api, storage } from './api';
+import { api, storage, renewSession, stopRenewal } from './api';
 import {
   fields,
   steps,
@@ -74,7 +74,9 @@ function App() {
     exploreRoute = route === '/explorar' || route.startsWith('/iglesia/');
   const [discoveryMounted, setDiscoveryMounted] = useState(discoveryRoute),
     [exploreMounted, setExploreMounted] = useState(exploreRoute);
-  const [loading, setLoading] = useState(!!token),
+  function remembered(){try{return localStorage.getItem('koinonia-remembered');}catch{return null;}}
+  function remember(id){try{if(id)localStorage.setItem('koinonia-remembered',id);else localStorage.removeItem('koinonia-remembered');}catch{}}
+  const [loading, setLoading] = useState(!!token||!!remembered()),
     [busy, setBusy] = useState(false),
     [error, setError] = useState(''),
     [message, setMessage] = useState('');
@@ -144,7 +146,11 @@ function App() {
     }
   }
   useEffect(() => {
-    if (token) restore();
+    const update=e=>setToken(e.detail);
+    window.addEventListener('session-renewed',update);
+    if(token)restore();
+    else if(remembered())renewSession(remembered()).then(r=>adopt(r.data)).catch(e=>{if(e.status===401)remember(null);else setError(e.message);}).finally(()=>setLoading(false));
+    return ()=>window.removeEventListener('session-renewed',update);
   }, []);
   function expire(destination = '/login') {
     storage.remove('koinonia-session');
@@ -155,6 +161,7 @@ function App() {
     go(typeof destination === 'string' ? destination : '/login');
   }
   function session(result, created = false) {
+    stopRenewal();remember(result.remember?result.data.id:null);
     storage.set('koinonia-session', result.token);
     setToken(result.token);
     adopt(result.data);
@@ -195,6 +202,9 @@ function App() {
   }
   async function logout() {
     if (draft?.dirty.length && !(await save('stay'))) return;
+    stopRenewal();
+    try{await api('/auth/logout',{method:'POST',body:{}});}catch(e){setError('No se pudo cerrar la sesión. Intenta nuevamente.');return;}
+    stopRenewal();remember(null);
     if (user) storage.remove(draftKey(user.id));
     storage.remove('koinonia-session');
     setToken('');

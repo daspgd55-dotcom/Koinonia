@@ -27,7 +27,7 @@ function createApp(config) {
     helmet(
       testUi ? { contentSecurityPolicy: { directives: { upgradeInsecureRequests: null } } } : {},
     ),
-    cors({ origin: config.corsOrigins }),
+    cors({ origin: config.corsOrigins, credentials:true }),
   );
   app.post(
     '/api/webhooks/resend',

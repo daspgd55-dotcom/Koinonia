@@ -46,8 +46,9 @@ export default function ProfileIdentity({ user, token, onSaved, onRefresh }) {
     };
   }, [dirty]);
   function edit(key, value) {
-    setForm((f) => ({ ...f, [key]: value }));
-    setDirty(true);
+    const next = { ...form, [key]: value };
+    setForm(next);
+    setDirty(next.name.trim() !== (user.name || '').trim() || next.username !== (user.username || ''));
     setError('');
     setMessage('');
   }
@@ -73,11 +74,13 @@ export default function ProfileIdentity({ user, token, onSaved, onRefresh }) {
       setEditing(false);
       setMessage('Perfil actualizado.');
     } catch (e) {
-      setError(
-        e.code === 'VALIDATION_ERROR'
-          ? (e.details || []).map((x) => x.message).join(' · ') || e.message
-          : e.message,
-      );
+      if (e.code === 'VALIDATION_ERROR') {
+        const issues = Array.isArray(e.details) ? e.details : [];
+        console.error('Validación de perfil', issues.map(({path,message})=>({path,message})));
+        setError('Datos inválidos');
+        const field = issues.find(issue => ['name','username'].includes(issue.path))?.path;
+        if (field) requestAnimationFrame(() => document.querySelector('#identity-editor input[name="'+field+'"]')?.focus());
+      } else setError(e.message);
       setStale(e.code === 'STALE_PROFILE');
     } finally {
       setBusy(false);
@@ -179,7 +182,7 @@ export default function ProfileIdentity({ user, token, onSaved, onRefresh }) {
                 <label>
                   Nombre público
                   <input
-                    aria-label="Nombre público"
+                    name="name" aria-label="Nombre público"
                     autoComplete="name"
                     required
                     maxLength={100}
@@ -190,7 +193,7 @@ export default function ProfileIdentity({ user, token, onSaved, onRefresh }) {
                 <label>
                   Nombre de usuario
                   <input
-                    aria-label="Nombre de usuario"
+                    name="username" aria-label="Nombre de usuario"
                     autoComplete="username"
                     required={!!user.username}
                     minLength={3}
@@ -207,7 +210,7 @@ export default function ProfileIdentity({ user, token, onSaved, onRefresh }) {
               </div>
               <div className="profile-edit-actions">
                 <span role="status">
-                  {dirty ? 'Cambios de nombre sin guardar' : 'Nombre guardado'}
+                  {dirty ? 'Cambios sin guardar' : 'Datos guardados'}
                 </span>
                 <button className="primary" disabled={!dirty || stale}>
                   {busy ? <Loading inline label="Guardando…" /> : 'Guardar perfil'}

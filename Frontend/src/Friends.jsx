@@ -20,10 +20,12 @@ export default function Friends({ route }) {
     [error, setError] = useState(''),
     [notice, setNotice] = useState(''),
     [retry, setRetry] = useState(0);
+  const [direction,setDirection]=useState('incoming'),[searchError,setSearchError]=useState('');
+  const searchVersion=useRef(0);
   useEffect(() => {
     let alive = true;
-    setData(null);
-    api('/friends?view=' + view + '&page=' + page, { token })
+    setData(null);setError('');
+    api('/friends?view=' + view + '&page=' + page + (view==='requests'?'&direction='+direction:''), { token })
       .then((r) => {
         if (alive) setData(r);
       })
@@ -33,26 +35,21 @@ export default function Friends({ route }) {
     return () => {
       alive = false;
     };
-  }, [token, view, page, retry]);
+  }, [token, view, page, retry,direction]);
   useEffect(() => {
     const q = new URLSearchParams(route.split('?')[1]);
-    if (q.get('view') === 'requests') setView('requests');
+    if (q.get('view') === 'requests'){setView('requests');setDirection('incoming');setPage(1);}
     if (q.get('id')) openChat(q.get('id'));
   }, [route]);
   async function find(e) {
-    e.preventDefault();
-    setBusy(true);
-    setError('');
+    e?.preventDefault();
+    const version=++searchVersion.current;
+    setBusy(true);setResults(null);setSearchError('');setNotice('');
     try {
-      setResults(
-        (
-          await api('/friends/search?q=' + encodeURIComponent(search.trim().toLowerCase()), {
-            token,
-          })
-        ).data,
-      );
-    } catch (e) {
-      setError(e.message);
+      const q=search.trim().replace(/^@/,'').toLowerCase();
+      const r=await api('/friends/search?q='+encodeURIComponent(q),{token});
+      if(version===searchVersion.current)setResults(r.data);
+    } catch(e){if(version===searchVersion.current)setSearchError(e.message);
     } finally {
       setBusy(false);
     }
@@ -62,10 +59,11 @@ export default function Friends({ route }) {
     setError('');
     try {
       const r = await api('/friends', { token, method: 'POST', body: { userId } });
+      setResults(rows=>rows?.map(u=>u.id===userId?{...u,relationship:r.data}:u)??null);
       setNotice(
         r.data.status === 'accepted'
           ? 'Ya son amigos.'
-          : 'Solicitud enviada o pendiente. Revisa Solicitudes.',
+          : 'Solicitud enviada.',
       );
       setRetry((n) => n + 1);
       notify();
@@ -93,6 +91,7 @@ export default function Friends({ route }) {
         method: 'PATCH',
         body: { action, revision: f.revision },
       });
+      setResults(null);setNotice('');
       setRetry((n) => n + 1);
       notify();
     } catch (e) {
@@ -152,20 +151,22 @@ export default function Friends({ route }) {
             ))}
           </div>
         </details>
+        {view==='requests'&&<nav className="social-tabs" aria-label="Tipo de solicitud">{[['incoming','Recibidas'],['outgoing','Enviadas']].map(([key,label])=><button key={key} className="secondary" aria-pressed={direction===key} onClick={()=>{setDirection(key);setPage(1);}}>{label}</button>)}</nav>}
         <form className="social-search" onSubmit={find}>
           <label>
             Buscar por nombre de usuario
             <input
               value={search}
-              onChange={(e) => setSearch(e.target.value)}
+              onChange={e=>{searchVersion.current++;setSearch(e.target.value);setResults(null);setSearchError('');setNotice('');}}
               required
               minLength={3}
-              maxLength={24}
+              pattern="@?[A-Za-z][A-Za-z0-9_]{2,23}" maxLength={25}
               placeholder="Por ejemplo: maria_iglesia"
             />
           </label>
           <button disabled={busy}>Buscar usuario</button>
         </form>
+        {searchError&&<p role="alert">{searchError} <button className="text-button" disabled={busy} onClick={()=>find()}>Reintentar búsqueda</button></p>}
         {results && (
           <section aria-label="Resultados de usuarios">
             {results.length ? (
@@ -176,9 +177,7 @@ export default function Friends({ route }) {
                     <strong>{u.name}</strong>
                     <p>{title(u)}</p>
                   </div>
-                  <button className="secondary" disabled={busy} onClick={() => request(u.id)}>
-                    Agregar amigo
-                  </button>
+                  {u.relationship?.status==='accepted'?<button className="secondary" onClick={()=>openChat(u.relationship.id)}>Abrir chat</button>:u.relationship?.status==='pending'?<span>{u.relationship.incoming?'Solicitud recibida':'Solicitud enviada'}</span>:<button className="secondary" disabled={busy} onClick={()=>request(u.id)}>Agregar amigo</button>}
                 </article>
               ))
             ) : (
@@ -264,7 +263,7 @@ export default function Friends({ route }) {
               title={
                 {
                   friends: 'Aún no tienes amigos en Koinonía',
-                  requests: 'No tienes solicitudes pendientes',
+                  requests: direction==='incoming'?'No tienes solicitudes recibidas pendientes':'No tienes solicitudes enviadas pendientes',
                   history: 'Todavía no hay amistades anteriores',
                   blocked: 'No tienes usuarios bloqueados',
                 }[view]

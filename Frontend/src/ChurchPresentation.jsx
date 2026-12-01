@@ -1,3 +1,4 @@
+import VisitMap from './VisitMap';
 import {explainChurchTerm} from './churchGlossary';
 import ResourceVideo from './ResourceVideo';
 import CommunityContact from './CommunityContact';
@@ -108,6 +109,7 @@ export default function ChurchPresentation({ c }) {
     visit = c.firstVisit || {},
     contact = c.contact || {},
     point = l.coordinates?.coordinates,
+    hasPoint = Array.isArray(point) && point.length === 2 && point.every(Number.isFinite) && Math.abs(point[0]) <= 180 && Math.abs(point[1]) <= 90,
     types = [
       ...new Set([
         ...(c.meetingTypes || []),
@@ -209,6 +211,7 @@ export default function ChurchPresentation({ c }) {
         <h2>Visítanos</h2>
         <MediaSection items={media('facilities')} label="Instalaciones" />
         <div className="visit-info-grid">
+          <div className="visit-info-stack">
           <div className="visit-info-block">
             <h3>Dónde encontrarnos</h3>
             {[l.address, l.commune, l.city, l.region].some(Boolean) && (
@@ -235,9 +238,11 @@ export default function ChurchPresentation({ c }) {
               {visit.welcomeProcess && <p>{visit.welcomeProcess}</p>}
             </div>
           )}
+          </div>
+          {hasPoint && <VisitMap longitude={point[0]} latitude={point[1]} name={c.identification?.name || "la iglesia"}/>}
         </div>
         <div className="visit-actions-row">
-          {point?.length === 2 && (
+          {hasPoint && (
             <a
               className="secondary"
               target="_blank"

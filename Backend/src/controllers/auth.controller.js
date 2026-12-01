@@ -95,6 +95,7 @@ exports.login = async (req, res) => {
     return res.json(
       await require('../services/mfa.service').challenge(user, req.app.locals.config),
     );
+  if(req.get('X-Session-Request')==='1')return require('../services/browser-session').start(req,res,user,false,data.remember);
   res.json(session(user, req.app.locals.config, false));
 };
 exports.publicUser = publicUser;
