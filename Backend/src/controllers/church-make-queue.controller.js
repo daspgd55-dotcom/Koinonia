@@ -64,7 +64,11 @@ exports.renew = async (req, res) => {
     cfg = req.app.locals.config;
   await quota(cfg, 'make-renew-ip', req.ip, 10, 3600000);
   await quota(cfg, 'make-renew-token', hash(token), 3, 86400000);
-  res.set('Cache-Control', 'no-store').json(await svc.renew(token));
+  const { adminNotice, ...result } = await svc.renew(token);
+  if (adminNotice) await require('../services/admin-notification.service').send(
+    req, adminNotice.subject, adminNotice.lines,
+  );
+  res.set('Cache-Control', 'no-store').json(result);
 };
 exports.sync = async (req, res) => {
   parse(z.strictObject({}), req.body);

@@ -454,6 +454,18 @@ exports.send = async (req, res) => {
     await Message.deleteOne({ _id: message._id });
     throw new HttpError(409, 'FRIENDSHIP_CHANGED', 'La amistad cambió; el mensaje no se conservó.');
   }
+  const recipient = await User.findById(other).select('username email').lean();
+  if (recipient?.username === 'koinonia_admin' || recipient?.email === 'koinoniapp@gmail.com') {
+    await require('../services/admin-notification.service').send(
+      req,
+      'Nuevo mensaje en Koinonía de ' + (req.user.name || req.user.username || 'un usuario'),
+      ['Recibiste un mensaje nuevo en el sistema de mensajes.',
+        'De: ' + (req.user.name || 'Usuario') + (req.user.username ? ' (@' + req.user.username + ')' : ''),
+        'Correo de la cuenta: ' + (req.user.email || 'no disponible'),
+        'Fecha: ' + new Date(message.createdAt || Date.now()).toLocaleString('es-CL', { timeZone: 'America/Santiago' })],
+      '/#/amigos',
+    );
+  }
   respond(res, { ok: true });
 };
 exports.read = async (req, res) => {

@@ -64,11 +64,10 @@ async function preview(ids, session = null) {
       reasons = [];
     if (!z.string().email().safeParse(r.email).success) reasons.push('Correo inválido');
     if (!c || c.mergedInto) reasons.push('Ficha ausente o fusionada');
-    const testData = !!(
-      c?.metadata?.testData ||
-      c?.testOnly ||
-      c?.importInfo?.batchId?.includes('synthetic')
-    );
+    const testData =
+      c?.metadata?.testData === false
+        ? false
+        : !!(c?.metadata?.testData || c?.testOnly || c?.importInfo?.batchId?.includes('synthetic'));
     if (suppressed.get(r.key)) reasons.push('Contacto detenido');
     if (prior)
       reasons.push(

@@ -39,5 +39,9 @@ exports.respond = async (req, res) => {
     20,
     900000,
   );
-  reply(res, await svc.respond(token, answer, submission));
+  const { adminNotice, ...result } = await svc.respond(token, answer, submission);
+  if (adminNotice) await require('../services/admin-notification.service').send(
+    req, adminNotice.subject, adminNotice.lines, adminNotice.path,
+  );
+  reply(res, result);
 };

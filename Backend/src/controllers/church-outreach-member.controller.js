@@ -44,11 +44,14 @@ exports.inspect = async (req, res) => {
 exports.respond = async (req, res) => {
   const body = parse(z.strictObject({ token, answer: z.enum(['accept', 'decline']) }), req.body);
   await quota(req.app.locals.config, 'outreach-member-token', hash(body.token), 15, 900000);
-  const { directNotice, ...result } = await svc.respond(
+  const { directNotice, adminNotice, ...result } = await svc.respond(
     body.token,
     body.answer,
     req.user,
     req.app.locals.config,
+  );
+  if (adminNotice) await require('../services/admin-notification.service').send(
+    req, adminNotice.subject, adminNotice.lines, adminNotice.path,
   );
   if (directNotice) {
     try {

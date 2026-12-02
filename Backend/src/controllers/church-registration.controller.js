@@ -786,7 +786,7 @@ exports.decline = async (req, res) => {
 };
 exports.accept = async (req, res) => {
   const d = parse(z.strictObject({ token: rawToken, accept: z.literal(true) }), req.body);
-  await Request.db.transaction(async (session) => {
+  const accepted = await Request.db.transaction(async (session) => {
     const { row, token } = await svc.authorize(d.token, 'invite', session),
       p = row.representatives.id(token.participant);
     if (
@@ -854,7 +854,27 @@ exports.accept = async (req, res) => {
     await Access.deleteMany({ request: row._id, participant: p._id }).session(session);
     await svc.event(row, 'invitation_accepted', session, { actor: u._id });
     await save(row, session);
+    return {
+      churchName: c.identification.name,
+      representativeName: u.name,
+      email: u.email,
+      subrole: p.approvedSubrole,
+      reference: row.reference,
+    };
   });
+  await require('../services/admin-notification.service').send(
+    req,
+    'Representante activó su acceso · ' + accepted.churchName,
+    [
+      'Una persona aceptó la invitación y ya forma parte del equipo de la iglesia.',
+      'Iglesia: ' + accepted.churchName,
+      'Referencia de inscripción: ' + accepted.reference,
+      'Nombre: ' + (accepted.representativeName || 'Sin nombre'),
+      'Correo: ' + accepted.email,
+      'Función asignada: ' + accepted.subrole,
+    ],
+    '/#/administracion/inscripciones',
+  );
   reply(res, {
     message:
       'Participación aceptada. Vuelve a iniciar sesión para actualizar tus permisos. Las asignaciones previas se conservan.',

@@ -438,6 +438,13 @@ async function respond(token, answer, user, config) {
       churchId: c._id,
       reauthRequired,
       subrole: assigned,
+      adminNotice: {
+        subject: 'Representante activó su acceso · ' + c.identification.name,
+        lines: ['Una persona aceptó la invitación y ya forma parte del equipo de la iglesia.',
+          'Iglesia: ' + c.identification.name, 'Nombre: ' + (u.name || 'Sin nombre'),
+          'Correo: ' + u.email, 'Función asignada: ' + assigned],
+        path: '/#/administracion/invitaciones',
+      },
       confirmationMail: queued ? 'queued' : notice ? 'pending' : 'not_sent',
       ...(notice && !queued ? { directNotice: notice } : {}),
     };

@@ -225,6 +225,8 @@ exports.status = async (req, res) => {
   )
     church.publicationRequest.status = 'resolved';
   church.metadata.dataStatus = status;
+  if (req.user.role === 'admin' && ['published', 'verified'].includes(status))
+    church.metadata.testData = false;
   church.metadata.version += 1;
   church.updatedBy = req.user._id;
   await church.save();
@@ -422,6 +424,7 @@ exports.requestPublication = async (req, res) => {
       (church.metadata.firstPublishedByAdminAt || church.metadata.dataStatus !== 'draft'))
   )
     throw new HttpError(409, 'ALREADY_PUBLISHED', 'La comunidad ya tiene este estado.');
+  let requested = false;
   if (
     church.publicationRequest?.status !== 'pending' ||
     (verificationRequested && !church.publicationRequest.verificationRequested)
@@ -435,6 +438,23 @@ exports.requestPublication = async (req, res) => {
     church.metadata.version += 1;
     church.updatedBy = req.user._id;
     await church.save();
+    requested = true;
+  }
+  if (requested) {
+    const kind = verificationRequested ? 'verificación' : 'publicación',
+      actor = req.user.name || req.user.email || 'Representante';
+    await require('../services/admin-notification.service').send(
+      req,
+      'Solicitud de ' + kind + ' de iglesia · ' + church.identification.name,
+      [
+        'Se recibió una solicitud de ' + kind + ' para una ficha de iglesia.',
+        'Iglesia: ' + church.identification.name,
+        'Solicitante: ' + actor,
+        'Correo: ' + (req.user.email || 'no disponible'),
+        'Tipo de solicitud: ' + (verificationRequested ? 'Verificación' : 'Publicación'),
+      ],
+      '/#/administracion',
+    );
   }
   res.json({ data: church });
 };

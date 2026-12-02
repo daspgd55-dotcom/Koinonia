@@ -143,6 +143,8 @@ async function respond(token, answer, submission) {
     const now = new Date();
     if (answer === 'received') {
       if (row.registration && submission?.representatives?.length === 0) {
+        const registration = await base.linkedRegistration(row, session);
+        if (!registration) throw unavailable();
         row.response.state = 'received';
         row.response.submittedAt = now;
         row.lifecycle = 'closed';
@@ -154,7 +156,16 @@ async function respond(token, answer, submission) {
         row.version++;
         await row.save({ session });
         await audit(row, 'registration_contact_requested', session);
-        return { message: 'Registramos la solicitud y contactaremos a la iglesia para obtener sus representantes.' };
+        return {
+          message: 'Registramos la solicitud y contactaremos a la iglesia para obtener sus representantes.',
+          adminNotice: {
+            subject: 'Solicitud de inscripción recibida · ' + registration.church.name,
+            lines: ['Se solicitó continuar la inscripción sin indicar representantes.',
+              'Iglesia: ' + registration.church.name,
+              'Referencia: ' + registration.reference],
+            path: '/#/administracion/inscripciones',
+          },
+        };
       }
       const legal = require('../config/church-outreach-legal').current();
       if (!legal.enabled && !row.registration)
@@ -223,7 +234,26 @@ async function respond(token, answer, submission) {
       answer === 'no_contact' ? 'no_contact_recorded' : 'response_recorded',
       session,
     );
-    return { message: 'Tu respuesta quedó registrada. No se han concedido permisos.' };
+    const registration = row.registration ? await base.linkedRegistration(row, session) : null,
+      target = await base.inspectTarget(row.church, session),
+      churchName = registration?.church?.name || target.name || 'Iglesia sin nombre';
+    return {
+      message: 'Tu respuesta quedó registrada. No se han concedido permisos.',
+      ...(answer === 'received' && {
+        adminNotice: {
+          subject:
+            (registration ? 'Propuesta de inscripción recibida · ' : 'Propuesta recibida · ') +
+            churchName,
+          lines: [
+            'Se recibió una propuesta de representantes.',
+            'Iglesia: ' + churchName,
+            ...(registration ? ['Referencia: ' + registration.reference] : []),
+            'Representantes propuestos: ' + (row.proposedRepresentatives || []).length,
+          ],
+          path: registration ? '/#/administracion/inscripciones' : '/#/administracion/invitaciones',
+        },
+      }),
+    };
   });
 }
 module.exports = { issue, begin, respond };

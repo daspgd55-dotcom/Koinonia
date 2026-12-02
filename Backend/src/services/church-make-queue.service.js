@@ -209,9 +209,19 @@ async function renew(token) {
       ],
       { session },
     );
+    const church = await Church.findById(row.church).select('identification.name').session(session).lean();
     return {
       recorded: true,
       message: reason || 'Solicitud Enviada. Espere a que le envíen otra vez el enlace',
+      ...(!prior && {
+        adminNotice: {
+          subject: 'Solicitud de renovación de enlace · ' + (church?.identification?.name || 'Iglesia'),
+          lines: ['Se solicitó renovar el enlace de invitación institucional.',
+            'Iglesia: ' + (church?.identification?.name || 'Iglesia sin nombre'),
+            'Correo de contacto: ' + row.recipient.email,
+            'El mensaje se agregó a la cola Make para revisión.'],
+        },
+      }),
     };
   });
 }

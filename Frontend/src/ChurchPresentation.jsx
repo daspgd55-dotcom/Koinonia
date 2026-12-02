@@ -91,11 +91,10 @@ function MediaSection({ items = [], label }) {
   );
 }
 export default function ChurchPresentation({ c }) {
-  const testData = !!(
-    c.metadata?.testData ||
-    c.testOnly ||
-    c.importInfo?.batchId?.includes('synthetic')
-  );
+  const testData =
+    c.metadata?.testData === false
+      ? false
+      : !!(c.metadata?.testData || c.testOnly || c.importInfo?.batchId?.includes('synthetic'));
   const [tab, setTab] = useState('about'),
     [hasCommunities, setHasCommunities] = useState(true),
     [hasEvents, setHasEvents] = useState(true),
