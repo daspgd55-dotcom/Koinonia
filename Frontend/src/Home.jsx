@@ -115,11 +115,11 @@ function WelcomeHome({ user, art }) {
           </p>
         </div>
         <div>
-          <h2>Inicia con tu cuenta</h2>
+          <h2>{user ? 'Continúa tu búsqueda' : 'Inicia con tu cuenta'}</h2>
           <p>
             Guarda iglesias, sigue sus novedades y encuentra recomendaciones según tus preferencias.
           </p>
-          {!user && <a href="#/registro">Crear una cuenta →</a>}
+          {user ? <a href="#/descubrir">Ver mis recomendaciones →</a> : <a href="#/registro">Crear una cuenta →</a>}
         </div>
       </section>
       <Sample kind="churches" />

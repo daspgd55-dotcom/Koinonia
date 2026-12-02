@@ -4,13 +4,13 @@ import { functions } from './registrationShared';
 const steps = [
   ['Tu iglesia', 'Nombre y ubicación'],
   ['Tu contacto', 'Quién presenta la solicitud'],
-  ['Representantes', 'Personas que participarán'],
+  ['Contacto y representantes', 'Contacto de la iglesia y equipo opcional'],
   ['Revisar y enviar', 'Confirmación de los datos'],
 ];
 const descriptions = [
   'Escribe el nombre de tu iglesia y cuéntanos dónde se reúne tu comunidad.',
-  'Usaremos este correo para confirmar la solicitud y comunicarte su avance.',
-  'Puedes incluirte a ti y sumar otras personas. El equipo propuesto será revisado antes de habilitar accesos.',
+  'Usaremos este correo para comunicarte el avance de la solicitud.',
+  'Si aún no han elegido representantes, puedes enviar la inscripción sin proponer a nadie. Podremos contactar a la autoridad que indiques para coordinar quién gestionará la ficha.',
   'Comprueba los datos y confirma que estás autorizado para realizar la inscripción.',
 ];
 const normalize = (value) => value.trim().toLowerCase();
@@ -24,6 +24,8 @@ export default function RegistrationForm({ action, onCreated }) {
       authorized: false,
       communications: false,
     }),
+    [authority,setAuthority]=useState(''),
+    [contactAllowed,setContactAllowed]=useState(false),
     [social, setSocial] = useState('');
   const heading = useRef(null),
     initial = useRef(true);
@@ -84,6 +86,7 @@ export default function RegistrationForm({ action, onCreated }) {
           ...data,
           church: {
             ...data.church,
+            authorityContact:{[authority.includes('@')?'email':'phone']:authority.trim(),authorized:contactAllowed},
             socialLinks: social
               .split('\n')
               .map((s) => s.trim())
@@ -191,6 +194,18 @@ export default function RegistrationForm({ action, onCreated }) {
                 </>
               ) : step === 2 ? (
                 <>
+                  <label className="registration-field">
+                    <span>Correo electrónico o teléfono de una autoridad de la iglesia</span>
+                    <input required maxLength={254} value={authority} onChange={e=>{
+                      const value=e.target.value;
+                      setAuthority(value);
+                      const digits=value.replace(/\D/g,'');
+                      const valid=value.includes('@')?/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim()):/^[+\d\s().-]+$/.test(value)&&value.trim().length<=30&&digits.length>=8&&digits.length<=15&&new Set(digits).size>=3;
+                      e.target.setCustomValidity(!value||valid?'':'Indica un correo válido o un teléfono con código de país o de área.');
+                    }}/>
+                  </label>
+                  <label className="registration-check"><input type="checkbox" required checked={contactAllowed} onChange={e=>setContactAllowed(e.target.checked)}/><span>Tengo autorización para compartir este contacto con el equipo que revisará la inscripción.</span></label>
+                  <h3 className="registration-section-title">Representantes (opcional)</h3>
                   <div className="registration-actions registration-team-add">
                     <button
                       className="secondary"
@@ -339,6 +354,7 @@ export default function RegistrationForm({ action, onCreated }) {
                           Editar
                         </button>
                       </div>
+                      <p>Contacto de la autoridad: {authority}</p>
                       {data.representatives.length ? (
                         <ul>
                           {data.representatives.map((p, i) => (
@@ -349,7 +365,7 @@ export default function RegistrationForm({ action, onCreated }) {
                           ))}
                         </ul>
                       ) : (
-                        <p>Sin representantes adicionales.</p>
+                        <p>Representantes por definir con la iglesia.</p>
                       )}
                       {data.comments && <p className="registration-lines">{data.comments}</p>}
                     </section>
@@ -382,7 +398,7 @@ export default function RegistrationForm({ action, onCreated }) {
                       <span>
                         <strong>Acepto las comunicaciones sobre la inscripción.</strong>
                         <small>
-                          Incluyen confirmación de correo, revisión y resolución de la solicitud. No
+                          Incluyen seguimiento, revisión y resolución de la solicitud. No
                           incluyen publicidad.
                         </small>
                       </span>

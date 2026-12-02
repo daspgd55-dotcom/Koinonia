@@ -213,15 +213,15 @@ export default function MediaEditor({
           </label>
           {[
             ['url', 'URL'],
-            ['title', 'Título'],
-            ['source', 'Fuente o autorización del recurso'],
+            ['title', 'Título (opcional)'],
+            ['source', 'Fuente o autorización del recurso (opcional)'],
           ].map(([k, label]) => (
             <label key={k}>
               {label}
               <input
                 type={k === 'url' ? 'url' : 'text'}
-                required={k === 'url' || k === 'source'}
-                maxLength={k === 'url' ? 2000 : k === 'source' ? 200 : 200}
+                required={k === 'url'}
+                maxLength={k === 'url' ? 2000 : 200}
                 value={m[k] || ''}
                 onChange={(e) => update(i, k, e.target.value)}
               />

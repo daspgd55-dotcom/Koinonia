@@ -1,0 +1,7 @@
+PREPARACION 02-12-2026 - SIN IMPORTAR
+Fuentes: San Ramon, Cerrillos, Vitacura y Recoleta. 246 filas, 194 identidades Google unicas validas, 52 pendientes de revision.
+CSV independiente: 52 contactos, nueve columnas solicitadas, UTF-8 con BOM, separador punto y coma. Solo fichas con correo, web o redes sociales; multiples valores se conservan dentro de celdas.
+Denominaciones inferidas desde nombres con evidencia explicita; Por confirmar indica desconocimiento. Comuna deducida de direccion cuando es posible o del archivo cuando no puede resolverse, marcada como no verificada. No se inventaron correos, telefonos, Place ID ni coordenadas.
+Fecha capturedAt 2026-12-02T00:00:00Z: valor tecnico provisional de preparacion, NO fecha de captura comprobada. Aviso persistente en provenance. Los perfiles e imagenes requieren validar pertenencia. Presencia web permite candidatos provisionales segun criterio solicitado, no acredita comunidad local.
+Todos los originales quedan en evidencia.ndjson; inferencias.ndjson registra valores inferidos o provisionales. revision.ndjson conserva excluidos del lote, sin eliminarlos.
+El lote paso el importador con writes=0 y databaseConnected=false. Antes de aplicar corresponde conciliar contra la base destino; no se comparo contra MongoDB en esta preparacion.

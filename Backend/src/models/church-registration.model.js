@@ -1,6 +1,7 @@
 const { Schema, model } = require('mongoose');
 const schema = new Schema(
   {
+    outreachInvitation: { type: Schema.Types.ObjectId, ref: 'ChurchOutreachInvitation' },
     reference: { type: String, required: true, unique: true },
     church: {
       name: String,

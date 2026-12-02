@@ -139,6 +139,7 @@ async function validMany(messages, session) {
           !church.mergedInto &&
           targeting.readiness(row, targeting.targetFromChurch(church), contact).preparationReady;
       if (
+        (!row.registration || await targeting.linkedRegistration(row, session)) &&
         row.initialChannel === 'make' &&
         row.lifecycle === 'ready' &&
         row.expiresAt > now &&

@@ -59,6 +59,14 @@ async function lockContact(row, session) {
     { upsert: true, returnDocument: 'after', session, runValidators: true },
   );
 }
+async function linkedRegistration(row, session) {
+  return require('../models/church-registration.model').findOne({
+    _id: row.registration, outreachInvitation: row._id, noContact: { $ne: true }, anonymizedAt: null,
+    status: { $in: ['pending_email', 'pending_review', 'contacted', 'approved'] },
+    'identityReview.churchId': row.church, 'church.authorityContact.authorized': true,
+    'church.authorityContact.email': row.recipient.email,
+  }).select('reference church.name church.address church.commune church.city').session(session).lean();
+}
 async function inspectTarget(churchId, session = null) {
   const church = await Church.findById(churchId)
     .select(
@@ -145,7 +153,7 @@ function readiness(row, target, contact) {
     canSend: false,
   };
 }
-async function create(data, actor) {
+async function create(data, actor, options = {}) {
   admin(actor);
   const now = new Date(),
     expiresAt = new Date(data.expiresAt || now.getTime() + 30 * 86400000),
@@ -159,7 +167,7 @@ async function create(data, actor) {
       'INVALID_SOURCE_DATE',
       'La fecha de obtención del contacto no puede ser futura.',
     );
-  return Invitation.db.transaction(async (session) => {
+  const persist = async (session) => {
     const target = await inspectTarget(data.churchId, session);
     if (target.state !== 'available') throw conflict(target.reason);
     const related = await Invitation.exists({
@@ -172,6 +180,7 @@ async function create(data, actor) {
         'Existen ciclos vigentes relacionados. Revísalos y confirma antes de preparar otro.',
       );
     const row = new Invitation({
+      ...(options.registration && { registration: options.registration._id, initialChannel: 'make', lifecycle: 'ready' }),
       reference: randomUUID(),
       church: data.churchId,
       recipient: data.recipient,
@@ -183,7 +192,8 @@ async function create(data, actor) {
       note: data.note,
       delivery: { state: 'not_sent', updatedAt: now, attempts: 0 },
       response: { state: 'awaiting_response' },
-      targetReview: { state: 'pending' },
+      targetReview: options.registration ? { state: 'confirmed', fingerprint: target.fingerprint, name: target.name,
+        active: target.active, teamSize: target.teamSize, reviewedBy: actor._id, reviewedAt: now } : { state: 'pending' },
       noContact: { requested: false },
     });
     const contact = await lockContact(row, session);
@@ -220,8 +230,11 @@ async function create(data, actor) {
       'Preparación administrativa; no se envió correo.',
       session,
     );
+    if (options.registration) await require('../models/church-make-message.model').create(
+      [{ invitation: row._id, key: 'initial:' + row._id, kind: 'initial' }], { session });
     return row;
-  });
+  };
+  return options.session ? persist(options.session) : Invitation.db.transaction(persist);
 }
 async function act(id, version, data, actor) {
   admin(actor);
@@ -346,6 +359,7 @@ module.exports = {
   inspectTarget,
   targetFromChurch,
   readiness,
+  linkedRegistration,
   transitions,
   lockContact,
 };

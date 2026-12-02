@@ -7,3 +7,19 @@
 **/.venv/
 **/__pycache__/
 *.log
+
+# Archivos generados por pruebas visuales locales
+/tmp/invitation-ui/cache/
+/tmp/invitation-ui/app.jsx
+/tmp/invitation-ui/index.html
+/tmp/renewal-ui/cache/
+/tmp/renewal-ui/app.jsx
+/tmp/renewal-ui/index.html
+/tmp/login-check/cache/
+/tmp/login-check/app.jsx
+/tmp/login-check/index.html
+/tmp/recovery-check/cache/
+/tmp/recovery-check/app.jsx
+/tmp/recovery-check/index.html
+/tmp/pdfs/administrador/vite-cache/
+/tmp/pdfs/editor/vite-cache/

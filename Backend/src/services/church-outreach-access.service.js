@@ -51,6 +51,7 @@ async function usable(row, session, { checkTarget = true } = {}) {
     !['awaiting_response', 'needs_clarification'].includes(row.response?.state)
   )
     throw unavailable();
+  if (row.registration && !(await base.linkedRegistration(row, session))) throw unavailable();
   const contact = await base.lockContact(row, session);
   if (contact.noContact) throw unavailable();
   if (checkTarget) {
@@ -115,6 +116,7 @@ async function begin(token) {
     return {
       sessionToken: result.token,
       expiresAt: result.expiresAt,
+      ...(row.registration && { registration: (await base.linkedRegistration(row, session)).church }),
       church: { name: target.name, location: target.location },
       legal: require('../config/church-outreach-legal').current(),
       clarification:

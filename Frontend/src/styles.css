@@ -5259,3 +5259,5 @@ textarea:focus-visible {
 .community-verse{margin:1rem 0;padding:.3rem 1rem;border-inline-start:3px solid var(--gold);max-width:62ch}.community-verse blockquote{margin:0;font:italic 1rem/1.55 Georgia,serif}.community-verse figcaption{margin-top:.35rem;font-size:.82rem}
 
 .church-card-preview{max-width:30rem;margin:1rem auto}.church-card-description{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.church-card-preview .secondary.full{text-align:center}
+
+.church-card-description,.discovery-description{white-space:pre-wrap;overflow-wrap:anywhere}

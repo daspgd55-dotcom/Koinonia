@@ -172,6 +172,16 @@ const updates = {
   }),
 };
 function content(stage, data) {
+  if (stage === 'registration') return {
+    ...initial(data),
+    subject: `Recibimos una solicitud de inscripción para ${data.name} · Koinonía`,
+    eyebrow: 'INSCRIPCIÓN DE IGLESIA', title: `Solicitud de inscripción de ${data.name}`,
+    preheader: 'Revisa los datos de la iglesia y propón a sus representantes.',
+    paragraphs: ['Hola, equipo de la iglesia:',
+      `Recibimos una solicitud para inscribir a ${data.name} en Koinonía. En el formulario indicaron este correo como contacto de una autoridad representativa.`,
+      'Desde el enlace personal pueden revisar a qué iglesia corresponde la solicitud y proponer a quienes podrán representarla. Si desconocen la solicitud, también pueden indicarlo allí.'],
+    cta: 'Revisar la solicitud', help: institutionalHelp,
+  };
   if (stage === 'institutional-reminder')
     return {
       ...initial(data),

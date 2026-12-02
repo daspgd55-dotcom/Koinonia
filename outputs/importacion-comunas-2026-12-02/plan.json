@@ -1,0 +1,2304 @@
+{
+  "database": "koinonia_synthetic_test_v2",
+  "before": 1522,
+  "counts": {
+    "insert": 189,
+    "existing": 5
+  },
+  "actions": [
+    {
+      "key": "google_maps:ChIJJ4JEbwDbYpYRhTAGBQEZGdQ",
+      "name": "Iglesia La Bandera , corporación pentecostal",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJVQVufwDbYpYR4LF6eMW0-Bo",
+      "name": "Ministerio Evangelistico Rama Fructífera",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJwUQ-2BPaYpYRbNeZUOV1vlk",
+      "name": "Hermandad Pentecostal San Ramón",
+      "action": "existing",
+      "reason": "place_id",
+      "target": "6aebf9401f4bf3f7e13bcc84",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJbcjhq_jbYpYRO-TwzSQYk94",
+      "name": "Iglesia Unida Metodista Pentecostal 1° de San Ramón",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJK_esOgDbYpYRsHzQKzDKYRQ",
+      "name": "Iglesia Palabras de Vida",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ110CxBTaYpYRR_efPVFIDC8",
+      "name": "Iglesia Evang Luterana Cong la Bandera",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJP0MsWRTaYpYRC-TtTrl--4w",
+      "name": "Los Redimidos de Jehova",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ-y4UawDbYpYRnBJdhOrNOJQ",
+      "name": "Iglecia pentecostal Getsemani",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJIXXtm0DaYpYRRJ3ccIx-itQ",
+      "name": "Iglesia CEP San Ramón",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJH30hRQDbYpYRI553a-tp-Gw",
+      "name": "Iglesia pentecostés Cristobal Durán",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJyVIqCELaYpYRVudLREz87RQ",
+      "name": "Iglesia Bautista Misionera de San Ramón",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJAbG7W0HaYpYRQCBskNIep4s",
+      "name": "Iglesia Bautista Getsemani",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ_fNi30HaYpYRw3vmMUR-bFM",
+      "name": "Parroquia \"Jesús Señor de la Vida\"",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ03mdPgDbYpYRsSuupzS6e4g",
+      "name": "Iglesia Adventista del Séptimo Día - Villa la Cultura",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJTScGJEPaYpYR_cJT6_B8naQ",
+      "name": "Iglesia Evangelica",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "59c19230a609ebc8616726e9",
+          "name": "Iglesia evangelica",
+          "address": "Almte. Barroso 915, 8340112 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "1a518652ebdb255ebe8063dd",
+          "name": "Iglesia Evangelica",
+          "address": "Mario Kreutzberger 1546, 8340267 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043e79",
+          "name": "Iglesia Evangelica",
+          "address": "Bahía Catalina 10854, 8310661 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ea7",
+          "name": "Iglesia Evangélica",
+          "address": "Padre Juan Meyer 8217, 8790267 La Granja, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043eba",
+          "name": "Iglesia Evangelica",
+          "address": "Bahía Catalina 10583, 8800984 La Granja, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ecf",
+          "name": "Iglesia Evangelica",
+          "address": "Central Ote. 551, 8300556 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ed1",
+          "name": "Iglesia Evangelica",
+          "address": "Manutara 10384, 8250927 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f17",
+          "name": "Iglesia Evangelica",
+          "address": "Los Espinos 155, 8190112 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f2c",
+          "name": "Iglesia Evangelica",
+          "address": "Colombia 71, 8150000 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f40",
+          "name": "Iglesia Evangélica",
+          "address": "Sta. Elena 181, 8180923 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f4e",
+          "name": "Iglesia Evangelica",
+          "address": "Carlos Aguirre Luco 2845, 8205873 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043fcf",
+          "name": "Iglesia Evangelica",
+          "address": "Tecnóloga Médica Reinalda del Carmen Pereira Pl. 6089, 7820869 Macul, La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd7c",
+          "name": "Iglesia evangélica",
+          "address": "4 Poniente 0300, 9280200 Santiago, Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcddb",
+          "name": "Iglesia Evangelica",
+          "address": "Lago Huillinco 1261, 7910840 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdaf",
+          "name": "Iglesia Evangelica",
+          "address": "Río Baker 6608, Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd50",
+          "name": "Iglesia evangélica",
+          "address": "Av. de la Victoria, Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcc58",
+          "name": "Iglesia Evangelica",
+          "address": "Cabo Gutiérrez 2818, 8830619 La Pintana, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd4f",
+          "name": "Iglesia Evangelica",
+          "address": "Kivi 733, 9290569 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdc2",
+          "name": "Iglesia Evangelica",
+          "address": "El Abanico 2183, 7940472 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccaf",
+          "name": "Iglesia Evangelica",
+          "address": "Rodrigo de Quiroga 673, 8051057 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd4d",
+          "name": "Iglesia Evangelica",
+          "address": "Las Golondrinas 3118, 9293365 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd66",
+          "name": "Iglesia Evangelica",
+          "address": "Pocuro 5751-5771, 9273990 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccc4",
+          "name": "Iglesia evangélica",
+          "address": "Eyzaguirre 18, 8070783 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af73337ab7010069b589f5d",
+          "name": "Iglesia Evangelica",
+          "address": "San Francisco 2639, 8900028 San Miguel, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af7333bab7010069b589f9b",
+          "name": "Iglesia Evangelica",
+          "address": "Combarbalá 458, 8780686 La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJcQvahjvbYpYReEeluPAcbVw",
+      "name": "4 Iglesia Evangelica Aliancista",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJW-Nqg2_bYpYRApO6R2ADKxM",
+      "name": "Iglesia - IVES Santiago",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJj7S0MADbYpYROc5NdINtf78",
+      "name": "Mision pentecostal apostolica iglesia san lucas",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJBWBTCgDbYpYRhuORM5pgNU4",
+      "name": "Ministerio Evangelistico Pentecostal “El Poder De La Sangre”",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJsS2LIQDbYpYRZeJRnZQjlRw",
+      "name": "Iglesia cristiana pentecostal de la restauración",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJVdfXXADbYpYRepaXyYT5ztI",
+      "name": "Iglesia Unida Metodista Pentecostal 1° de la Granja",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJYedCRgDbYpYR8tKtRsXjFCA",
+      "name": "Parroquia San Antonio de Padua, Sur Iglesia de Santigo de Chile",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ3XV-z0XbYpYRMCkfCFizZn4",
+      "name": "IGLESIA BAUTISTA LA ESPERANZA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ62esUADbYpYRxeVHTpy8jVE",
+      "name": "Capilla Sagrados Corazones",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJUTtPwYvaYpYRAE3xt3_A63o",
+      "name": "Templo Evangelico",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "423f60b82a3b98f3cac4b46b",
+          "name": "Templo Evangelico",
+          "address": "Libertad 98, 8350601 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce37",
+          "name": "Templo Evangelico",
+          "address": "Av. El Valle 6394, 7910000 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcead",
+          "name": "Templo Evangelico",
+          "address": "Javiera Salas 4181, 9160280 Santiago, Estación Central, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af73340ab7010069b589fdf",
+          "name": "Templo Evangelico",
+          "address": "C. J 267, La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJARcpDxPaYpYR7fxsSWmnKUY",
+      "name": "Iglesia Unida Metodista Pentecostal San Ramón Emanuel",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJO9SSqmPaYpYREqaUlLklPY8",
+      "name": "Iglesia del Nazareno San Ramon",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJ8wzEYWvaYpYRonnw5WMwLuU",
+      "name": "Iglesia Evangélica de Cristo San Ramón",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJ-VU6EwDbYpYRFBG6Km1eBT4",
+      "name": "Iglesia Ministerio Evangelistico Pentecostal “El Poder De La Sangre”",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJYYxxRQDbYpYRGiWFFwjS7RY",
+      "name": "Iglesia Metodista Pentecostal La Cisterna - Templo San Ramón",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJAVSzyGXaYpYR9zOvKs9s4rM",
+      "name": "Iglesia Cristiana",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "cab51ad65cc554025babd615",
+          "name": "Iglesia cristiana",
+          "address": "Pedro Lagos 1009, 8360688 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f2b",
+          "name": "Iglesia Cristiana",
+          "address": "Del Arquitecto 58, 8163184 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdd3",
+          "name": "Iglesia Cristiana",
+          "address": "C. Diecinueve 1205, Peñalolén, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJs7y4XFvDYpYRFtgxRO_hlw0",
+      "name": "Iglesia Metodista Pentecostal De Maipu",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ56MEBVDDYpYRfLQAy1TNH9c",
+      "name": "Iglesia Cristiana Pentecostal",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6aebf9401f4bf3f7e13bccd1",
+          "name": "Iglesia Cristiana Pentecostal",
+          "address": "Alonso Toro 705, 8050471 San Bernardo, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJq8We3KjEYpYRANvD_cV-cjk",
+      "name": "Iglesia Pentecostal",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6ae940fce2ded43275043e3a",
+          "name": "Iglesia Pentecostal",
+          "address": "Lago Chungará 9089, 8271714 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043e56",
+          "name": "Iglesia Pentecostal",
+          "address": "Limache 476, 8252003 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ea3",
+          "name": "Iglesia Pentecostal",
+          "address": "Isla Morelos 8684, 8790876 La Granja, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f04",
+          "name": "Iglesia Pentecostal",
+          "address": "Lago Lanalhue 891, 8220448 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f59",
+          "name": "Iglesia Pentecostal",
+          "address": "Historiador Jaime Eyzaguirre Gutiérrez 2190, 7810125 Macul, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f5a",
+          "name": "Iglesia Pentecostal",
+          "address": "Irán 2742, 7810717 Macul, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043fbf",
+          "name": "Iglesia Pentecostal",
+          "address": "Cordillera 11310, 8301332 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccae",
+          "name": "Iglesia Pentecostal",
+          "address": "Martín de Solís 14942, 8053680 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccad",
+          "name": "Iglesia Pentecostal",
+          "address": "Pje. Seis 2810, 8080715 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccb8",
+          "name": "IGLESIA PENTECOSTAL",
+          "address": "América 0230, 8070646 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd5d",
+          "name": "Iglesia Pentecostal",
+          "address": "Av. El Conquistador 2180, 9274060 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdca",
+          "name": "Iglesia Pentecostal",
+          "address": "Q de Aroma 1781, 7911645 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccac",
+          "name": "Iglesia Pentecostal",
+          "address": "Francisco de Villagra 687, 8050725 San Bernardo, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJ56EjYwDDYpYRS48Q8V_dnTM",
+      "name": "Iglesia Pentecostal Camino Al Cielo",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJweZQrQTdYpYRqQkC71isa-8",
+      "name": "Iglesia Unida Metodista Pentecostal Cerrillos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJF_8Teq7cYpYRgkz2An2fxHg",
+      "name": "Iglesia De Dios Pentecostal",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6aebf9401f4bf3f7e13bccdc",
+          "name": "Iglesia de Dios Pentecostal",
+          "address": "Ottawa 986, 8050000 San Bernardo, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJfzL7GrLcYpYRQbUBiktRXUg",
+      "name": "Local Villa México IEP Maipú",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ7yJ7lETFYpYROXEw0TuFAfM",
+      "name": "Clase Cerrillos, PRIMP CATEDRAL EVANGELICA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJu7wHRavcYpYReVnPE5TppCc",
+      "name": "Iglesia Evangelica",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "59c19230a609ebc8616726e9",
+          "name": "Iglesia evangelica",
+          "address": "Almte. Barroso 915, 8340112 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "1a518652ebdb255ebe8063dd",
+          "name": "Iglesia Evangelica",
+          "address": "Mario Kreutzberger 1546, 8340267 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043e79",
+          "name": "Iglesia Evangelica",
+          "address": "Bahía Catalina 10854, 8310661 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ea7",
+          "name": "Iglesia Evangélica",
+          "address": "Padre Juan Meyer 8217, 8790267 La Granja, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043eba",
+          "name": "Iglesia Evangelica",
+          "address": "Bahía Catalina 10583, 8800984 La Granja, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ecf",
+          "name": "Iglesia Evangelica",
+          "address": "Central Ote. 551, 8300556 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ed1",
+          "name": "Iglesia Evangelica",
+          "address": "Manutara 10384, 8250927 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f17",
+          "name": "Iglesia Evangelica",
+          "address": "Los Espinos 155, 8190112 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f2c",
+          "name": "Iglesia Evangelica",
+          "address": "Colombia 71, 8150000 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f40",
+          "name": "Iglesia Evangélica",
+          "address": "Sta. Elena 181, 8180923 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f4e",
+          "name": "Iglesia Evangelica",
+          "address": "Carlos Aguirre Luco 2845, 8205873 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043fcf",
+          "name": "Iglesia Evangelica",
+          "address": "Tecnóloga Médica Reinalda del Carmen Pereira Pl. 6089, 7820869 Macul, La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd7c",
+          "name": "Iglesia evangélica",
+          "address": "4 Poniente 0300, 9280200 Santiago, Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcddb",
+          "name": "Iglesia Evangelica",
+          "address": "Lago Huillinco 1261, 7910840 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdaf",
+          "name": "Iglesia Evangelica",
+          "address": "Río Baker 6608, Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd50",
+          "name": "Iglesia evangélica",
+          "address": "Av. de la Victoria, Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcc58",
+          "name": "Iglesia Evangelica",
+          "address": "Cabo Gutiérrez 2818, 8830619 La Pintana, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd4f",
+          "name": "Iglesia Evangelica",
+          "address": "Kivi 733, 9290569 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdc2",
+          "name": "Iglesia Evangelica",
+          "address": "El Abanico 2183, 7940472 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccaf",
+          "name": "Iglesia Evangelica",
+          "address": "Rodrigo de Quiroga 673, 8051057 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd4d",
+          "name": "Iglesia Evangelica",
+          "address": "Las Golondrinas 3118, 9293365 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd66",
+          "name": "Iglesia Evangelica",
+          "address": "Pocuro 5751-5771, 9273990 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccc4",
+          "name": "Iglesia evangélica",
+          "address": "Eyzaguirre 18, 8070783 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af73337ab7010069b589f5d",
+          "name": "Iglesia Evangelica",
+          "address": "San Francisco 2639, 8900028 San Miguel, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af7333bab7010069b589f9b",
+          "name": "Iglesia Evangelica",
+          "address": "Combarbalá 458, 8780686 La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJST43PlLDYpYRl_knHIqy3fU",
+      "name": "Centro Cristiano Cerrillos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJAztklbLcYpYR_0w6orRWico",
+      "name": "Iglesia Evangelica",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "59c19230a609ebc8616726e9",
+          "name": "Iglesia evangelica",
+          "address": "Almte. Barroso 915, 8340112 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "1a518652ebdb255ebe8063dd",
+          "name": "Iglesia Evangelica",
+          "address": "Mario Kreutzberger 1546, 8340267 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043e79",
+          "name": "Iglesia Evangelica",
+          "address": "Bahía Catalina 10854, 8310661 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ea7",
+          "name": "Iglesia Evangélica",
+          "address": "Padre Juan Meyer 8217, 8790267 La Granja, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043eba",
+          "name": "Iglesia Evangelica",
+          "address": "Bahía Catalina 10583, 8800984 La Granja, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ecf",
+          "name": "Iglesia Evangelica",
+          "address": "Central Ote. 551, 8300556 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ed1",
+          "name": "Iglesia Evangelica",
+          "address": "Manutara 10384, 8250927 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f17",
+          "name": "Iglesia Evangelica",
+          "address": "Los Espinos 155, 8190112 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f2c",
+          "name": "Iglesia Evangelica",
+          "address": "Colombia 71, 8150000 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f40",
+          "name": "Iglesia Evangélica",
+          "address": "Sta. Elena 181, 8180923 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f4e",
+          "name": "Iglesia Evangelica",
+          "address": "Carlos Aguirre Luco 2845, 8205873 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043fcf",
+          "name": "Iglesia Evangelica",
+          "address": "Tecnóloga Médica Reinalda del Carmen Pereira Pl. 6089, 7820869 Macul, La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd7c",
+          "name": "Iglesia evangélica",
+          "address": "4 Poniente 0300, 9280200 Santiago, Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcddb",
+          "name": "Iglesia Evangelica",
+          "address": "Lago Huillinco 1261, 7910840 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdaf",
+          "name": "Iglesia Evangelica",
+          "address": "Río Baker 6608, Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd50",
+          "name": "Iglesia evangélica",
+          "address": "Av. de la Victoria, Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcc58",
+          "name": "Iglesia Evangelica",
+          "address": "Cabo Gutiérrez 2818, 8830619 La Pintana, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd4f",
+          "name": "Iglesia Evangelica",
+          "address": "Kivi 733, 9290569 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdc2",
+          "name": "Iglesia Evangelica",
+          "address": "El Abanico 2183, 7940472 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccaf",
+          "name": "Iglesia Evangelica",
+          "address": "Rodrigo de Quiroga 673, 8051057 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd4d",
+          "name": "Iglesia Evangelica",
+          "address": "Las Golondrinas 3118, 9293365 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd66",
+          "name": "Iglesia Evangelica",
+          "address": "Pocuro 5751-5771, 9273990 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccc4",
+          "name": "Iglesia evangélica",
+          "address": "Eyzaguirre 18, 8070783 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af73337ab7010069b589f5d",
+          "name": "Iglesia Evangelica",
+          "address": "San Francisco 2639, 8900028 San Miguel, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af7333bab7010069b589f9b",
+          "name": "Iglesia Evangelica",
+          "address": "Combarbalá 458, 8780686 La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJ_7sCYgDFYpYRlKxWAhFCx0c",
+      "name": "Iglesia Cristiana Ahava",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ3dSq9K_DYpYR0pqnR7CpBf0",
+      "name": "Iglesia Centro Cristiano Mundial Cerrillos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ21gLXFPDYpYRyq0-wyVCZfo",
+      "name": "Iglesia Del Señor",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6aebf9401f4bf3f7e13bcd06",
+          "name": "Iglesia Del Senor",
+          "address": "Los Heliotropos 678, 8070423 San Bernardo, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJm5cRKXPDYpYREoOANX821gA",
+      "name": "Iglesia Evangélica IEAP",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJq5DqgLbcYpYRqM02t6gbGiI",
+      "name": "Iglesia Adventista del Séptimo Día - VILLA MÉXICO",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJqdra7LPcYpYRPDX69ptC0Cc",
+      "name": "Parroquia Nuestra Señora de La Reconciliación",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJqZmCQanEYpYRjFgj94GOg4U",
+      "name": "Iglesia Adventista del Séptimo Día - CERRILLOS",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ5RA1UmfDYpYRtfJWTG5n_T8",
+      "name": "Capilla Jesús Agua Viva",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJY5uXUMDdYpYR9uMlZmqartQ",
+      "name": "IGLESIA DE ADORACIÓN Y GRACIA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJayXQJMHEYpYRKbXNbTDIzow",
+      "name": "Iglesia Pentecostal Nueva Vida En Cristo",
+      "action": "existing",
+      "reason": "place_id",
+      "target": "6aebf9401f4bf3f7e13bce67",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJLSOMHKPFYpYRP1Doc9vPMP4",
+      "name": "IGLESIA de la FAMILIA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJKTDaJADDYpYRzyI1uqQ19Lc",
+      "name": "Iglesia Emanuel Pentecostés",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJPzfZP8fEYpYRHe42w-JeJ78",
+      "name": "Clase Buzeta, PRIMP CATEDRAL EVANGELICA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ2RagYwDDYpYRh3iiyaZmRvQ",
+      "name": "iglesia cristiana Jehová Jireh icpg",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ0dWyNQDDYpYRQ8wGFSeZFF8",
+      "name": "Iglesia IBOP",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJPeF-QQDDYpYRtnb6j01f4x8",
+      "name": "Iglesia Adventista del Séptimo Día - LOS PRESIDENTES",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJE8HVXUXDYpYRJG77BsJGp_I",
+      "name": "Ejercito Evangelico Mundial Iglesia Cerrillos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJJZs63N3DYpYRs7nvbNZ6ftA",
+      "name": "Tabernáculo Siete Voces Vivas",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJf0P8eADdYpYR1gRpcam1KTg",
+      "name": "Iglesia Familia de Dios",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJKxgKGO3bYpYRaoPiaGtwrpQ",
+      "name": "Iglesia Bautista \"Dios de Gracia\"",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJcwkWkrbcYpYR0LcM5RmCcfE",
+      "name": "Iglesia Alianza Cristiana y Misionera de Cerrillos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJdav9eV3bYpYRxczCuUSm1mE",
+      "name": "Iglesia Beraca",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJNeOctCzbYpYRsd7jP1g_tq0",
+      "name": "BETEL, Iglesia Bautista",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJcSi3GlDDYpYRrYBbpY_Q1Do",
+      "name": "Templo Belén Cerrillos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJkb0WPAjQYpYRd69-4hMiBKY",
+      "name": "Iglesia Cristo Tu Única Esperanza",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "draft",
+      "candidates": [
+        {
+          "id": "6aebf9401f4bf3f7e13bce2b",
+          "name": "Iglesia Cristo tu única esperanza",
+          "address": "C. 146 6712, 7911804 Peñalolén, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJG4DtFazdYpYR9Vg76eCyYnA",
+      "name": "Iglesia Casa Estudio Bíblico",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJW6kNXFPDYpYRwWn9ADhY55k",
+      "name": "Templo Evangelico",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "423f60b82a3b98f3cac4b46b",
+          "name": "Templo Evangelico",
+          "address": "Libertad 98, 8350601 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce37",
+          "name": "Templo Evangelico",
+          "address": "Av. El Valle 6394, 7910000 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcead",
+          "name": "Templo Evangelico",
+          "address": "Javiera Salas 4181, 9160280 Santiago, Estación Central, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af73340ab7010069b589fdf",
+          "name": "Templo Evangelico",
+          "address": "C. J 267, La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJx4vcqDrDYpYRfNpQ-VZWAYk",
+      "name": "Templo Rescatando Lo Perdido",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJb9ySgRXDYpYRLwRKAhPkXo0",
+      "name": "Iglesia CristianaTemplo Adonai",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJNSSjTADDYpYRyMDma9GWXSU",
+      "name": "IMPCH CERRILLOS",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJiw3a2KXFYpYR7QGkU-SLGrc",
+      "name": "Local Buzeta IEP Sargento Aldea",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ31d4wcbEYpYR6xfLzVP_-H4",
+      "name": "Parroquia San Juan De Dios",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJlWSg-rrEYpYRDqvYK2zW0LU",
+      "name": "Comunidad Cristiana Camino De Vida",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJ_eGaO67cYpYR7MZLz_6H_Tw",
+      "name": "Capilla Cristo Peregrino",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6aebf9401f4bf3f7e13bce36",
+          "name": "Capilla Cristo Peregrino",
+          "address": "Perú 2450, 7920817 Santiago, Peñalolén, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJTzT7TcjDYpYR7zYQZPW9mTk",
+      "name": "Iglesia Ejército Evangelista Pentecostés",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJuZWgAgDdYpYRftoblPzRKdU",
+      "name": "Templo tiempo de gloria cerrillos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJFXJvKADDYpYR-n-bnsMJ3VU",
+      "name": "\"VyS\" Ministerio restaurador",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ52-gp7LcYpYRZZw9KAZ2GF4",
+      "name": "Capilla El Divino Maestro",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJGxQ-UbjEYpYRTHvQ9Qaq_4Q",
+      "name": "Congregacion Pequena Obra de la Divina Providencia",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJvVHrSgDdYpYR3itxzwYe0h4",
+      "name": "Templo Maipú",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJRfd5narcYpYRQ1YJbgBEan8",
+      "name": "Capilla San José",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6aebf9401f4bf3f7e13bcd2a",
+          "name": "Capilla San José",
+          "address": "Fernández Concha 700, 7591538 Las Condes, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af7333fab7010069b589fcf",
+          "name": "Capilla San José",
+          "address": "Cordillera de Los Andes 222, La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJV0KoGlTbYpYRQfv7gOSSfqI",
+      "name": "Parroquia San José Benito Cottolengo",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJk9OYCajcYpYRl51Kzj7PStc",
+      "name": "Parroquia San Francisco Javier",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJOXgG95nDYpYR8G4821gwbEw",
+      "name": "Iglesia de Dios Vivos en el Desierto",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJP-tXcKrcYpYR0pIzKzu-nn4",
+      "name": "Congregacion Pequena Obra de la Divina Providencia",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJI8KWCrLEYpYRgSd7n9W57PY",
+      "name": "Capilla Nuestra Señora de Loreto",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJqwvwPlLDYpYReL61b4mjhNo",
+      "name": "Encuentros de Vida",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJOTZJ29jDYpYRJdndM8KeOJs",
+      "name": "Templo Cerrillos IAP",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJbUDsgQjFYpYREhZsndfVIzw",
+      "name": "Local Cerrillos IEP Sargento Aldea",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJgebDmbrEYpYRbUF0JYf77DY",
+      "name": "Capilla Sagrado Corazon De Jesus",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6af73341ab7010069b589fe8",
+          "name": "Capilla Sagrado Corazón De Jesús",
+          "address": "Benjamin Subercaseaux 154, 8800731 La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJj9G6qk3DYpYRp3xSdUDF9YE",
+      "name": "Capilla El Redentor",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJgbMdEIHDYpYReClIuTx915U",
+      "name": "Capilla San Enrique",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ2-79c07DYpYRVnzcrdMnCoc",
+      "name": "ipetri cerrilos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJm_vV0fvPYpYR_2oRmpjEmPU",
+      "name": "Iglesia Cristo Redentor Vitacura",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJ61gRYADPYpYRFOfRwJE7ul4",
+      "name": "Iglesia San Juan Evangelista Calle Lira 428",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJueWs45nPYpYRDwYpjx0b0GI",
+      "name": "Capilla Nuestra Señora del Dorado (Parroquia Nuestra Señora de Las Mercedes)",
+      "action": "existing",
+      "reason": "place_id",
+      "target": "6aebf9401f4bf3f7e13bcd26",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJT3Hmv0vJYpYR9AvPpzQHiq0",
+      "name": "Iglesia La Viña Vitacura - Chile",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ__9vGDbJYpYRaGL4Kn8gSLk",
+      "name": "Iglesia SSCC Manquehue",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJZ2kCWwDPYpYRc2u7foNbqEw",
+      "name": "Comunidad Bautista Vitacura",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJgZ27xNXOYpYRVMBFhTnFKIQ",
+      "name": "Iglesia Evangélica Luterana San Pablo",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJfzoIos3OYpYRzs0xj0XzWKA",
+      "name": "Iglesia del Nazareno",
+      "action": "existing",
+      "reason": "place_id",
+      "target": "6aebf9401f4bf3f7e13bcd28",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJKc424S7PYpYRVEmYHTPBC4M",
+      "name": "Iglesia Cristiana La Viña Del Padre",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJ1wuh2SnPYpYRcXheQsK4CNM",
+      "name": "Capilla Nuestra Senora De La Merced",
+      "action": "existing",
+      "reason": "place_id",
+      "target": "6aebf9401f4bf3f7e13bcd35",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ32ahOy_JYpYRGEMNt9mwM88",
+      "name": "Capilla Colegio St. George",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJEU8gesXIYpYRe7iuHPWJPSQ",
+      "name": "Parroquia San Francisco de Sales",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJacI6T9PIYpYR3HQ-4gKGXVA",
+      "name": "Parroquia San Juan Apóstol de Vitacura",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJq-KNBwDPYpYRtC0oKTgqPJk",
+      "name": "Awaken Santiago",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJkUW6ey3JYpYRk6PhlN3Rssg",
+      "name": "Parroquia Nuestra Señora de Las Mercedes, Los Castaños",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJ5360CDfPYpYRzetpE0PoKY8",
+      "name": "Parroquia de la Inmaculada Concepción",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJjcb2fQDPYpYRoSqrsuqN9Os",
+      "name": "Parroquia CSPN",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJbZV5c8vOYpYRwFLTDb1OX40",
+      "name": "Capilla El Dorado",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJE4PFc2vGYpYR25YIKMVko90",
+      "name": "Iglesia Corporacion Cristiana Pentecostal",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJJbN5KADFYpYRpf8XHQeBxNw",
+      "name": "Iglesia Unida Metodista Pentecostal Recoleta - Hoy es tu Tiempo",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJz8wPVmrGYpYRFFU4LjjKRac",
+      "name": "Iglesia Central Evangelica Pentecostal",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ9R1xCpXFYpYR_V5FC8SbVw4",
+      "name": "Congregacion de la Iglesia Presbiteriana Coreana de Chile",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJryDBjOPFYpYRndx512VvSV4",
+      "name": "Maranata iglesia presbiteriana",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJlUXDzBbFYpYRFM4zuusytP8",
+      "name": "Iglesia Presbiteriana Vida en Cristo",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ6eJ5UwDHYpYRt6QHCYcB_zU",
+      "name": "Corporación Iglesia Pentecostal Filadelfia Primera de Chile Templo Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJrYKCNgDHYpYR4R90FM9Gnkk",
+      "name": "Iglesia Unida Metodista Pentecostal El Triunfo",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJO7hQKPzFYpYRj8KYS8O6AYE",
+      "name": "Iglesia Metodista Pentecostal",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6ae940fce2ded43275043e61",
+          "name": "Iglesia Metodista Pentecostal",
+          "address": "Pje Tres 655, La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043e8b",
+          "name": "iglesia metodista pentecostal",
+          "address": "Maria Elena 830, 8310890 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f2e",
+          "name": "Iglesia Metodista Pentecostal",
+          "address": "Pedro Córdova 3851, 8167531 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce62",
+          "name": "Iglesia Metodista Pentecostal",
+          "address": "Fernando Yungue 1725, 9160717 Santiago, Estación Central, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdcc",
+          "name": "Iglesia Metodista Pentecostal",
+          "address": "Los Chilotes 1946, 7920316 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce69",
+          "name": "Iglesia Metodista Pentecostal",
+          "address": "Los Valles 5112, Santiago, Estación Central, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd5b",
+          "name": "Iglesia Metodista Pentecostal",
+          "address": "Av. Portales 2099, 9271262 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccab",
+          "name": "Iglesia Metodista Pentecostal",
+          "address": "Enrique Madrid Osorio 49, 8050000 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce68",
+          "name": "iglesia metodista pentecostal",
+          "address": "Yelcho 5818, Estación Central, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af7333cab7010069b589fa2",
+          "name": "Iglesia Metodista Pentecostal",
+          "address": "Totoralillo 1275, 8800195 Peñalolén, La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJW0xZiPrFYpYRUUo0X3_JJB0",
+      "name": "Iglesia Adventista del Séptimo Día - VALDIVIESO",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJG7WDv_DFYpYRjvTNfXCn6wU",
+      "name": "Iglesia Evangelista",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJcYWauPDFYpYRg30m1iawsYY",
+      "name": "Iglesia Betesda Asambleas De Dios de Child",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ2btNF5_FYpYRjnXjxdC_Fss",
+      "name": "Iglesia Pentecostal Evangélica Unidos con Dios .UCD, MISTERIO UCD",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJK8qIIgDFYpYRhsloC6YtzA0",
+      "name": "Clase El Roble, PRIMP CATEDRAL EVANGELICA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ8f1mpuPFYpYRgvOL1MGNRFo",
+      "name": "IEP Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJR8vUt-3FYpYRP_K9uhzsxJE",
+      "name": "Iglesia Bautista",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6ae940fce2ded43275043ee6",
+          "name": "Iglesia Bautista",
+          "address": "De Los Metales 1520, 8150640 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043eea",
+          "name": "Iglesia Bautista",
+          "address": "Coquimbo 699, 8210198 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcc6d",
+          "name": "Iglesia Bautista",
+          "address": "Los Cipreses 2399, 8840136 La Pintana, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcc6e",
+          "name": "Iglesia Bautista",
+          "address": "Bernardino Parada 913, La Pintana, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJHRdc2L7HYpYRYNBkU-F8xiE",
+      "name": "Iglesia Bautista Independiente Betesda Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJm0vCPgDFYpYRSQEOhfAt8Vo",
+      "name": "IPUNJE RECOLETA (Iglesia pentecostal unida del nombre de Jesus)",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJPePRMUvOYpYR0uS3INr5aO8",
+      "name": "Iglesia Misión Buenas Nuevas de Santiago, Chile.",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJEyOhE5bHYpYRuVuYavbO4Uk",
+      "name": "Iglesia",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "c3c1808eb2def60de1efd7b6",
+          "name": "Iglesia",
+          "address": "Moneda 2454, 8350581 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "b93daede679fedc688291c46",
+          "name": "Iglesia",
+          "address": "Gral Mackenna 1923, 8360428 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "208011bb51d4bd393712fd4f",
+          "name": "Iglesia",
+          "address": "Eleuterio Ramírez 864, 8330392 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "7e23379976b124cffa1ae8a5",
+          "name": "Iglesia",
+          "address": "Rogelio Ugarte 1115, 8360029 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "8fa98e50ff7cdc70eb8b0584",
+          "name": "Iglesia",
+          "address": "Nueva de Valdés 957, 8330892 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043e6c",
+          "name": "Iglesia",
+          "address": "Los Rayos del Sol 1982-1912, 8270687 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043ea2",
+          "name": "Iglesia",
+          "address": "Apolo 9375, 8250154 La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f01",
+          "name": "Iglesia",
+          "address": "Andalién 466, Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f24",
+          "name": "Iglesia",
+          "address": "Luis Matte Larraín 1000, 8150215 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f29",
+          "name": "Iglesia",
+          "address": "Marcos Pérez 46, 8163179 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f31",
+          "name": "Iglesia",
+          "address": "Juanita Aguirre 430, Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f32",
+          "name": "Iglesia",
+          "address": "Abate Molina 175, 8163177 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f3b",
+          "name": "Iglesia",
+          "address": "Janequeo 1015, 8163111 Puente Alto, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f8f",
+          "name": "iglesia",
+          "address": "Los Olmos 3160, 7810467 Macul, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce24",
+          "name": "Iglesia",
+          "address": "C. 145 6767, 7911782 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdf3",
+          "name": "Iglesia",
+          "address": "La Rompiente 2401, Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcc57",
+          "name": "Iglesia",
+          "address": "El Lilén 14068, 8831084 La Pintana, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcda1",
+          "name": "Iglesia",
+          "address": "Astro Rey 543, 9273650 Maipú, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce06",
+          "name": "Iglesia",
+          "address": "Salomón Corvalán 9527, 7911648 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdd2",
+          "name": "Iglesia",
+          "address": "Roca Viva 9814, 7910944 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce0f",
+          "name": "Iglesia",
+          "address": "San Luis de Macúl 5434, 7930867 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdfb",
+          "name": "Iglesia",
+          "address": "Pedro Rico 6055, 7910153 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccd3",
+          "name": "Iglesia",
+          "address": "Robert Kennedy 210, 8080803 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce2a",
+          "name": "Iglesia",
+          "address": "C. 137 B 6571, 7911723 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdc3",
+          "name": "Iglesia",
+          "address": "C. 465 5427, 7930487 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcddf",
+          "name": "Iglesia",
+          "address": "Las Torres 1037, Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcca7",
+          "name": "Iglesia",
+          "address": "Paso Drake 13650, 8050782 San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcde5",
+          "name": "Iglesia",
+          "address": "Los Pehuenches 9931, 7911607 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce25",
+          "name": "Iglesia",
+          "address": "C. 141 958, 7910362 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcc77",
+          "name": "Iglesia",
+          "address": "El Arrayán 13195, La Pintana, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd31",
+          "name": "Iglesia",
+          "address": "Esteban Dell'orto, 7570106 Las Condes, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce33",
+          "name": "Iglesia",
+          "address": "C. Siete A 1567, Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce5c",
+          "name": "iglesia",
+          "address": "Luis Infante Cerda 5484, 9180714 Santiago, Estación Central, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdd8",
+          "name": "Iglesia",
+          "address": "Pablo Neruda 2181, Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd30",
+          "name": "Iglesia",
+          "address": "Av. Apoquindo 7232, 7571731 Las Condes, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce18",
+          "name": "Iglesia",
+          "address": "Coronados 2409, 7920547 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bccd4",
+          "name": "Iglesia",
+          "address": "Cam. Padre Hurtado 15493, San Bernardo, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcddd",
+          "name": "Iglesia",
+          "address": "Av. Diag. Las Torres 1000, 7910734 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcdf2",
+          "name": "Iglesia",
+          "address": "Desembocadura 6189, 7920571 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcc93",
+          "name": "Iglesia",
+          "address": "Las Parcelas 10886, La Pintana, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd19",
+          "name": "Iglesia",
+          "address": "Los Fiordos 917, Las Condes, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce1c",
+          "name": "Iglesia",
+          "address": "Cunas 6698, 7920454 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce34",
+          "name": "Iglesia",
+          "address": "C. 137 B 6494, 7910223 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce7c",
+          "name": "Iglesia",
+          "address": "Embajador Quintana 4503, 9170157 Santiago, Estación Central, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af73338ab7010069b589f63",
+          "name": "Iglesia",
+          "address": "San Nicolás 1392, 8920057 San Miguel, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6af7333fab7010069b589fd1",
+          "name": "Iglesia",
+          "address": "Florencia 6695-6789, 8780422 La Granja, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJp0c1yzbHYpYRvvxio0zk9n8",
+      "name": "Iglesia Adventista VILLA RECOLETA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJT9bgiZLHYpYRrVs-Oij_lGs",
+      "name": "Pedro Donoso IEP Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ7bblxnbGYpYRHdA102P3urY",
+      "name": "Centro Cristiano",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJhxBvOHLGYpYRPt5nzogO6FI",
+      "name": "Iglesia San Miguel",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ9YNJlwrGYpYRkCieipA44Ls",
+      "name": "Parroquia San Alberto de Sicilia",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJzel-R3PGYpYRQJ6_cDI48qE",
+      "name": "CIEV - Iglesia La Serena",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJjcq8YwDHYpYRiqCp0L5k6AA",
+      "name": "Iglesia de Dios Ríos de Agua Viva para Jesús Cristo",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJTxDsI3HGYpYRxIz7XtMYBxI",
+      "name": "Capilla Santa Elena",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6ae940fce2ded43275043f97",
+          "name": "Capilla Santa Elena",
+          "address": "Jorge Quevedo 5459, 7820821 Macul, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJ3QaQRQTHYpYRg9mKgoqruhw",
+      "name": "Iglesia Cristiana \"El Señor es con Nosotros\"",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJyZM8LozHYpYRFIvf7fcJW7w",
+      "name": "Iglesia MIP - Lo Aranguiz",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJFSRd_GrGYpYRChEsvW-hn2w",
+      "name": "Iglesia Adventista del Séptimo Día - GETSEMANÍ",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJZQG1HgDHYpYRaKaLr-DvxGI",
+      "name": "Templo Betel",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJO0KEvnLGYpYRgQY7qYlYc28",
+      "name": "Iglesia Cuadrangular Villa Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJVY0IBG_GYpYR4QsclJTy9x4",
+      "name": "Iglesia Asamblea De Dios",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJwfl7vWnGYpYRk8R-BAa2re8",
+      "name": "Capilla San Jorge",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJt1ztoxTGYpYR6H7VIoomZek",
+      "name": "Iglesia Los Olivos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJwaA4s-LHYpYRd0ooDQQCpVE",
+      "name": "IGLESIA BAUTISTA RECOLETA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJEU5HPwDHYpYRtqaxnOUcM-g",
+      "name": "Iglesia Emmanuel",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJK389jZfHYpYRpsWdVnP_7lQ",
+      "name": "Espacio Iglesia",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJW1U_OADHYpYRk77ZXLWTQUM",
+      "name": "Iglesia Cristiana Monte de Sion Chile",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJt3yYWiTHYpYRxJcGUk7PnXU",
+      "name": "Iglesia Jesus a las Naciones",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJxSaMbgDHYpYRD5e8QTgT3vA",
+      "name": "Grupo \"amor de verdad\" NA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJTUC4bWvGYpYRZVrLx3TPEDQ",
+      "name": "Capilla Emmanuel",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJb9eVOgDFYpYROV9MTdY8lXw",
+      "name": "Iglesia Cristiana Efata",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJbSxqkUDHYpYRwioFJ8fSOc0",
+      "name": "Local Alfredo Rosende IEP Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJY7fIlRTGYpYRqcW6dy07kW8",
+      "name": "Parroquia Santos Apóstoles",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJxfKSeQDFYpYRl3qge_dvvtU",
+      "name": "Remanente Escogido Chile Zona 3 Oivos",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJiSg4XwDFYpYRWlY-lwyTZoo",
+      "name": "Iglesia sal",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJjdlMIgDFYpYRyUSfhRWsQWk",
+      "name": "iglesia movimiento misionero mundial Barranca",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJVcpB7ybFYpYRIduRnD5jdJk",
+      "name": "Clase Vega Central",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJexg6LpTFYpYR9O0LhefNhbM",
+      "name": "IGLESIA DE DIOS LA PROFECIA",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJecMlaUDFYpYRGq1FoEchSGc",
+      "name": "Iglesia Siloé A Las Naciones Vega Central",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJL7L4mOrFYpYRNTb-cGcsIdM",
+      "name": "Iglesia La Viñita",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJtz_yx73FYpYRDd3ka09lT7U",
+      "name": "Santuario Recoleta Franciscana",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJtz_yx73FYpYRArG0Xvg_BkA",
+      "name": "Iglesia y Convento de la Recoleta Franciscana",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJyRnsSZbFYpYRnjxCSfKKAvY",
+      "name": "Iglesia de Santa Filomena",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ9y8u5pbFYpYR73Q2shSoOrQ",
+      "name": "Iglesia Somang de Chile",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJLznh_L_FYpYRPq3yWK6IYS4",
+      "name": "Iglesia Pentecostes Dios de la Verdad",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJpT3vi-rFYpYRGK96kF-fgJ4",
+      "name": "Iglesia Metodista",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6ae940fce2ded43275043ec9",
+          "name": "Iglesia Metodista",
+          "address": "Mexico 9412, La Florida, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6ae940fce2ded43275043f80",
+          "name": "Iglesia Metodista",
+          "address": "Los Evangelistas 3768, 7830117 Macul, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJqROIBsDFYpYRw5nagySBxeI",
+      "name": "Iglesia Cristiana Refugio",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJWVUzFsDFYpYRf2oQZ9yw16A",
+      "name": "Iglesia Casa del Padre",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6ae940fce2ded43275043ec8",
+          "name": "Iglesia Casa Del Padre",
+          "address": "Estados Unidos 8724, 8241985 La Florida, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJY_G7CZrFYpYRI81hnShD0-4",
+      "name": "Iglesia Asamblea de Dios Coreana en Chile",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJVSZQaFDFYpYR1ZK0dMxRBa8",
+      "name": "Cenlimi - Distrito Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ9b36P5bFYpYRJoaU1ZtoVVk",
+      "name": "Catedral Ortodoxa San Jorge",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ22SBRZXFYpYR71wbmrDfyrI",
+      "name": "Iglesia de la Recoleta Dominica",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ8cZYSgDFYpYRqoHlE5x8QUE",
+      "name": "Comunidad Cristiana La Sal - Centro Cristiano de Desarrollo Integral",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJc-Tmf9jHYpYRbGspuUOoyUg",
+      "name": "Iglesia Adventista Pedro Donoso",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJAcpcMhTFYpYRFYgdoV-G1tM",
+      "name": "Iglesia de Dios Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJp72Ase7HYpYRaWbHPGeqYFs",
+      "name": "Iglesia Adventista del Séptimo Día Israel",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJMybNio3FYpYREPOt2s6IZBY",
+      "name": "Santuario Cerro San Cristóbal",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJ--FdTAbGYpYRioWAbOKDlpY",
+      "name": "Congregacion del Buen Pastor",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "94694eae482ab6d88ea8e09f",
+          "name": "Congregacion del Buen Pastor",
+          "address": "Enrique Mac Iver 702, 8320046 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bcd17",
+          "name": "Congregacion del Buen Pastor",
+          "address": "Callao 2975, 7550293 Las Condes, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJl8lWDgnGYpYRZjJbFSiERAE",
+      "name": "Corp Iglesia de los Adventistas del Septimo Dia",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "3ca4a4b978a07600deaa9d02",
+          "name": "Corp Iglesia De Los Adventistas Del Septimo Dia",
+          "address": "Huérfanos 2319, 8350441 Santiago, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce0e",
+          "name": "Corp Iglesia De Los Adventistas Del Septimo Dia",
+          "address": "Los Cerezos 6251, 7931090 Peñalolén, Región Metropolitana, Chile"
+        },
+        {
+          "id": "6aebf9401f4bf3f7e13bce92",
+          "name": "Corp Iglesia de los Adventistas del Septimo Dia",
+          "address": "Avda Liber Bernardo O`Higgins 5307, Of 332, 8991420 Lo Prado, Santiago, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJC9TCTgbGYpYR1_tJvE-c83g",
+      "name": "Iglesia Comunidad Santa Ana",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJBVnCOgDHYpYRovG7C6HIC4c",
+      "name": "IGLESIA NUESTRA SEÑORA DE LOS ANGELES",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJ3_HDDP7FYpYR_yOzIEeBKKM",
+      "name": "Parroquia Nuestra Señora del Carmen",
+      "action": "insert",
+      "reason": "same_name_different_or_missing_address",
+      "status": "published",
+      "candidates": [
+        {
+          "id": "6ae940fce2ded43275043f1a",
+          "name": "Parroquia Nuestra Señora del Carmen",
+          "address": "Veintisiete de Septiembre 3392, 3902, 8190029 Puente Alto, Región Metropolitana, Chile"
+        }
+      ]
+    },
+    {
+      "key": "google_maps:ChIJvbP6ErrFYpYRYxKsciLqg40",
+      "name": "Los Molles IEP Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJDWxuM5XFYpYRHjvKSBEtsUo",
+      "name": "Iglesia Bíblica Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "draft"
+    },
+    {
+      "key": "google_maps:ChIJ3wmSuUvHYpYRbAn7i7oQZDg",
+      "name": "José Miguel Carrera IEP Recoleta",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJtb99rgPHYpYRLMllGUzvuLA",
+      "name": "Iglesia IPA \"La Hermosa\"",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJmzGmqUPGYpYRMDDpMK4eIg0",
+      "name": "Templo Cristo Nuestro Pastor",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    },
+    {
+      "key": "google_maps:ChIJObmNygjFYpYReCu10sQdoCw",
+      "name": "Iglesia aposento alto, la voz de cristo",
+      "action": "insert",
+      "reason": "new_identity",
+      "status": "published"
+    }
+  ]
+}

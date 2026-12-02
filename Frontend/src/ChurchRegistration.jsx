@@ -64,23 +64,19 @@ function Tracking({ row, setRow, access, action }) {
         <strong>
           {row.noContact
             ? 'Comunicaciones detenidas'
-            : row.status === 'pending_email'
-              ? 'Tu siguiente paso: confirma tu correo'
-              : row.status === 'approved'
+            : row.status === 'approved'
                 ? 'Solicitud aprobada'
                 : row.status === 'contacted'
                   ? 'Revisa el mensaje del equipo'
-                  : row.status === 'pending_review'
+                  : ['pending_email', 'pending_review'].includes(row.status)
                     ? 'Estamos revisando tu solicitud'
                     : 'Esta solicitud ya tiene una resolución'}
         </strong>
         <p>
           {row.noContact
             ? 'Registramos tu petición de no contacto.'
-            : row.status === 'pending_email'
-              ? `Abre el correo enviado a ${row.applicant.email} y confirma con su enlace. Revisa también spam. No necesitas volver a inscribir la iglesia.`
-              : row.status === 'pending_review'
-                ? 'Por ahora no necesitas hacer nada. La confirmación del correo no sustituye la revisión de la autorización institucional.'
+            : ['pending_email', 'pending_review'].includes(row.status)
+                ? 'El equipo revisará la información de la iglesia.'
                 : row.status === 'approved'
                   ? 'Cada representante aprobado debe recibir y aceptar su propia invitación antes de obtener acceso.'
                   : 'Consulta el mensaje y los detalles de abajo.'}
@@ -97,45 +93,7 @@ function Tracking({ row, setRow, access, action }) {
       >
         Actualizar estado
       </button>
-      {row.status === 'pending_email' && !row.applicant.confirmed && !row.noContact && (
-        <>
-          <button
-            disabled={action.busy}
-            onClick={() =>
-              action.run(async () =>
-                action.setMessage(
-                  (
-                    await api('/church-registrations/recover', {
-                      method: 'POST',
-                      body: { reference: row.reference, email: row.applicant.email },
-                    })
-                  ).message,
-                ),
-              )
-            }
-          >
-            Reenviar confirmación
-          </button>
-          <details className="registration-disclosure">
-            <summary>¿Escribiste mal tu correo?</summary>
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                const email = new FormData(e.currentTarget).get('email');
-                action.run(() => respond({ action: 'change_email', email }));
-              }}
-            >
-              <label>
-                Corregir correo
-                <input type="email" name="email" required maxLength={254} />
-              </label>
-              <button disabled={action.busy}>Guardar y enviar confirmación</button>
-            </form>
-          </details>
-        </>
-      )}
-      {row.applicant.confirmed &&
-        ['pending_review', 'contacted'].includes(row.status) &&
+      {['pending_email', 'pending_review', 'contacted'].includes(row.status) &&
         !row.noContact && (
           <details className="registration-disclosure">
             <summary>Enviar información al equipo</summary>
@@ -338,7 +296,7 @@ export default function ChurchRegistration({ route, token, user, manage = false 
       ) : confirmation ? (
         <section>
           <p>
-            Abre el seguimiento de tu inscripción y confirma el correo si todavía está pendiente.
+            Abre el seguimiento para consultar el estado de tu inscripción.
             Abrir la página no consume el enlace.
           </p>
           <button

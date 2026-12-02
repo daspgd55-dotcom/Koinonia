@@ -338,11 +338,13 @@ export default function ChurchOutreach({ route }) {
           </nav>
           <div className="outreach-layout">
             <aside className="outreach-context">
-              <span>IGLESIA INVITADA</span>
+              <span>{access.registration ? 'INSCRIPCIÓN DE IGLESIA' : 'IGLESIA INVITADA'}</span>
               <h2>{access.church.name}</h2>
               <p>{location || 'Ubicación no registrada'}</p>
               <p>La iglesia está vinculada por Koinonía.</p>
-              <p></p>
+              {access.registration && <p><strong>Datos de la solicitud</strong><br />
+                {[access.registration.name, access.registration.address, access.registration.commune, access.registration.city].filter(Boolean).join(' · ')}
+              </p>}
               <p>Sesión hasta {new Date(access.expiresAt).toLocaleTimeString('es-CL')}.</p>
               {expired && (
                 <p role="status">

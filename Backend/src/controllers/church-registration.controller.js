@@ -37,8 +37,8 @@ const meaningful = (max, min, label) =>
     }, `${label}: indica información descriptiva, no letras repetidas ni texto de relleno.`);
 const authority = z
   .strictObject({
-    name: meaningful(100, 3, 'Nombre de la autoridad'),
-    role: meaningful(100, 3, 'Cargo de la autoridad'),
+    name: meaningful(100, 3, 'Nombre de la autoridad').optional(),
+    role: meaningful(100, 3, 'Cargo de la autoridad').optional(),
     email: z.union([email, z.literal('')]).default(''),
     phone: z
       .string()
@@ -174,7 +174,7 @@ exports.create = async (req, res) => {
           comments: data.comments,
           reference: require('node:crypto').randomUUID(),
           source: 'public_registration_v2',
-          status: 'pending_email',
+          status: 'pending_review',
           identityReview: { suggestedChurchId: data.suggestedChurchId },
           consents: [
             'representation_authorization',
@@ -198,26 +198,18 @@ exports.create = async (req, res) => {
       ],
       { session },
     );
-    await svc.event(row, 'received', session, { to: 'received' });
-    await svc.event(row, 'confirmation_requested', session, {
-      from: 'received',
-      to: 'pending_email',
-    });
-    const mail = await svc.prepareMail(req, row, 'confirm', row.applicant.email, session),
-      access = await svc.ticket(row, 'session', row.applicant.email, session);
+    await svc.event(row, 'received', session, { to: 'pending_review' });
+    const access = await svc.ticket(row, 'session', row.applicant.email, session);
     await row.save({ session });
-    return { row, mail, access };
+    const adminNotice = await svc.prepareAdminNotice(req, row, session);
+    return { row, access, adminNotice };
   });
-  const delivery = await svc.deliver(req, result.row._id, result.mail);
+  await svc.deliverAdminNotice(req, result.adminNotice, result.row._id);
   res.status(201);
   reply(res, {
     data: svc.publicView(result.row),
     session: result.access.raw,
-    delivery,
-    message:
-      delivery === 'failed'
-        ? 'Solicitud guardada; el envío falló. Puedes reenviarlo desde el seguimiento.'
-        : 'Solicitud recibida. Confirma el correo para iniciar la revisión.',
+    message: 'Solicitud recibida. El equipo revisará los antecedentes de la iglesia.',
   });
 };
 exports.confirm = async (req, res) => {
@@ -261,7 +253,7 @@ exports.confirm = async (req, res) => {
   reply(res, {
     data: svc.publicView(result.row),
     session: result.access.raw,
-    message: 'Correo confirmado. Puedes consultar y responder esta solicitud.',
+    message: 'Puedes consultar y responder esta solicitud.',
   });
 };
 exports.recover = async (req, res) => {
@@ -284,7 +276,7 @@ exports.recover = async (req, res) => {
     const mail = await svc.prepareMail(
       req,
       row,
-      row.applicant.confirmedAt ? 'access' : 'confirm',
+      'access',
       d.email,
       session,
     );
@@ -325,7 +317,7 @@ exports.respond = async (req, res) => {
       await Access.deleteMany({ request: row._id, kind: { $in: ['confirm', 'access'] } }).session(
         session,
       );
-      mail = await svc.prepareMail(req, row, 'confirm', d.email, session);
+      mail = await svc.prepareMail(req, row, 'access', d.email, session);
       row.provenance.push({
         field: 'applicant.email',
         source: 'applicant_correction',
@@ -333,8 +325,7 @@ exports.respond = async (req, res) => {
       });
     } else if (d.action === 'reply') {
       if (
-        !row.applicant.confirmedAt ||
-        !['pending_review', 'contacted'].includes(row.status) ||
+                !['pending_email', 'pending_review', 'contacted'].includes(row.status) ||
         !d.text
       )
         throw svc.fail('No puedes responder en el estado actual.');
@@ -386,7 +377,7 @@ exports.list = async (req, res) => {
       }),
       req.query,
     ),
-    filter = d.status ? { status: d.status } : {};
+    filter = d.status ? { status: d.status === 'pending_review' ? { $in: ['pending_email', 'pending_review'] } : d.status } : {};
   if (d.q) {
     const pattern = new RegExp(escapeSearch(d.q), 'i');
     filter.$or = [
@@ -401,7 +392,7 @@ exports.list = async (req, res) => {
       .skip((d.page - 1) * 20)
       .limit(20),
     Request.countDocuments(filter),
-    Request.aggregate([{ $group: { _id: '$status', total: { $sum: 1 } } }]),
+    Request.aggregate([{ $group: { _id: { $cond: [{ $eq: ['$status', 'pending_email'] }, 'pending_review', '$status'] }, total: { $sum: 1 } } }]),
   ]);
   reply(res, {
     data,
@@ -468,8 +459,6 @@ exports.review = async (req, res) => {
     check(row, d.version);
     if (row.anonymizedAt || row.status === 'approved')
       throw svc.fail('La solicitud ya fue resuelta.');
-    if (!row.applicant.confirmedAt && d.status !== 'closed')
-      throw svc.fail('Primero debe confirmarse el correo.');
     if (row.noContact && d.status !== 'closed')
       throw svc.fail('La persona retiró o detuvo el trámite.');
     if (d.churchId && d.newChurch) throw svc.fail('Selecciona un único destino.');
@@ -526,6 +515,76 @@ const fieldMap = {
   city: 'location.city',
   website: 'contact.website',
 };
+async function registrationDraft(row, coordinates, actor, session) {
+  if (!coordinates) throw svc.fail('Confirma coordenadas reales antes de crear el borrador.');
+  const c = new Church({
+    identification: { name: row.church.name },
+    location: {
+      address: row.church.address,
+      commune: row.church.commune,
+      city: row.church.city,
+      coordinates: { type: 'Point', coordinates: coordinates },
+    },
+    contact: { website: row.church.website || undefined },
+    createdBy: actor._id,
+    updatedBy: actor._id,
+    metadata: { dataStatus: 'draft', version: 0 },
+    representatives: [],
+    representativeRoles: [],
+  });
+  const candidates = await svc.candidates(row);
+  if (
+    candidates.some(
+      (v) =>
+        !v.metadata?.testData &&
+        v.signals.includes('Nombre coincidente') &&
+        v.signals.includes('Dirección coincidente') &&
+        v.signals.includes('Comuna coincidente'),
+    )
+  )
+    throw svc.fail(
+      'Existe una ficha con el mismo nombre y ubicación. Convalídala antes de crear otra.',
+    );
+  const key = require('node:crypto')
+    .createHash('sha256')
+    .update([row.church.name, row.church.address, row.church.commune].map(svc.norm).join('|'))
+    .digest('hex');
+  const Identity = require('../models/church-registration-identity.model');
+  if (await Identity.exists({ _id: key }).session(session))
+    throw svc.fail('Otra solicitud ya creó esta iglesia. Busca su ficha.');
+  await Identity.create([{ _id: key, request: row._id, church: c._id }], { session });
+  return c;
+}
+
+exports.queueAuthority = async (req, res) => {
+  const d = parse(z.strictObject({ version, coordinates: z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]).optional() }), req.body);
+  await Request.db.transaction(async (session) => {
+    const row = await Request.findById(requestId(req)).session(session);
+    if (row?.outreachInvitation) return;
+    check(row, d.version);
+    const contact = row.church.authorityContact;
+    if (!contact?.authorized || !contact.email || row.noContact || row.anonymizedAt || !['pending_email', 'pending_review', 'contacted'].includes(row.status))
+      throw svc.fail('La solicitud necesita un correo autorizado y una revisión vigente.');
+    if (row.identityReview.status === 'new_church_confirmed') {
+      const church = await registrationDraft(row, d.coordinates, req.user, session);
+      await church.save({ session });
+      row.identityReview.status = 'matched_existing';
+      row.identityReview.churchId = church._id;
+      row.identityReview.targetVersion = church.metadata.version;
+    }
+    if (row.identityReview.status !== 'matched_existing') throw svc.fail('Convalida primero la identidad de la iglesia.');
+    const church = await svc.primary(row.identityReview.churchId, session);
+    if (church.metadata.version !== row.identityReview.targetVersion) throw svc.fail('La ficha cambió. Repite la convalidación.');
+    const invitation = await require('../services/church-outreach.service').create({
+      churchId: church._id, recipient: { email: contact.email, name: contact.name },
+      contactSource: { kind: 'direct_contact', evidence: row.reference, collectedAt: row.createdAt },
+    }, req.user, { session, registration: row });
+    row.outreachInvitation = invitation._id;
+    await svc.event(row, 'authority_queued', session, { actor: req.user._id, reason: 'Contacto representativo agregado a Make.' });
+    await save(row, session);
+  });
+  reply(res, { message: 'El correo de inscripción está en la cola de Make.' });
+};
 exports.approve = async (req, res) => {
   const d = parse(
     z.strictObject({
@@ -549,8 +608,7 @@ exports.approve = async (req, res) => {
     if (row?.status === 'approved') return row;
     check(row, d.version);
     if (
-      !row.applicant.confirmedAt ||
-      !['pending_review', 'contacted'].includes(row.status) ||
+            !['pending_email', 'pending_review', 'contacted'].includes(row.status) ||
       row.noContact
     )
       throw svc.fail('La solicitud no está disponible para aprobar.');
@@ -579,44 +637,8 @@ exports.approve = async (req, res) => {
         );
       mode = 'existing';
     } else if (row.identityReview.status === 'new_church_confirmed') {
-      if (!d.coordinates) throw svc.fail('Confirma coordenadas reales antes de crear el borrador.');
-      c = new Church({
-        identification: { name: row.church.name },
-        location: {
-          address: row.church.address,
-          commune: row.church.commune,
-          city: row.church.city,
-          coordinates: { type: 'Point', coordinates: d.coordinates },
-        },
-        contact: { website: row.church.website || undefined },
-        createdBy: req.user._id,
-        updatedBy: req.user._id,
-        metadata: { dataStatus: 'draft', version: 0 },
-        representatives: [],
-        representativeRoles: [],
-      });
+      c = await registrationDraft(row, d.coordinates, req.user, session);
       mode = 'new';
-      const candidates = await svc.candidates(row);
-      if (
-        candidates.some(
-          (v) =>
-            !v.metadata?.testData &&
-            v.signals.includes('Nombre coincidente') &&
-            v.signals.includes('Dirección coincidente') &&
-            v.signals.includes('Comuna coincidente'),
-        )
-      )
-        throw svc.fail(
-          'Existe una ficha con el mismo nombre y ubicación. Convalídala antes de crear otra.',
-        );
-      const key = require('node:crypto')
-        .createHash('sha256')
-        .update([row.church.name, row.church.address, row.church.commune].map(svc.norm).join('|'))
-        .digest('hex');
-      const Identity = require('../models/church-registration-identity.model');
-      if (await Identity.exists({ _id: key }).session(session))
-        throw svc.fail('Otra solicitud ya creó esta iglesia. Busca su ficha.');
-      await Identity.create([{ _id: key, request: row._id, church: c._id }], { session });
     } else throw svc.fail('Resuelve primero la identidad de la iglesia.');
     // Changing an address requires fresh coordinates; never silently keep the previous location.
     if (
@@ -917,7 +939,7 @@ exports.notify = async (req, res) => {
     const mail = await svc.prepareMail(
       req,
       row,
-      row.applicant.confirmedAt ? 'access' : 'confirm',
+      'access',
       row.applicant.email,
       session,
     );

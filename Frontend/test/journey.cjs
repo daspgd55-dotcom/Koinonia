@@ -50,6 +50,7 @@ async function main() {
   vite = await createServer({
     root: path.resolve(__dirname, '..'),
     configFile: false,
+    define: { __LOCAL_DESCRIPTION_SEARCH__: 'false' },
     server: {
       host: '127.0.0.1',
       port: 0,
@@ -74,7 +75,7 @@ async function main() {
     if (!(await group.evaluate((e) => e.open))) await group.locator('summary').click();
   }
   await page.goto(url);
-  await page.getByRole('link', { name: 'Crear mi perfil' }).waitFor();
+  await page.getByRole('link', { name: 'Crear una cuenta' }).waitFor();
   await page.screenshot({ path: path.join(output, 'audit-home-desktop.png'), fullPage: true });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.screenshot({ path: path.join(output, 'audit-home-mobile.png'), fullPage: true });
@@ -135,7 +136,7 @@ async function main() {
     await page.getByRole('button', { name: 'Mi perfil', exact: true }).click();
   await page.getByRole('button', { name: 'Cerrar sesión' }).click();
   await page.getByRole('link', { name: 'Iniciar sesión', exact: true }).click();
-  await page.getByLabel('Correo electrónico', { exact: true }).fill('journey@example.test');
+  await page.getByLabel('Correo electrónico o nombre de usuario', { exact: true }).fill('journey@example.test');
   await page.getByLabel('Contraseña', { exact: true }).fill('Test-web-password-123');
   await page.getByRole('button', { name: 'Iniciar sesión' }).click();
   await page.waitForURL('**/#/descubrir');
@@ -172,8 +173,11 @@ async function main() {
     }),
   );
   await page.getByRole('checkbox', { name: 'Activar ubicación' }).click();
-  await page.getByRole('alert').filter({ hasText: 'No se pudo activar' }).waitFor();
-  assert.equal(await page.getByRole('checkbox', { name: 'Activar ubicación' }).isChecked(), true);
+  await page.getByRole('alert').filter({ hasText: 'Permiso de ubicación denegado' }).waitFor();
+  assert.equal(await page.getByRole('checkbox', { name: 'Activar ubicación' }).isChecked(), false);
+  await page.getByRole('button', { name: 'Continuar solo con mi comuna' }).click();
+  await page.getByText('Comuna de búsqueda: Providencia.').waitFor();
+  await page.getByRole('checkbox', { name: 'Activar ubicación' }).click();
   await page.evaluate(() =>
     Object.defineProperty(navigator, 'geolocation', {
       configurable: true,
@@ -183,8 +187,8 @@ async function main() {
       },
     }),
   );
-  await page.getByRole('button', { name: 'Actualizar ubicación actual' }).click();
-  await page.getByText('Usaremos la ubicación de tu dispositivo.', { exact: false }).waitFor();
+  await page.getByRole('button', { name: 'Reintentar' }).click();
+  await page.getByText('Buscaremos hasta 17 km desde la ubicación de tu dispositivo.', { exact: false }).waitFor();
   await page.setViewportSize({ width: 390, height: 844 });
   await page.screenshot({ path: path.join(output, '02-location-mobile.png'), fullPage: true });
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
@@ -235,7 +239,7 @@ async function main() {
   assert.equal(identity.preferences.radiusKm, 17);
   await page.getByRole('heading', { name: 'Cuenta y seguridad', exact: true }).waitFor();
   assert.equal(await page.getByRole('heading', { name: 'Avanzado', exact: true }).count(), 0);
-  await page.getByRole('button', { name: 'Cerrar edición', exact: true }).click();
+  await page.getByRole('button', { name: 'Editar perfil', exact: true }).waitFor();
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   await page.screenshot({ path: path.join(output, 'audit-profile.png'), fullPage: true });
   await page.setViewportSize({ width: 1440, height: 1000 });
@@ -325,7 +329,7 @@ async function main() {
   await page.getByRole('button', { name: 'Guardar configuración' }).click();
   await page.getByRole('heading', { name: 'Inicia sesión', exact: true }).waitFor();
   await page.unroute('**/api/users/me');
-  await page.getByLabel('Correo electrónico', { exact: true }).fill('journey@example.test');
+  await page.getByLabel('Correo electrónico o nombre de usuario', { exact: true }).fill('journey@example.test');
   await page.getByLabel('Contraseña', { exact: true }).fill('Test-web-password-123');
   await page.getByRole('button', { name: 'Iniciar sesión' }).click();
   await page.waitForURL('**/#/descubrir');
@@ -454,7 +458,7 @@ async function main() {
   await page
     .getByText('Contraseña actualizada. Inicia sesión con tu nueva contraseña.', { exact: true })
     .waitFor();
-  await page.getByLabel('Correo electrónico', { exact: true }).fill('other-web@example.test');
+  await page.getByLabel('Correo electrónico o nombre de usuario', { exact: true }).fill('other-web@example.test');
   await page.getByLabel('Contraseña', { exact: true }).fill('A-new-password-for-web-123');
   await page.getByRole('button', { name: 'Iniciar sesión →', exact: true }).click();
   await page.waitForURL('**/#/descubrir');
@@ -489,7 +493,7 @@ async function main() {
   await page
     .getByText('Contraseña actualizada. Inicia sesión con tu nueva contraseña.', { exact: true })
     .waitFor();
-  await page.getByLabel('Correo electrónico', { exact: true }).fill('other-web@example.test');
+  await page.getByLabel('Correo electrónico o nombre de usuario', { exact: true }).fill('other-web@example.test');
   await page.getByLabel('Contraseña', { exact: true }).fill('Reset-web-password-789');
   await page.getByRole('button', { name: 'Iniciar sesión →', exact: true }).click();
   await page.waitForURL('**/#/descubrir');

@@ -3,6 +3,7 @@ const ref = (name, extra = {}) => ({ type: Schema.Types.ObjectId, ref: name, ...
   embedded = (fields) => new Schema(fields, { _id: false, strict: 'throw' });
 const schema = new Schema(
   {
+    registration: ref('ChurchRegistrationRequest', { immutable: true }),
     trashedAt: Date,
     trashedBy: ref('User'),
     initialChannel: {

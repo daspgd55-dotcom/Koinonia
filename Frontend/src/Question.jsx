@@ -50,7 +50,8 @@ export default function Question({
       change('locationSource', { value: 'none', state: 'answered' });
       return;
     }
-    change('locationSource', { value: 'device', state: 'answered' });
+    choose(null);
+    change('locationSource', { value: 'none', state: 'answered' });
     if (!navigator.geolocation) {
       setGeoError(
         'Este navegador no permite usar la ubicación. Puedes continuar indicando solo la comuna.',
@@ -62,14 +63,15 @@ export default function Question({
     navigator.geolocation.getCurrentPosition(
       (p) => {
         if (requestId.current !== id) return;
+        change('locationSource', { value: 'device', state: 'answered' });
         choose({ lat: +p.coords.latitude.toFixed(3), lng: +p.coords.longitude.toFixed(3) });
         setLocating(false);
       },
-      () => {
+      (error) => {
         if (requestId.current !== id) return;
         setLocating(false);
         setGeoError(
-          'No se pudo activar la ubicación. Revisa el permiso del navegador o selecciona tu dirección como referencia.',
+          error.code === 1 ? 'Permiso de ubicación denegado. Puedes cambiarlo en tu navegador.' : 'No se pudo obtener la ubicación del dispositivo.',
         );
       },
       { timeout: 10000, enableHighAccuracy: false },

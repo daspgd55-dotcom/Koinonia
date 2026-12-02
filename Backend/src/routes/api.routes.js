@@ -121,6 +121,7 @@ router.get('/church-registrations/candidates', auth, admin, registrations.candid
 router.get('/church-registrations/target/:id', auth, admin, registrations.target);
 router.get('/church-registrations/:id', auth, admin, registrations.detail);
 router.patch('/church-registrations/:id', auth, admin, registrations.review);
+router.post('/church-registrations/:id/queue-authority', auth, admin, registrations.queueAuthority);
 router.post('/church-registrations/:id/approve', auth, admin, registrations.approve);
 router.post('/church-registrations/:id/invite', auth, admin, registrations.invite);
 router.post('/church-registrations/:id/revoke', auth, admin, registrations.revoke);

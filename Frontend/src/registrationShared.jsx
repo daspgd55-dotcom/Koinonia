@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 export const statuses = {
   received: 'Recibida',
-  pending_email: 'Pendiente de confirmar correo',
+  pending_email: 'Pendiente de revisión',
   pending_review: 'Pendiente de revisión administrativa',
   contacted: 'Contactada',
   approved: 'Aprobada',

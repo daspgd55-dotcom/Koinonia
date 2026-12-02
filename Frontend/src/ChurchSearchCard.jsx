@@ -28,6 +28,9 @@ export default function ChurchSearchCard({ church: c, preview=false }) {
       .flatMap((m) => (m.schedule || []).map((t) => ({ ...t, type: m.type })))
       .find((t) => t.day && t.startTime),
     activities = (c.community?.activities || []).slice(0, 2);
+  const statusLabel = c.metadata?.testData ? 'Datos de prueba'
+    : c.metadata?.dataStatus === 'verified' ? 'Ficha verificada'
+    : preview && c.metadata?.dataStatus !== 'published' ? 'Borrador' : '';
   return (
     <article className="church-card">
       {photo && photo.url !== failedUrl ? (
@@ -68,13 +71,7 @@ export default function ChurchSearchCard({ church: c, preview=false }) {
             ))}
           </div>
         )}
-        <small>
-          {c.metadata?.testData
-            ? 'Datos de prueba'
-            : c.metadata?.dataStatus === 'verified'
-              ? 'Ficha verificada'
-              : preview && !['published','verified'].includes(c.metadata?.dataStatus) ? 'Borrador' : 'Ficha publicada'}
-        </small>
+        {statusLabel && <small>{statusLabel}</small>}
         {preview ? <span className="secondary full">Ver comunidad →</span> : <a className="secondary full" href={'#/iglesia/' + c._id}>
           Ver comunidad<span className="sr-only"> {name(c)}</span> →
         </a>}

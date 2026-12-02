@@ -70,7 +70,7 @@ async function prepareMail(req, row, kind, email, session, participant) {
     text =
       kind === 'invite'
         ? `Se propone tu participación en ${row.church.name}. Revisa la función, acepta con una cuenta de este mismo correo o rechaza la invitación. Confirmar no sustituye la revisión administrativa. Enlace válido por 24 horas:\n${link}`
-        : `Confirma tu correo o consulta tu inscripción de ${row.church.name}. El enlace vence en 24 horas y requiere una acción explícita:\n${link}\nSi no lo solicitaste, puedes ignorarlo.`;
+        : `Consulta tu inscripción de ${row.church.name}. El enlace vence en 24 horas y requiere una acción explícita:\n${link}\nSi no lo solicitaste, puedes ignorarlo.`;
   const guard = {
     registration: true,
     access: String(entry._id),
@@ -86,6 +86,27 @@ async function prepareMail(req, row, kind, email, session, participant) {
     return { queued: true };
   }
   return { email, subject, text, guard };
+}
+async function prepareAdminNotice(req, row, session) {
+  const cfg = req.app.locals.config, email = 'koinoniapp@gmail.com';
+  const subject = 'Nueva inscripción de iglesia en Koinonía';
+  const text = [
+    'Se recibió una nueva solicitud de inscripción.',
+    'Iglesia: ' + row.church.name,
+    'Referencia: ' + row.reference,
+    'La solicitud está disponible para revisión.',
+    'Revisar en administración: ' + cfg.mail.appUrl + '/#/administracion/inscripciones',
+  ].join('\n');
+  if (!queue.enabled(cfg)) return { email, subject, text };
+  await Request.updateOne({ _id: row._id }, {
+    $push: { mailOutbox: queue.entry(cfg, email, subject, text) },
+  }, { session });
+  return null;
+}
+async function deliverAdminNotice(req, notice, rowId) {
+  if (!notice) return;
+  try { await s.send(req, notice.email, notice.subject, notice.text); }
+  catch { console.error('REGISTRATION_ADMIN_NOTICE_FAILED', String(rowId)); }
 }
 async function deliver(req, rowId, message, participant) {
   if (!message) return 'not_requested';
@@ -224,6 +245,8 @@ module.exports = {
   ticket,
   authorize,
   prepareMail,
+  prepareAdminNotice,
+  deliverAdminNotice,
   deliver,
   publicView,
   candidates,

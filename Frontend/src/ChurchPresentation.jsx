@@ -171,6 +171,7 @@ export default function ChurchPresentation({ c }) {
       contact.whatsapp ||
       contact.officeHours,
     hasDoctrine =
+      identity.branch ||
       identity.denomination ||
       identity.associatedTradition ||
       identity.network ||
@@ -338,7 +339,7 @@ export default function ChurchPresentation({ c }) {
     ),
     doctrine: hasDoctrine && (
       <Fold title="Identidad, doctrina y prácticas">
-        <p><strong>Doctrina</strong><TermHelp term="Doctrina"/></p>
+        {text('Rama', identity.branch)}
         {text('Denominación', identity.denomination)}
         {text('Tradición', identity.associatedTradition)}
         {text('Red o afiliación', identity.network)}

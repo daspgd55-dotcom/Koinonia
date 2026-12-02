@@ -267,8 +267,8 @@ const church = z.strictObject({
           .enum(['facilities', 'meetings', 'activities', 'representatives', 'banner', 'logo'])
           .optional(),
         url,
-        title: text.optional(),
-        source: text,
+        title: z.string().trim().max(200).optional(),
+        source: z.string().trim().max(200).optional(),
         focalX: z.number().min(0).max(100).optional(),
         focalY: z.number().min(0).max(100).optional(),
       }),

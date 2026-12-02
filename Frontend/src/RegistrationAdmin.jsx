@@ -34,9 +34,7 @@ const tabs = [
   ['history', 'Historial y privacidad'],
 ];
 const initialState = (row) =>
-  !row.applicant?.confirmedAt
-    ? 'closed'
-    : ['pending_review', 'contacted', 'rejected', 'duplicate', 'closed'].includes(row.status)
+  ['pending_review', 'contacted', 'rejected', 'duplicate', 'closed'].includes(row.status)
       ? row.status
       : 'pending_review';
 export default function RegistrationAdmin({ token, user }) {
@@ -178,8 +176,7 @@ export default function RegistrationAdmin({ token, user }) {
   const approvable =
     row &&
     !row.anonymizedAt &&
-    ['pending_review', 'contacted'].includes(row.status) &&
-    row.applicant.confirmedAt &&
+    ['pending_email', 'pending_review', 'contacted'].includes(row.status) &&
     !row.noContact &&
     !selectedTarget &&
     ['matched_existing', 'new_church_confirmed'].includes(row.identityReview?.status);
@@ -194,7 +191,6 @@ export default function RegistrationAdmin({ token, user }) {
       <div className="registration-stats">
         {[
           ['pending_review', 'Por revisar'],
-          ['pending_email', 'Esperando correo'],
           ['contacted', 'Contactadas'],
           ['approved', 'Aprobadas'],
         ].map(([key, label]) => (
@@ -250,7 +246,7 @@ export default function RegistrationAdmin({ token, user }) {
               }}
             >
               <option value="">Todos los estados</option>
-              {Object.entries(statuses).map(([k, v]) => (
+              {Object.entries(statuses).filter(([key]) => key !== 'pending_email').map(([k, v]) => (
                 <option key={k} value={k}>
                   {v}
                 </option>
@@ -378,11 +374,11 @@ export default function RegistrationAdmin({ token, user }) {
                   {row.noContact && <span className="registration-pending-note">No contactar</span>}
                 </div>
               </div>
-              {row.church.authorityContact?.name ? (
+              {(row.church.authorityContact?.name || row.church.authorityContact?.email || row.church.authorityContact?.phone) ? (
                 <section className="registration-help">
                   <h3>Autoridad de contacto · información privada</h3>
                   <p>
-                    <strong>{row.church.authorityContact.name}</strong> ·{' '}
+                    <strong>{row.church.authorityContact.name}</strong>{row.church.authorityContact.role && ' · '}
                     {row.church.authorityContact.role}
                   </p>
                   <p>
@@ -395,6 +391,24 @@ export default function RegistrationAdmin({ token, user }) {
                     Registra la comprobación en el fundamento de autorización antes de aprobar. No
                     se publica ni se contacta automáticamente.
                   </p>
+                  {row.outreachInvitation ? <p>Contacto vinculado a Invitaciones de Make.</p> :
+                    row.church.authorityContact.email && row.church.authorityContact.authorized && !row.noContact &&
+                    ['pending_email', 'pending_review', 'contacted'].includes(row.status) && (
+                      ['matched_existing', 'new_church_confirmed'].includes(row.identityReview?.status) ?
+                        <form key={row._id} onSubmit={(e) => {
+                          e.preventDefault();
+                          const fields = new FormData(e.currentTarget);
+                          const body = fields.has('lat') ? { coordinates: [Number(fields.get('lng')), Number(fields.get('lat'))] } : {};
+                          action.run(() => mutate('/queue-authority', body));
+                        }}>
+                          {row.identityReview.status === 'new_church_confirmed' && <fieldset>
+                            <legend>Ubicación de la ficha en borrador que se vinculará al correo</legend>
+                            <label>Latitud<input name="lat" type="number" step="any" min="-90" max="90" required /></label>
+                            <label>Longitud<input name="lng" type="number" step="any" min="-180" max="180" required /></label>
+                          </fieldset>}
+                          <button className="secondary" disabled={action.busy}>Agregar correo a la cola de Make</button>
+                        </form> : <p>Convalida la iglesia en Revisión para habilitar el envío a la cola de Make.</p>
+                    )}
                 </section>
               ) : (
                 !row.anonymizedAt && (
@@ -404,46 +418,6 @@ export default function RegistrationAdmin({ token, user }) {
                   </p>
                 )
               )}
-              {!row.applicant.confirmedAt &&
-                !row.anonymizedAt &&
-                row.status === 'pending_email' && (
-                  <section className="registration-next-step">
-                    <h3>Falta confirmar el correo del solicitante</h3>
-                    <p>
-                      La confirmación acredita control del buzón, no autoridad en la iglesia. No
-                      puedes aprobar ni marcar el correo como confirmado manualmente. Puedes
-                      reenviar el enlace o cerrar una solicitud abandonada con motivo. No hay
-                      borrado automático.
-                    </p>
-                    <p>
-                      Último envío: {deliveries[row.confirmation?.delivery] || 'Sin envío'}. Un
-                      envío aceptado no acredita lectura.
-                    </p>
-                    <button
-                      className="secondary"
-                      disabled={action.busy || row.noContact}
-                      onClick={() => action.run(() => mutate('/notify', {}))}
-                    >
-                      Reenviar confirmación
-                    </button>
-                    <button
-                      className="text-button"
-                      disabled={action.busy}
-                      onClick={() =>
-                        action.run(() =>
-                          mutate('', {
-                            status: 'closed',
-                            reason: 'Cierre administrativo por correo sin confirmar.',
-                            publicMessage:
-                              'Solicitud cerrada sin confirmar el correo. Puedes presentar una nueva inscripción cuando desees continuar.',
-                          }),
-                        )
-                      }
-                    >
-                      Cerrar solicitud sin confirmar
-                    </button>
-                  </section>
-                )}
               <Feedback action={action} />
               <nav
                 ref={nav}
@@ -482,18 +456,14 @@ export default function RegistrationAdmin({ token, user }) {
                   <strong>
                     {row.status === 'approved'
                       ? 'Esta solicitud ya fue aprobada.'
-                      : !row.applicant.confirmedAt
-                        ? 'Esperando confirmación del correo'
-                        : row.noContact
+                      : row.noContact
                           ? 'El solicitante pidió detener el contacto'
                           : 'Primero identifica la ficha correcta'}
                   </strong>
                   <p>
                     {row.status === 'approved'
                       ? 'Puedes gestionar las invitaciones en Equipo y contacto.'
-                      : !row.applicant.confirmedAt
-                        ? 'Puedes consultar los antecedentes o reenviar el enlace desde Equipo y contacto.'
-                        : 'Las coincidencias se sugieren automáticamente. La decisión de vincular una ficha sigue siendo tuya.'}
+                      : 'Las coincidencias se sugieren automáticamente. La decisión de vincular una ficha sigue siendo tuya.'}
                   </p>
                 </div>
                 {row.comments && (
@@ -663,10 +633,7 @@ export default function RegistrationAdmin({ token, user }) {
                             onChange={(e) => setReviewState(e.target.value)}
                             defaultValue={initialState(row)}
                           >
-                            {(row.applicant.confirmedAt
-                              ? ['pending_review', 'contacted', 'rejected', 'duplicate', 'closed']
-                              : ['closed']
-                            ).map((s) => (
+                            {['pending_review', 'contacted', 'rejected', 'duplicate', 'closed'].map((s) => (
                               <option key={s} value={s}>
                                 {statuses[s]}
                               </option>
@@ -725,7 +692,7 @@ export default function RegistrationAdmin({ token, user }) {
                     <p>
                       {row.status === 'approved'
                         ? 'La ficha está vinculada y puedes preparar sus invitaciones.'
-                        : 'Confirma el correo, convalida una ficha o indica que es nueva, y guarda la revisión antes de aprobar.'}
+                        : 'Convalida una ficha o indica que es nueva, y guarda la revisión antes de aprobar.'}
                     </p>
                     <button
                       className="secondary"
@@ -965,9 +932,7 @@ export default function RegistrationAdmin({ token, user }) {
                       disabled={action.busy}
                       onClick={() => action.run(() => mutate('/notify', {}))}
                     >
-                      {row.applicant.confirmedAt
-                        ? 'Enviar seguimiento al solicitante'
-                        : 'Reenviar confirmación de correo'}
+                      Enviar seguimiento al solicitante
                     </button>
                   </section>
                 )}

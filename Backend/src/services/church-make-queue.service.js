@@ -19,6 +19,7 @@ async function eligible(row, session, lock = true) {
     !['awaiting_response', 'needs_clarification'].includes(row.response.state)
   )
     return false;
+  if (row.registration && !(await base.linkedRegistration(row, session))) return false;
   const c = await Church.findById(row.church).session(session).lean();
   if (!c || c.mergedInto || (await mail.suppressed(row.church, row.recipient.email, session)))
     return false;
@@ -121,6 +122,7 @@ async function prepare(id, cfg) {
     );
     const church = await Church.findById(row.church).session(session),
       content = templates.render({
+        stage: row.registration && m.kind === 'initial' ? 'registration' : undefined,
         kind: m.kind === 'renewal' ? 'renewal' : 'institutional',
         church,
         source: row.contactSource.kind,
