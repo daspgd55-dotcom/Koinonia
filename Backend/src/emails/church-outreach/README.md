@@ -8,12 +8,13 @@
 
 Para cambiar un párrafo, edita el texto entre comillas en `content.js`. Conserva los nombres de los campos y las expresiones `${name}`. Estas expresiones insertan la iglesia de cada destinatario. `cta` cambia la etiqueta del botón. El enlace se obtiene desde el servidor.
 
-Los mensajes ya preparados contienen una copia del contenido. Después de editar las plantillas, prepara una nueva vista previa o lote para revisar la nueva versión. Los cambios del backend deben desplegarse para llegar a Render.
+La plantilla `registration` usa los datos de la solicitud vinculada y aparece en el índice generado por la vista previa. Los mensajes ya preparados contienen una copia del contenido. Después de editar las plantillas, prepara una nueva vista previa o lote para revisar la nueva versión. Los cambios del backend deben desplegarse para llegar a Render.
 
 ## Fases
 
 | Clave                    | Uso                                                   | Integración actual                                   |
 | ------------------------ | ----------------------------------------------------- | ---------------------------------------------------- |
+| `registration`           | Solicitud recibida para inscripción de iglesia | Cola Make al contacto autorizado de la inscripción |
 | `initial`                | Invitación al contacto institucional                  | Lote institucional confirmado por admin              |
 | `renewal`                | Nuevo enlace solicitado por el contacto institucional | Cola de renovaciones de Make                         |
 | `clarification`          | Solicitud de aclaración con el mensaje del admin      | Nuevo envío institucional al pedir aclaraciones      |

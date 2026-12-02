@@ -14,7 +14,7 @@ const submission = z
       email: email.optional(),
     }),
     participates: z.boolean(),
-    representatives: z.array(representative).min(1).max(20),
+    representatives: z.array(representative).max(20),
     consent: z.strictObject({
       revision: z.string().length(64),
       terms: z.boolean(),
@@ -24,7 +24,7 @@ const submission = z
     }),
   })
   .superRefine((v, ctx) => {
-    if (!v.representatives.some((p) => p.proposedSubrole === 'administrator'))
+    if (v.representatives.length && !v.representatives.some((p) => p.proposedSubrole === 'administrator'))
       ctx.addIssue({
         code: 'custom',
         path: ['representatives'],
@@ -45,6 +45,8 @@ const submission = z
         path: ['respondent'],
         message: 'Incluye tus datos una sola vez en el equipo.',
       });
+    if (v.representatives.length === 0 && v.participates)
+      ctx.addIssue({ code: 'custom', path: ['participates'], message: 'No indiques participación personal si todavía no se propone equipo.' });
     if (!v.participates && v.respondent.email)
       ctx.addIssue({
         code: 'custom',

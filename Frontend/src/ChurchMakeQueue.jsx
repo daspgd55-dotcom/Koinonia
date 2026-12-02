@@ -335,7 +335,7 @@ export default function ChurchMakeQueue({ token, onOpen }) {
             <details className="oa-fold">
               <summary>
                 <strong>
-                  {m.invitation?.church?.identification?.name || 'Ficha no disponible'}
+                  {m.invitation?.registration?.church?.name || m.invitation?.church?.identification?.name || 'Ficha no disponible'}
                 </strong>{' '}
                 ·{' '}
                 {m.kind === 'renewal'
@@ -346,6 +346,7 @@ export default function ChurchMakeQueue({ token, onOpen }) {
                 · <span className="oa-badge">{states[m.state] || m.state}</span>
               </summary>
               <p>{m.member?.email || m.invitation?.recipient?.email}</p>
+              {m.invitation?.registration?.reference && <p>Inscripción · {m.invitation.registration.reference}</p>}
               {m.member && <p>Representante · {m.member.subrole}</p>}
               <p>
                 Registrada: {date(m.createdAt)} · Recogida hasta: {date(m.expiresAt)}

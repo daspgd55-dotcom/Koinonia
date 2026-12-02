@@ -28,8 +28,11 @@ exports.list = async (req, res) => {
       )
       .populate({
         path: 'invitation',
-        select: 'recipient.email church',
-        populate: { path: 'church', select: 'identification.name' },
+        select: 'recipient.email church registration',
+        populate: [
+          { path: 'church', select: 'identification.name' },
+          { path: 'registration', select: 'reference church.name' },
+        ],
       })
       .populate({ path: 'member', select: 'email subrole' })
       .sort({ createdAt: -1, _id: -1 })

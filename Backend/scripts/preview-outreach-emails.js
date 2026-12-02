@@ -4,6 +4,7 @@ const fs = require('node:fs'),
 const { render } = require('../src/services/church-outreach-mail-templates');
 const output = path.resolve(__dirname, '../../outputs/correos-invitaciones');
 const stages = {
+  registration: 'Inscripción de iglesia',
   initial: 'Invitación inicial',
   renewal: 'Renovación de enlace',
   clarification: 'Solicitud de aclaración',
@@ -22,7 +23,9 @@ const church = {
 fs.mkdirSync(output, { recursive: true });
 for (const stage of Object.keys(stages)) {
   const link =
-    stage === 'activated'
+    stage === 'registration'
+      ? 'https://example.test/inscripcion-de-muestra?token=ejemplo'
+      : stage === 'activated'
       ? 'https://example.test/#/login?iglesia=000000000000000000000000'
       : 'https://example.test/invitacion-de-muestra';
   const result = render({

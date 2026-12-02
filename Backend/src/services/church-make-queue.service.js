@@ -29,6 +29,11 @@ async function eligible(row, session, lock = true) {
       : await require('../models/church-outreach-contact.model')
           .findById(row.contactKey)
           .session(session);
+  if (row.registration && target.state === 'available' && target.dataStatus === 'draft') {
+    const registration = await base.linkedRegistration(row, session);
+    return !!registration && !contact?.noContact && row.targetReview?.state === 'confirmed' &&
+      target.fingerprint === row.targetReview.fingerprint;
+  }
   return base.readiness(row, target, contact).preparationReady;
 }
 async function prepare(id, cfg) {
@@ -117,14 +122,16 @@ async function prepare(id, cfg) {
       { session },
     );
     const [access] = await Access.create(
-      [{ invitation: row._id, tokenHash: hash(raw), purpose: 'institutional_link', expiresAt }],
+      [{ invitation: row._id, tokenHash: hash(raw), purpose: row.registration ? 'registration_link' : 'institutional_link', expiresAt }],
       { session },
     );
     const church = await Church.findById(row.church).session(session),
       content = templates.render({
         stage: row.registration && m.kind === 'initial' ? 'registration' : undefined,
         kind: m.kind === 'renewal' ? 'renewal' : 'institutional',
-        church,
+        church: row.registration
+          ? { identification: { name: (await base.linkedRegistration(row, session))?.church?.name }, location: church.location }
+          : church,
         source: row.contactSource.kind,
         link: cfg.mail.appUrl.replace(/\/$/, '') + '/#/invitacion-iglesia?token=' + raw,
         reminder: false,
@@ -298,6 +305,7 @@ async function canPrepareMany(messages, session = null) {
       ok =
         !!row &&
         row.initialChannel === 'make' &&
+        (!row.registration || await base.linkedRegistration(row, session)) &&
         row.lifecycle === 'ready' &&
         row.expiresAt > now &&
         !row.trashedAt &&
@@ -307,7 +315,9 @@ async function canPrepareMany(messages, session = null) {
         !church.mergedInto &&
         !contact?.noContact &&
         !blockedMap.get(String(row.church) + '|' + row.recipient.email) &&
-        base.readiness(row, base.targetFromChurch(church), contact).preparationReady &&
+        (row.registration && church.metadata?.dataStatus === 'draft'
+          ? row.targetReview?.state === 'confirmed' && row.targetReview?.fingerprint === base.targetFromChurch(church).fingerprint && !contact?.noContact
+          : base.readiness(row, base.targetFromChurch(church), contact).preparationReady) &&
         !other;
     result.set(String(m._id), ok);
   }

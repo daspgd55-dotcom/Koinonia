@@ -137,7 +137,9 @@ async function validMany(messages, session) {
         ready =
           church &&
           !church.mergedInto &&
-          targeting.readiness(row, targeting.targetFromChurch(church), contact).preparationReady;
+          (row.registration && church.metadata?.dataStatus === 'draft'
+            ? row.targetReview?.state === 'confirmed' && row.targetReview.fingerprint === targeting.targetFromChurch(church).fingerprint
+            : targeting.readiness(row, targeting.targetFromChurch(church), contact).preparationReady);
       if (
         (!row.registration || await targeting.linkedRegistration(row, session)) &&
         row.initialChannel === 'make' &&

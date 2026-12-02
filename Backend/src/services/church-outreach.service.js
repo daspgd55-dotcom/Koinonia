@@ -130,6 +130,7 @@ function targetFromChurch(church) {
     },
     active: !!church.active,
     teamSize: team.length,
+    dataStatus: church.metadata?.dataStatus || 'draft',
     fingerprint: createHash('sha256').update(JSON.stringify(snapshot)).digest('hex'),
   };
 }
@@ -175,7 +176,7 @@ async function create(data, actor, options = {}) {
       expiresAt: { $gt: now },
       $or: [{ church: data.churchId }, { 'recipient.email': data.recipient.email }],
     }).session(session);
-    if (related && !data.acknowledgeRelated)
+    if (related && !options.registration && !data.acknowledgeRelated)
       throw conflict(
         'Existen ciclos vigentes relacionados. Revísalos y confirma antes de preparar otro.',
       );

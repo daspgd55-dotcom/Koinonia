@@ -60,11 +60,22 @@ async function usable(row, session, { checkTarget = true } = {}) {
     return target;
   }
 }
+async function usableRegistration(row, session) {
+  if (!row || row.lifecycle !== 'ready' || row.expiresAt <= new Date() || row.noContact?.requested ||
+      !['awaiting_response', 'needs_clarification'].includes(row.response?.state) ||
+      !(await base.linkedRegistration(row, session))) throw unavailable();
+  const contact = await base.lockContact(row, session);
+  if (contact.noContact) throw unavailable();
+  const target = await base.inspectTarget(row.church, session);
+  if (target.state !== 'available' || row.targetReview?.state !== 'confirmed' ||
+      target.fingerprint !== row.targetReview.fingerprint) throw unavailable();
+  return target;
+}
 async function credential(token, purpose, session) {
   if (typeof token !== 'string' || !/^[a-f0-9]{64}$/.test(token)) throw unavailable();
   const access = await Access.findOne({
     tokenHash: hash(token),
-    purpose,
+    purpose: purpose === 'institutional_link' ? { $in: ['institutional_link', 'registration_link'] } : purpose,
     revokedAt: null,
     consumedAt: null,
     expiresAt: { $gt: new Date() },
@@ -104,8 +115,9 @@ async function issue(id, version, actor) {
 }
 async function begin(token) {
   return Invitation.db.transaction(async (session) => {
-    const { access, row } = await credential(token, 'institutional_link', session),
-      target = await usable(row, session);
+    const { access, row } = await credential(token, 'institutional_link', session);
+    const registration = row?.registration && await base.linkedRegistration(row, session);
+    const target = registration ? await usableRegistration(row, session) : await usable(row, session);
     access.consumedAt = new Date();
     await access.save({ session });
     const result = await mint(row, 'institutional_session', 60 * 60000, session);
@@ -127,23 +139,37 @@ async function begin(token) {
 async function respond(token, answer, submission) {
   return Invitation.db.transaction(async (session) => {
     const { row } = await credential(token, 'institutional_session', session);
-    await usable(row, session, { checkTarget: answer === 'received' });
+    row.registration ? await usableRegistration(row, session) : await usable(row, session, { checkTarget: answer === 'received' });
     const now = new Date();
     if (answer === 'received') {
+      if (row.registration && submission?.representatives?.length === 0) {
+        row.response.state = 'received';
+        row.response.submittedAt = now;
+        row.lifecycle = 'closed';
+        row.active = false;
+        row.closedAt = now;
+        row.review = { state: 'pending' };
+        row.response.respondent = submission.respondent;
+        row.proposedRepresentatives = [];
+        row.version++;
+        await row.save({ session });
+        await audit(row, 'registration_contact_requested', session);
+        return { message: 'Registramos la solicitud y contactaremos a la iglesia para obtener sus representantes.' };
+      }
       const legal = require('../config/church-outreach-legal').current();
-      if (!legal.enabled)
+      if (!legal.enabled && !row.registration)
         throw new HttpError(
           409,
           'LEGAL_PENDING',
           'La recepción de solicitudes está pendiente de los textos definitivos de términos y privacidad. Tus respuestas no se han enviado.',
         );
-      if (!submission || submission.consent.revision !== legal.revision)
+      if (!submission || (!row.registration && submission.consent.revision !== legal.revision))
         throw new HttpError(
           409,
           'LEGAL_CHANGED',
           'Los documentos cambiaron. Solicita un nuevo enlace para revisarlos; conserva tus respuestas antes de salir.',
         );
-      if (!submission.representatives?.some((p) => p.proposedSubrole === 'administrator'))
+      if (submission.representatives?.length && !submission.representatives.some((p) => p.proposedSubrole === 'administrator'))
         throw new HttpError(
           400,
           'ADMINISTRATOR_REQUIRED',
@@ -153,7 +179,7 @@ async function respond(token, answer, submission) {
       row.response.respondent = submission.respondent;
       row.respondentParticipates = submission.participates;
       row.proposedRepresentatives = submission.representatives;
-      if (!legal.testBypass && (!submission.consent.terms || !submission.consent.privacy))
+      if (!row.registration && !legal.testBypass && (!submission.consent.terms || !submission.consent.privacy))
         throw new HttpError(
           400,
           'CONSENT_REQUIRED',
@@ -161,7 +187,7 @@ async function respond(token, answer, submission) {
         );
       row.consent = {
         acceptedAt: now,
-        revision: legal.revision,
+        revision: legal.revision || 'registration-review',
         testBypass: !!legal.testBypass,
         termsVersion: legal.terms?.version,
         privacyVersion: legal.privacy?.version,

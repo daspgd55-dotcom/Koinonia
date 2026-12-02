@@ -62,6 +62,7 @@ function Check({ checked, onChange, children, disabled = false }) {
   );
 }
 export default function ChurchOutreach({ route }) {
+  const preview = new URLSearchParams(route.split('?')[1] || '').get('vista') === 'inscripcion';
   const [link, setLink] = useState(
       () => new URLSearchParams(route.split('?')[1] || '').get('token') || '',
     ),
@@ -86,6 +87,18 @@ export default function ChurchOutreach({ route }) {
     }),
     [problem, setProblem] = useState('wrong_church'),
     [now, setNow] = useState(Date.now());
+  useEffect(() => {
+    if (!preview || access) return;
+    setLink('vista-previa-sin-token');
+    setAccess({
+      sessionToken: 'vista-previa',
+      expiresAt: new Date(Date.now() + 3600000).toISOString(),
+      church: { name: 'Iglesia Bíblica Alma', location: { address: 'Av. Perú 9065', commune: 'La Florida', city: 'Santiago' } },
+      registration: { name: 'Iglesia Bíblica Alma', address: 'Av. Perú 9065', commune: 'La Florida', city: 'Santiago' },
+      legal: { enabled: true, testBypass: true, revision: 'vista-previa' },
+    });
+    setStep(0);
+  }, [preview]);
   const title = useRef(null),
     errorRef = useRef(null),
     form = useRef(null),
@@ -147,6 +160,7 @@ export default function ChurchOutreach({ route }) {
     setRenewalOffered(false);
     setRenewal('');
     try {
+      if (preview) return;
       const result = await api('/church-outreach-access/begin', {
         method: 'POST',
         body: { token: link },
@@ -170,7 +184,7 @@ export default function ChurchOutreach({ route }) {
   }
   function next(e) {
     e.preventDefault();
-    if (step === 1 && !hasAdmin) {
+    if (step === 1 && !access.registration && !hasAdmin) {
       setError('Registra primero un representante administrador con nombre y correo válidos.');
       return;
     }
@@ -184,7 +198,7 @@ export default function ChurchOutreach({ route }) {
         return;
       }
     }
-    if (step === 1 && (!team.length || team.length > 20 || duplicates)) {
+    if (step === 1 && ((!access.registration && !team.length) || team.length > 20 || duplicates)) {
       setError(
         !team.length
           ? 'Propón al menos una persona para el equipo.'
@@ -198,7 +212,7 @@ export default function ChurchOutreach({ route }) {
   }
   async function send(answer) {
     await run(async () => {
-      if (answer === 'received' && (!ready || !accepted || !hasAdmin || !team.length || duplicates))
+      if (answer === 'received' && (!ready || !accepted || (!access.registration && (!hasAdmin || !team.length)) || duplicates))
         throw Error('Revisa el equipo y las declaraciones antes de enviar.');
       const body = { answer };
       if (answer === 'received')
@@ -222,6 +236,7 @@ export default function ChurchOutreach({ route }) {
             })),
           consent: { ...consent, revision: access.legal.revision },
         };
+      if (preview) { setDone(answer); return; }
       await api('/church-outreach-access/response', {
         method: 'POST',
         headers: { 'X-Outreach-Session': access.sessionToken },
@@ -245,11 +260,11 @@ export default function ChurchOutreach({ route }) {
       {done ? (
         <section className="outreach-card">
           <h2 ref={title} tabIndex={-1}>
-            {done === 'received' ? 'Recibimos tu propuesta' : 'Recibimos tu respuesta'}
+            {done === 'received' ? (access.registration ? 'Registramos tu solicitud de inscripción' : 'Recibimos tu propuesta') : 'Recibimos tu respuesta'}
           </h2>
           <p>
             {done === 'received'
-              ? 'El equipo administrador revisará la iglesia y las personas propuestas. Esta recepción no crea cuentas ni concede acceso inmediato.'
+              ? access.registration ? (team.length ? 'Recibimos los representantes propuestos. La solicitud seguirá en revisión y no se crean cuentas ni se concede acceso con este envío.' : 'Registramos la solicitud. Koinonía contactará a la iglesia para obtener los datos de sus representantes.') : 'El equipo administrador revisará la iglesia y las personas propuestas. Esta recepción no crea cuentas ni concede acceso inmediato.'
               : done === 'no_contact'
                 ? 'Registramos que este correo no debe volver a contactarse por esta iglesia.'
                 : 'El equipo administrador podrá revisar lo informado. No se cambió la iglesia ni se concedieron permisos.'}
@@ -262,7 +277,7 @@ export default function ChurchOutreach({ route }) {
             Antes de comenzar
           </h2>
           <p>
-            Este enlace es personal para el contacto que recibió la invitación. No lo compartas.
+            Este enlace es personal para el contacto que recibió {access?.registration ? 'la solicitud de inscripción' : 'la invitación'}. No lo compartas.
             Recibirlo no acredita autoridad institucional ni concede permisos.
           </p>
           <p>
@@ -281,9 +296,9 @@ export default function ChurchOutreach({ route }) {
             botón "Comenzar". Puedes volver a entrar a este enlace cuando estés listo.
           </p>
           <button className="primary" disabled={busy || !link} onClick={() => run(begin)}>
-            {busy && !renewing ? 'Iniciando…' : 'Comenzar'}
+            {busy && !renewing ? 'Iniciando…' : preview ? 'Abrir vista previa' : 'Comenzar'}
           </button>
-          {(renewalOffered || renewing || renewal) && link && (
+          {!preview && (renewalOffered || renewing || renewal) && link && (
             <section className="outreach-renewal" aria-label="Solicitar otro enlace">
               <h3>¿No puedes abrir la invitación?</h3>
               <p>Solicita un nuevo enlace para el correo que recibió la invitación.</p>
@@ -442,7 +457,7 @@ export default function ChurchOutreach({ route }) {
                         </p>
                       </section>
                       <p>
-                        Propón entre 1 y 20 personas. Las funciones se revisan antes de conceder
+                        {access.registration ? 'Propón a las personas que representarán a la iglesia o continúa sin agregarlas. En ese caso, Koinonía solicitará los datos a la iglesia más adelante.' : 'Propón entre 1 y 20 personas.'} Las funciones se revisan antes de conceder
                         cualquier permiso. No repitas a una persona usando distintos correos.
                       </p>
                       <p className="outreach-note">
