@@ -536,7 +536,6 @@ async function registrationDraft(row, coordinates, actor, session) {
   if (
     candidates.some(
       (v) =>
-        !v.metadata?.testData &&
         v.signals.includes('Nombre coincidente') &&
         v.signals.includes('Dirección coincidente') &&
         v.signals.includes('Comuna coincidente'),

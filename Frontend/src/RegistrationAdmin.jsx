@@ -556,7 +556,7 @@ export default function RegistrationAdmin({ token, user }) {
                             <button
                               className="secondary"
                               type="button"
-                              disabled={action.busy || c.metadata?.testData}
+                              disabled={action.busy}
                               onClick={() =>
                                 action.run(async () => {
                                   const r = await api('/church-registrations/target/' + c._id, {

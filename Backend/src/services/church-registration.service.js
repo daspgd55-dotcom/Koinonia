@@ -254,7 +254,6 @@ async function primary(id, session) {
     if (!c.mergedInto) break;
     id = c.mergedInto;
   }
-  if (c?.metadata?.testData) throw fail('No vincules una inscripción real a datos de prueba.');
   return c;
 }
 module.exports = {
