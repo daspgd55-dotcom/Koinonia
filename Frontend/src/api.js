@@ -3,11 +3,31 @@ import { beginRequest } from './requestActivity';
 const base = (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/, '');
 let renewal,epoch=0;
 export function stopRenewal(){epoch++;renewal=null;}
+let sessionChannel=null;try{if(typeof BroadcastChannel!=='undefined')sessionChannel=new BroadcastChannel('koinonia-session');}catch{}
+function broadcastLogout(){
+  try{sessionChannel?.postMessage({type:'logout'});}catch{}
+  try{localStorage.setItem('koinonia-session-ended',globalThis.crypto?.randomUUID?.()||`${Date.now()}:${Math.random()}`);}catch{}
+}
+export function localSessionMarker(){try{return localStorage.getItem('koinonia-session-ended');}catch{return null;}}
+export function clearLocalSession({broadcast=true}={}){
+  stopRenewal();
+  storage.remove('koinonia-session');
+  try{localStorage.removeItem('koinonia-remembered');}catch{}
+  if(broadcast)broadcastLogout();
+  window.dispatchEvent(new CustomEvent('session-logout-local'));
+}
+sessionChannel?.addEventListener('message',e=>{
+  if(e.data?.type==='logout')clearLocalSession({broadcast:false});
+});
+if(typeof window!=='undefined')window.addEventListener('storage',e=>{
+  if(e.key==='koinonia-session-ended')clearLocalSession({broadcast:false});
+});
 export function renewSession(subject){
   if(renewal)return renewal;
-  const started=epoch;
+  const started=epoch,startedMarker=localSessionMarker();
   const task=request('/auth/refresh',{method:'POST',body:{subject},background:true}).then(result=>{
-    if(epoch!==started)throw Error('La sesión cambió.');
+    if(epoch!==started||localSessionMarker()!==startedMarker)throw Error('La sesión cambió.');
+    try{const remembered=localStorage.getItem('koinonia-remembered');if(remembered&&remembered!==subject)throw Error('La cuenta cambió.');}catch(e){if(e.message==='La cuenta cambió.')throw e;}
     storage.set('koinonia-session',result.token);
     window.dispatchEvent(new CustomEvent('session-renewed',{detail:result.token}));
     return result;

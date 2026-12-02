@@ -309,6 +309,7 @@ module.exports = {
   visible,
   discoverable,
   publicChurch,
+  cardProjection,
   managed,
   filters,
   search,

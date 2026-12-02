@@ -62,7 +62,7 @@ function Pages({ page, total, onPage }) {
     )
   );
 }
-export default function Experiences({ id, inline = false, onAvailability }) {
+export default function Experiences({ id, inline = false, onAvailability, initialChurch }) {
   const { user, token } = useContext(SessionContext),
     key = 'experience-draft-' + user?.id + '-' + id;
   const [draft, setDraft] = useState(
@@ -100,7 +100,7 @@ export default function Experiences({ id, inline = false, onAvailability }) {
     setLoading(true);
     setError('');
     Promise.all([
-      api('/churches/' + id),
+      initialChurch?Promise.resolve({data:initialChurch}):api('/churches/' + id),
       api(
         '/churches/' + id + '/experiences?page=' + page + (category ? '&category=' + category : ''),
       ),
@@ -128,6 +128,7 @@ export default function Experiences({ id, inline = false, onAvailability }) {
     };
   }, [
     id,
+    initialChurch,
     token,
     user?.id,
     user?.membershipChurch,

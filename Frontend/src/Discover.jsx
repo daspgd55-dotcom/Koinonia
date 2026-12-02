@@ -103,7 +103,7 @@ export default function Discover({ route, user, token }) {
           method: 'POST',
           body: { mode: 'traditional', limit: 20 },
         }).then((r) => [r, null])
-      : api('/churches/search?limit=20').then((r) => [
+      : api('/churches/search?limit=20&view=card').then((r) => [
           {
             data: r.data.map((c) => ({ church: c, churchId: c._id, criteria: {} })),
             meta: { guest: true },

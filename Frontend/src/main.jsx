@@ -21,7 +21,7 @@ import Navigation from './Navigation';
 import { SessionContext } from './Membership';
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { api, storage, renewSession, stopRenewal } from './api';
+import { api, storage, renewSession, stopRenewal, clearLocalSession, localSessionMarker } from './api';
 import {
   fields,
   steps,
@@ -59,7 +59,7 @@ const draftKey = (id) => 'koinonia-draft-' + id;
 function Brand() {
   return (
     <a className="brand" href="#/" aria-label="Koinonía, inicio">
-      <img src="/logo.png" alt="" />
+      <img src="/logo.webp" alt="" width="45" height="45" decoding="async" />
       <span>
         Koinonía<small>COMUNIDADES CRISTIANAS</small>
       </span>
@@ -84,6 +84,8 @@ function App() {
     [conflict, setConflict] = useState(false),
     [section, setSection] = useState(0);
   const titleRef = useRef(null);
+  const logoutPending = useRef(false);
+  const sessionGeneration = useRef(0);
   const [locationPending, setLocationPending] = useState(false);
   useEffect(() => {
     const handle = () => {
@@ -120,9 +122,13 @@ function App() {
   async function restore() {
     setLoading(true);
     setError('');
+    const requestedToken=token,logoutMarker=localSessionMarker(),generation=sessionGeneration.current;
     try {
-      adopt((await api('/users/me', { token })).data);
+      const profile=(await api('/users/me', { token: requestedToken })).data;
+      if(!requestedToken||storage.get('koinonia-session')!==requestedToken||localSessionMarker()!==logoutMarker||sessionGeneration.current!==generation)return;
+      adopt(profile);
     } catch (e) {
+      if(!requestedToken||storage.get('koinonia-session')!==requestedToken||localSessionMarker()!==logoutMarker||sessionGeneration.current!==generation)return;
       if (
         (e.status === 401 || e.code === 'EMAIL_VERIFICATION_REQUIRED') &&
         ['/verificar-correo', '/aceptar-invitacion', '/restablecer', '/invitacion-equipo'].some(
@@ -147,12 +153,15 @@ function App() {
   }
   useEffect(() => {
     const update=e=>setToken(e.detail);
+    const ended=()=>{sessionGeneration.current++;logoutPending.current=true;setToken('');setUser(null);setDraft(null);setMessage('');setLoading(false);};
     window.addEventListener('session-renewed',update);
+    window.addEventListener('session-logout-local',ended);
     if(token)restore();
     else if(remembered())renewSession(remembered()).then(r=>adopt(r.data)).catch(e=>{if(e.status===401)remember(null);else setError(e.message);}).finally(()=>setLoading(false));
-    return ()=>window.removeEventListener('session-renewed',update);
+    return ()=>{window.removeEventListener('session-renewed',update);window.removeEventListener('session-logout-local',ended);};
   }, []);
   function expire(destination = '/login') {
+    sessionGeneration.current++;
     storage.remove('koinonia-session');
     setToken('');
     setUser(null);
@@ -161,6 +170,8 @@ function App() {
     go(typeof destination === 'string' ? destination : '/login');
   }
   function session(result, created = false) {
+    sessionGeneration.current++;
+    logoutPending.current=false;
     stopRenewal();remember(result.remember?result.data.id:null);
     storage.set('koinonia-session', result.token);
     setToken(result.token);
@@ -201,17 +212,17 @@ function App() {
     );
   }
   async function logout() {
-    if (draft?.dirty.length && !(await save('stay'))) return;
-    stopRenewal();
-    try{await api('/auth/logout',{method:'POST',body:{}});}catch(e){setError('No se pudo cerrar la sesión. Intenta nuevamente.');return;}
-    stopRenewal();remember(null);
+    logoutPending.current=true;
+    sessionGeneration.current++;
+    if(draft?.dirty.length)void save('stay');
+    clearLocalSession();
     if (user) storage.remove(draftKey(user.id));
-    storage.remove('koinonia-session');
     setToken('');
     setUser(null);
     setDraft(null);
     setMessage('');
     go('/');
+    try{await api('/auth/logout',{method:'POST',body:{}});}catch{if(logoutPending.current)setMessage('Sesión cerrada en este dispositivo. No se pudo confirmar la revocación en el servidor.');}
   }
   function change(key, { value, state, mode }) {
     setError('');
@@ -240,6 +251,7 @@ function App() {
     }));
   }
   async function save(action = 'next') {
+    const generation=sessionGeneration.current;
     if (locationPending) return false;
     setError('');
     setMessage('');
@@ -265,6 +277,7 @@ function App() {
         method: 'PATCH',
         body: patchFromDraft(prepared, onboarding),
       });
+      if(logoutPending.current||sessionGeneration.current!==generation)return true;
       setUser(result.data);
       setDraft({ ...fromUser(result.data), step: nextStep });
       setConflict(false);
@@ -279,6 +292,7 @@ function App() {
       if (prepared.addressNotice) setMessage(prepared.addressNotice);
       return true;
     } catch (e) {
+      if(logoutPending.current||sessionGeneration.current!==generation)return false;
       if (e.status === 401) expire();
       else {
         setError(e.message);
@@ -286,7 +300,7 @@ function App() {
       }
       return false;
     } finally {
-      setBusy(false);
+      if(!logoutPending.current)setBusy(false);
     }
   }
   async function reconcile() {

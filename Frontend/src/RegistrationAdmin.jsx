@@ -579,6 +579,20 @@ export default function RegistrationAdmin({ token, user }) {
                           representantes. Versión {target.version}.
                         </p>
                       )}
+                      {selectedTarget && target && !row.noContact && ['received', 'pending_email', 'pending_review', 'contacted'].includes(row.status) && (
+                        <div className="registration-help">
+                          <p><strong>Dirección de la inscripción</strong> · {row.church.address}, {row.church.commune}</p>
+                          <p><strong>Dirección de la ficha</strong> · {target.address}, {target.commune}</p>
+                          <p>Si corresponden a la misma iglesia, puedes asociarlas aunque la dirección esté escrita de otra forma. Para modificar la dirección de la ficha, selecciónala más adelante en Aprobación y confirma las coordenadas.</p>
+                          <button type="button" className="secondary" disabled={action.busy}
+                            onClick={() => action.run(() => mutate('', {
+                              churchId: target._id,
+                              status: row.status === 'contacted' ? 'contacted' : 'pending_review',
+                              reason: 'Asociación manual tras comparar la inscripción con la ficha existente.',
+                              publicMessage: row.publicMessage || '',
+                            }))}>Asociar a esta iglesia</button>
+                        </div>
+                      )}
                       {target?.team?.length > 0 && (
                         <ul>
                           {target.team.map((p) => (

@@ -13,6 +13,7 @@ export default function Auth({
   registrationReturn = '',
   teamReturn = '',
 }) {
+  const [showPassword, setShowPassword] = useState(false);
   const [remember,setRemember]=useState(false);
   const [challenge, setChallenge] = useState(null);
   const [busy, setBusy] = useState(false),
@@ -153,17 +154,19 @@ export default function Auth({
                 />
               </label>
             )}
-            <label>
-              Contraseña
-              <input
-                name="password"
-                type="password"
-                autoComplete={register ? 'new-password' : 'current-password'}
-                required
-                minLength={register ? 8 : 1}
-                maxLength={72}
-              />
-            </label>
+            <label htmlFor="auth-password">Contraseña</label>
+            <div className="auth-password-control">
+              <input id="auth-password" name="password" type={showPassword ? 'text' : 'password'}
+                autoComplete={register ? 'new-password' : 'current-password'} required
+                minLength={register ? 8 : 1} maxLength={72} />
+              <button type="button" aria-label={showPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'}
+                onClick={() => setShowPassword(!showPassword)}>
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>
+                  {showPassword && <path d="M3 3l18 18"/>}
+                </svg>
+              </button>
+            </div>
             {register && <small>Usa al menos 8 caracteres.</small>}
             {!register&&<label className="auth-remember"><input type="checkbox" checked={remember} onChange={e=>setRemember(e.target.checked)}/><span>Mantener mi sesión en este dispositivo</span></label>}
             <button className="primary full" type="submit">

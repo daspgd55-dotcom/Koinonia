@@ -1,3 +1,4 @@
+import LocationInput from './LocationInput';
 import BibleVerse from './BibleVerse';
 import { imageProps } from './imageDelivery';
 import Loading from './Loading';
@@ -10,7 +11,6 @@ import React, { useContext, useEffect, useRef, useState } from 'react';
 import usePublic from './usePublic';
 import Photos, { imagePosition } from './Photos';
 import { frames, frameStyle } from './mediaFrames';
-import { catalog } from './catalog';
 import { categories, modalities, participations } from './eventForm';
 import './PublicEvents.css';
 import './EventRefinement.css';
@@ -367,15 +367,10 @@ export default function PublicEvents({ route }) {
       >
         <div className="event-search-primary">
           {field('q', 'Nombre del evento', 'search', { placeholder: '¿Qué evento buscas?' })}
-          {field('commune', 'Comuna', 'text', {
-            placeholder: 'Cualquier comuna',
-            list: 'event-communes',
-          })}
-          <datalist id="event-communes">
-            {catalog.communes.map((c) => (
-              <option key={c} value={c} />
-            ))}
-          </datalist>
+          <label>Comuna
+            <LocationInput aria-label="Comuna" maxLength={200} placeholder="Cualquier comuna"
+              value={draft.commune} onValue={value => setDraft({...draft, commune:value})} />
+          </label>
           <button className="primary" type="submit">
             Buscar eventos <Icon type="arrow" />
           </button>

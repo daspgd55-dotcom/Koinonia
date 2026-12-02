@@ -1,3 +1,4 @@
+import LocationInput from './LocationInput';
 import React, { useState } from 'react';
 export default function Field({ spec, value, onChange, emptyLabel = 'Sin información' }) {
   const [path, label, type = 'text', options] = spec,
@@ -61,7 +62,10 @@ export default function Field({ spec, value, onChange, emptyLabel = 'Sin informa
     <label className="manage-field">
       {label}
       {type === 'required' ? ' *' : ''}
-      {type === 'long' ? (
+      {['commune','location.commune'].includes(path) ? (
+        <LocationInput name={path} aria-label={label} required={type === 'required'} maxLength={200}
+          value={value || ''} onValue={onChange} />
+      ) : type === 'long' ? (
         <textarea
           name={path}
           aria-label={label}

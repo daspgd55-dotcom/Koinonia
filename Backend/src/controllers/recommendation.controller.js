@@ -1,6 +1,6 @@
 const Interaction = require('../models/interaction.model'),
   Church = require('../models/church.model');
-const { discoverable, exact, publicChurch } = require('../services/church.service');
+const { discoverable, exact, publicChurch, cardProjection } = require('../services/church.service');
 const { rank, enrich, rankingProjection } = require('../services/recommendation.service');
 const { validateCriteria, plain } = require('../services/profile.service');
 const v = require('../validation/schemas');
@@ -107,7 +107,7 @@ exports.recommend = async (req, res) => {
   if (ranked.length) {
     const documents = await Church.find({
         $and: [filter, { _id: { $in: ranked.map((r) => r.churchId) } }],
-      }).lean(),
+      }).select(cardProjection).lean(),
       byId = new Map(documents.map((c) => [String(c._id), c]));
     ranked = ranked.filter((row) => {
       const doc = byId.get(row.churchId);

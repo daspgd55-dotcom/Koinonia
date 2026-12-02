@@ -595,7 +595,7 @@ export default function ChurchPresentation({ c }) {
         aria-labelledby={tabsId + '-experiences'}
         hidden={tab !== 'experiences'}
       >
-        {c._id && <Experiences id={c._id} inline onAvailability={setShowExperiences} />}{' '}
+        {c._id && <Experiences id={c._id} initialChurch={c} inline onAvailability={setShowExperiences} />}{' '}
         {!showExperiences && (
           <p className="notice">Todavía no hay experiencias publicadas en esta iglesia.</p>
         )}

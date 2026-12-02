@@ -1,3 +1,4 @@
+import LocationInput from './LocationInput';
 import ResourceVideo from './ResourceVideo';
 import CommunityContact from './CommunityContact';
 import { linkedSections, sectionOf } from './mediaPlacement';
@@ -688,13 +689,13 @@ export default function LinkedCommunities({ token, church, onBack, onEvents, ini
                     ].map(([k, label]) => (
                       <label key={k}>
                         {label}
-                        <input
+                        <LocationInput field={k} aria-label={label}
                           maxLength={200}
                           value={draft.location.custom[k] || ''}
-                          onChange={(e) =>
+                          onValue={value =>
                             change('location', {
                               mode: 'custom',
-                              custom: { ...draft.location.custom, [k]: e.target.value },
+                              custom: { ...draft.location.custom, [k]: value },
                             })
                           }
                         />

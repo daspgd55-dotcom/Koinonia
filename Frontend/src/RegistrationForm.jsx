@@ -1,3 +1,4 @@
+import LocationInput from './LocationInput';
 import React, { useState, useEffect, useRef } from 'react';
 import { api } from './api';
 import { functions } from './registrationShared';
@@ -45,7 +46,7 @@ export default function RegistrationForm({ action, onCreated }) {
           {label}
           {!required && <small>Opcional</small>}
         </span>
-        <input
+        <LocationInput field={key} aria-label={label}
           type={type}
           value={data[group][key]}
           required={required}
@@ -60,7 +61,7 @@ export default function RegistrationForm({ action, onCreated }) {
                   : 'organization-title'
               : 'off'
           }
-          onChange={(e) => set(group, key, e.target.value)}
+          onValue={value => set(group, key, value)}
         />
       </label>
     );

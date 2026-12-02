@@ -185,6 +185,32 @@ test('Asignar usuario existente, impedir elevación, concurrencia y revocación 
   assert.ok((await Church.findById(c.id)).teamAudit.length >= 3);
 });
 
+test('Cambios de rol, desactivación y reactivación revocan JWT anteriores', async () => {
+  const account = users.normal,
+    mint = (version) => jwt.sign({ sv: version }, secret, { subject: account.id, issuer: 'koinonia', audience: 'koinonia-api', expiresIn: '1h' });
+  await request(app).patch('/api/users/' + account.id + '/role').set(auth('admin')).send({ role: 'representative' }).expect(200);
+  let current = await User.findById(account.id).select('+sessionVersion');
+  assert.equal(current.sessionVersion, 1, 'ascenso incrementa la versión');
+  await request(app).get('/api/users/me').set('Authorization', 'Bearer ' + tokens.normal).expect(401);
+  let currentToken = mint(1);
+  await request(app).get('/api/users/me').set('Authorization', 'Bearer ' + currentToken).expect(200);
+  const setActivity = (active) => request(app).patch('/api/users/manage/' + account.id).set(auth('admin')).send({
+    name: current.name, position: current.position || '', role: current.role, active, expectedUpdatedAt: current.updatedAt.toISOString(),
+  });
+  await setActivity(false).expect(200);
+  current = await User.findById(account.id).select('+sessionVersion');
+  assert.equal(current.sessionVersion, 2, 'baja de actividad incrementa la versión');
+  await request(app).get('/api/users/me').set('Authorization', 'Bearer ' + currentToken).expect(401);
+  await setActivity(true).expect(200);
+  current = await User.findById(account.id).select('+sessionVersion');
+  assert.equal(current.sessionVersion, 3, 'reactivación no revive tokens anteriores');
+  await request(app).get('/api/users/me').set('Authorization', 'Bearer ' + currentToken).expect(401);
+  await request(app).get('/api/users/me').set('Authorization', 'Bearer ' + mint(3)).expect(200);
+  await request(app).patch('/api/users/' + account.id + '/role').set(auth('admin')).send({ role: 'user' }).expect(200);
+  current = await User.findById(account.id).select('+sessionVersion');
+  assert.equal(current.sessionVersion, 4, 'baja de rol incrementa la versión');
+});
+
 test('Eventos, avisos y metadatos públicos respetan el subrol vigente', async () => {
   const e = (
     await request(app)

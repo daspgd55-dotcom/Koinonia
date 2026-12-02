@@ -15,6 +15,7 @@
     "import:churches": "node scripts/import-churches.js",
     "merge:churches": "node scripts/merge-churches.js",
     "dataset:schema": "node scripts/export-import-schema.js",
+    "audit:subroles": "node scripts/simulate-subrole-transition.cjs",
     "test:ui": "node test/ui-smoke.js"
   },
   "keywords": [],

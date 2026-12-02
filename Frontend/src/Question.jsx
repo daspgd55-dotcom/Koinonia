@@ -1,3 +1,4 @@
+import LocationInput from './LocationInput';
 import LocationChoice from './LocationChoice';
 import React, { useEffect, useRef, useState } from 'react';
 import { fields, hasValue, effectiveLocation, denominationOptions } from './profile';
@@ -84,22 +85,8 @@ export default function Question({
       <legend>{f.label}</legend>
       {f.text ? (
         <>
-          <input
-            aria-label={f.label}
-            maxLength={200}
-            placeholder={f.placeholder}
-            autoComplete="off"
-            list={fieldKey === 'commune' ? 'communes' : undefined}
-            value={value || ''}
-            onChange={(e) => choose(e.target.value)}
-          />
-          {fieldKey === 'commune' && (
-            <datalist id="communes">
-              {f.options.map((o) => (
-                <option key={o} value={o} />
-              ))}
-            </datalist>
-          )}
+          <LocationInput field={fieldKey} aria-label={f.label} maxLength={200}
+            placeholder={f.placeholder} autoComplete="off" value={value || ''} onValue={choose} />
           {fieldKey === 'address' && (
             <div className="help">
               <p>

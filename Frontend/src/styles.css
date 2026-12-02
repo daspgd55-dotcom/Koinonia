@@ -5243,7 +5243,7 @@ textarea:focus-visible {
   margin: 0;
 }
 
-.experiences-inline .experience-by .user-avatar { width: 42px; height: 42px; }
+.experience-by .user-avatar { width: 48px; height: 48px; flex-shrink: 0; }
 .experiences-inline .experience-author-name { font-size: 1rem; font-weight: 600; overflow-wrap: anywhere; }
 
 .visit-info-stack{display:grid;gap:12px;align-content:start;min-width:0}
@@ -5261,3 +5261,12 @@ textarea:focus-visible {
 .church-card-preview{max-width:30rem;margin:1rem auto}.church-card-description{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.church-card-preview .secondary.full{text-align:center}
 
 .church-card-description,.discovery-description{white-space:pre-wrap;overflow-wrap:anywhere}
+
+.auth-password-control { position: relative; }
+.auth-password-control input { width: 100%; padding-right: 3.25rem; }
+.auth-password-control button { position: absolute; inset: 0 0 0 auto; width: 3rem; display: grid; place-items: center; color: var(--teal, #116665); background: transparent; border: 0; cursor: pointer; }
+.commune-picker { display: grid; min-width: 0; width: 100%; }
+.commune-picker input { width: 100%; }
+.commune-options { display: grid; max-height: 12rem; overflow-y: auto; overscroll-behavior: contain; border: 1px solid #b5c8c2; border-radius: 8px; background: white; text-align: left; }
+.commune-options [role="option"] { padding: .6rem .85rem; cursor: pointer; font-weight: 400; }
+.commune-options [role="option"]:hover, .commune-options [aria-selected="true"] { background: #e4efeb; color: #104e49; }

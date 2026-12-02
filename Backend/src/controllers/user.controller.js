@@ -37,10 +37,15 @@ exports.role = async (req, res) => {
   );
   if (id === req.user.id)
     throw new HttpError(409, 'SELF_ROLE_CHANGE', 'No puedes cambiar tu propio rol');
-  const user = await User.findById(id);
-  if (!user) throw new HttpError(404, 'NOT_FOUND', 'Usuario no encontrado');
-  user.role = role;
-  await user.save();
+  const current = await User.findById(id).select('role');
+  if (!current) throw new HttpError(404, 'NOT_FOUND', 'Usuario no encontrado');
+  if (current.role === role) return res.json({ data: { id: current.id, role } });
+  const user = await User.findOneAndUpdate(
+    { _id: id, role: current.role },
+    { $set: { role }, $inc: { sessionVersion: 1 } },
+    { returnDocument: 'after', runValidators: true },
+  ).select('_id role');
+  if (!user) throw new HttpError(409, 'STALE_USER', 'La cuenta cambió. Recarga e inténtalo otra vez.');
   res.json({ data: { id: user.id, role: user.role } });
 };
 
@@ -57,7 +62,7 @@ exports.promoteRepresentative = async (req, res) => {
   v.parse(v.z.strictObject({}), req.body || {});
   const data = await User.findOneAndUpdate(
     { _id: id, role: 'user', active: true },
-    { $set: { role: 'representative' } },
+    { $set: { role: 'representative' }, $inc: { sessionVersion: 1 } },
     { returnDocument: 'after' },
   )
     .select('_id name email role active')
@@ -124,9 +129,15 @@ exports.updateManaged = async (req, res) => {
       'No puedes cambiar tu propio rol ni desactivar tu cuenta.',
     );
   const { expectedUpdatedAt, ...changes } = data;
+  const filter = { _id: id, updatedAt: new Date(expectedUpdatedAt) };
+  const current = await User.findOne(filter).select('role active').lean();
+  if (!current)
+    throw new HttpError(409, 'STALE_USER', 'La cuenta cambió o ya no está disponible. Recarga la lista antes de editar.');
+  const update = { $set: changes };
+  if (current.role !== changes.role || current.active !== changes.active) update.$inc = { sessionVersion: 1 };
   const updated = await User.findOneAndUpdate(
-    { _id: id, updatedAt: new Date(expectedUpdatedAt) },
-    { $set: changes },
+    filter,
+    update,
     { returnDocument: 'after', runValidators: true },
   )
     .select(adminProjection)

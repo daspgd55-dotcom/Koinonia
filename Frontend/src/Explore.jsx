@@ -1,10 +1,9 @@
+import LocationInput from './LocationInput';
 import Card from './ChurchSearchCard';
 import './DiscoveryLayout.css';
 import Loading from './Loading';
 import ChurchDetail from './ChurchDetail';
-import React, { useEffect, useRef, useState } from 'react';
-import L from 'leaflet';
-import 'leaflet/dist/leaflet.css';
+import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { api } from './api';
 import { catalog, denominationOptions } from './catalog';
 
@@ -54,68 +53,13 @@ const coords = (c) => {
   return p?.length === 2 && p.every(Number.isFinite) ? [p[1], p[0]] : null;
 };
 const name = (c) => c.identification?.name || 'Comunidad';
+const MapView=lazy(()=>import('./ExploreMap'));
 function Alert({ children }) {
   return children ? (
     <div className="notice error" role="alert">
       {children}
     </div>
   ) : null;
-}
-function MapView({ churches }) {
-  const node = useRef(null),
-    [error, setError] = useState(false);
-  useEffect(() => {
-    const map = L.map(node.current, {
-        scrollWheelZoom: false,
-        zoomAnimation: false,
-        fadeAnimation: false,
-        markerZoomAnimation: false,
-      }).setView([-33.45, -70.65], 11),
-      points = [];
-    L.tileLayer(
-      import.meta.env.VITE_MAP_TILES || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-      {
-        maxZoom: 19,
-        attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-      },
-    )
-      .on('tileerror', () => setError(true))
-      .addTo(map);
-    churches.forEach((c) => {
-      const p = coords(c);
-      if (!p) return;
-      points.push(p);
-      const link = document.createElement('a');
-      link.href = '#/iglesia/' + c._id;
-      link.textContent = name(c);
-      L.marker(p, {
-        icon: L.divIcon({
-          className: 'church-pin',
-          html: '✝',
-          iconSize: [32, 38],
-          iconAnchor: [16, 38],
-        }),
-      })
-        .addTo(map)
-        .bindPopup(link);
-    });
-    if (points.length) map.fitBounds(points, { padding: [35, 35], maxZoom: 14, animate: false });
-    return () => map.remove();
-  }, [churches]);
-  return (
-    <>
-      <div className="church-map" ref={node} aria-label="Mapa de las comunidades de esta página" />
-      {error && (
-        <Alert>
-          El fondo del mapa no está disponible. Puedes consultar las comunidades en la lista.
-        </Alert>
-      )}
-      <p className="map-note">
-        Mapa de esta página: {churches.filter(coords).length} de {churches.length} comunidades con
-        coordenadas. Cartografía externa de OpenStreetMap.
-      </p>
-    </>
-  );
 }
 function Select({ label, value, options, onChange }) {
   return (
@@ -154,7 +98,8 @@ export default function Explore({ route, user }) {
   }
   const [filtersOpen, setFiltersOpen] = useState(false);
   const searchScroll = useRef(0),
-    seenSearch = useRef(false);
+    seenSearch = useRef(false),
+    previousUser = useRef(user?.id);
   const request = useRef(0),
     gps = useRef(0),
     active = route === '/explorar',
@@ -189,9 +134,12 @@ export default function Explore({ route, user }) {
     [],
   );
   useEffect(() => {
+    if(previousUser.current===user?.id)return;
+    previousUser.current=user?.id;
     reset();
   }, [user?.id]);
   useEffect(() => {
+    if(!active||id){setBusy(false);return;}
     const controller = new AbortController(),
       sequence = ++request.current;
     setBusy(true);
@@ -222,7 +170,7 @@ export default function Explore({ route, user }) {
       request.current++;
       controller.abort();
     };
-  }, [query, page, retry]);
+  }, [active, id, query, page, retry]);
   function change(k, v) {
     setForm((f) => ({ ...f, [k]: v, ...(k === 'branch' ? { denomination: '' } : {}) }));
   }
@@ -401,19 +349,9 @@ export default function Explore({ route, user }) {
                 </div>
                 <label>
                   Comuna
-                  <input
-                    list="search-communes"
-                    maxLength={200}
-                    placeholder="Cualquier comuna"
-                    value={form.commune}
-                    onChange={(e) => change('commune', e.target.value)}
-                  />
+                  <LocationInput aria-label="Comuna" maxLength={200} placeholder="Cualquier comuna"
+                    value={form.commune} onValue={value => change('commune', value)} />
                 </label>
-                <datalist id="search-communes">
-                  {catalog.communes.map((c) => (
-                    <option key={c}>{c}</option>
-                  ))}
-                </datalist>
                 <button
                   type="button"
                   className="secondary full"
@@ -660,7 +598,7 @@ export default function Explore({ route, user }) {
               </div>
             ) : (
               <>
-                {view === 'map' && <MapView churches={result.data} />}
+                {view === 'map' && <Suspense fallback={<p role="status">Cargando mapa…</p>}><MapView churches={result.data} /></Suspense>}
                 <div className={'church-grid ' + (view === 'map' ? 'map-list' : '')}>
                   {result.data.map((c) => (
                     <Card key={c._id} church={c} />

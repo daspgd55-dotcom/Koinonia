@@ -169,6 +169,20 @@ function publicView(row) {
     createdAt: row.createdAt,
   };
 }
+// Keep street numbers and unit identifiers. Only discard recognized locality suffixes.
+function streetAddress(value, location = {}) {
+  const parts = String(value || '').split(',').map(part => part.trim()).filter(Boolean);
+  const locality = new Set([location.commune, location.city, 'Chile', 'Región Metropolitana',
+    'Región Metropolitana de Santiago', 'Metropolitana'].filter(Boolean).map(norm));
+  while (parts.length > 1) {
+    const suffix = parts.at(-1).replace(/\b\d{7}\b/g, '').trim();
+    if (suffix && !locality.has(norm(suffix))) break;
+    parts.pop();
+  }
+  return parts.join(' ').replace(/(\d)\s+\d{7}$/, '$1')
+    .replace(/^av(?:da|enida)?\.?\s+/i, 'Avenida ')
+    .replace(/\s+(?:n[°º]|nro\.?)\s*(?=\d)/gi, ' ').trim();
+}
 async function candidates(row, q) {
   const clauses = q
     ? [
@@ -190,6 +204,12 @@ async function candidates(row, q) {
             ),
           ),
       ];
+  // A full pasted address may include the postcode or commune on only one side.
+  const street = streetAddress(q || row.church.address, row.church);
+  if (/\d/.test(street)) {
+    const words = street.split(/\s+/).map(word => word === 'Avenida' ? 'av(?:enida|da)?\\.?' : escape(word));
+    clauses.push({ 'location.address': new RegExp(words.join('\\s+') + '(?![a-z0-9])', 'i') });
+  }
   const found = await Church.find({ $or: clauses })
     .select(
       'identification location.address location.commune location.city contact active metadata mergedInto representatives representativeRoles importInfo.batchId verification.source updatedAt',
@@ -202,7 +222,7 @@ async function candidates(row, q) {
       const signals = [],
         differences = [];
       if (norm(c.identification.name) === norm(row.church.name)) signals.push('Nombre coincidente');
-      if (norm(c.location?.address) === norm(row.church.address))
+      if (c.location?.address && norm(streetAddress(c.location.address, c.location)) === norm(streetAddress(row.church.address, row.church)))
         signals.push('Dirección coincidente');
       else if (c.location?.address)
         differences.push('Dirección diferente: revisar traslado o sede');

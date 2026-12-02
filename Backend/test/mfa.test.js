@@ -31,7 +31,7 @@ async function account(role = 'admin') {
   return {
     user,
     email,
-    token: (await post('/auth/login', { email, password: pass }).expect(200)).body.token,
+    token: (await post('/auth/login', { identifier: email, password: pass }).expect(200)).body.token,
   };
 }
 async function enroll(a) {
@@ -45,7 +45,7 @@ async function enroll(a) {
   return { ...a, ...setup, codes: result.recoveryCodes };
 }
 async function challenge(a) {
-  return (await post('/auth/login', { email: a.email, password: pass }).expect(200)).body;
+  return (await post('/auth/login', { identifier: a.email, password: pass }).expect(200)).body;
 }
 before(async () => {
   mongo = await MongoMemoryServer.create({
@@ -163,6 +163,18 @@ test('Administración de MFA exige contraseña y prueba; regeneración y baja re
     .expect(401);
   assert.ok((await challenge(a)).token);
 });
+
+test('Un cambio de rol invalida JWT y renovaciones de dos dispositivos', async () => {
+  const target=await account('user'),admin=await account('admin');
+  const device=async()=>{
+    const result=await request(app).post('/api/auth/login').set('X-Session-Request','1').send({identifier:target.email,password:pass,remember:true}).expect(200);
+    return result.headers['set-cookie'][0].split(';')[0];
+  };
+  const cookies=await Promise.all([device(),device()]);
+  await request(app).patch('/api/users/'+target.user.id+'/role').set('Authorization','Bearer '+admin.token).send({role:'representative'}).expect(200);
+  await request(app).get('/api/users/me').set('Authorization','Bearer '+target.token).expect(401);
+  for(const cookie of cookies)await request(app).post('/api/auth/refresh').set('X-Session-Request','1').set('Cookie',cookie).send({subject:target.user.id}).expect(401);
+});
 test('Recuperar contraseña conserva MFA e invalida desafíos previos', async () => {
   const a = await enroll(await account()),
     c = await challenge(a);
@@ -178,7 +190,7 @@ test('Recuperar contraseña conserva MFA e invalida desafíos previos', async ()
   const newPassword = 'Replacement-test-456';
   await post('/auth/reset-password', { token, newPassword }).expect(200);
   await post('/auth/mfa/login', { challenge: c.challenge, code: a.codes[0] }).expect(401);
-  const next = (await post('/auth/login', { email: a.email, password: newPassword }).expect(200))
+  const next = (await post('/auth/login', { identifier: a.email, password: newPassword }).expect(200))
     .body;
   assert.equal(next.mfaRequired, true);
   await post('/auth/mfa/login', { challenge: next.challenge, code: a.codes[0] }).expect(200);
@@ -194,7 +206,7 @@ test('Cuotas de desafío limitan intentos y la obligación global permite solo i
   const result = (
     await request(strict)
       .post('/api/auth/login')
-      .send({ email: plain.email, password: pass })
+      .send({ identifier: plain.email, password: pass })
       .expect(200)
   ).body;
   assert.equal(result.mfaEnrollmentRequired, true);

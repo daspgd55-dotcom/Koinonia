@@ -1,3 +1,4 @@
+import LocationInput from './LocationInput';
 import EventDateFields from './EventDateFields';
 import AudienceTags, { focusPending } from './AudienceTags';
 import Loading from './Loading';
@@ -614,12 +615,12 @@ export default function EventsAdmin({ token, church, onSelect }) {
                       ].map(([key, label]) => (
                         <label key={key}>
                           {label}
-                          <input
+                          <LocationInput field={key} aria-label={label}
                             id={'event-' + key}
                             maxLength={200}
                             value={draft.location?.[key] || ''}
-                            onChange={(e) => {
-                              const l = { ...draft.location, [key]: e.target.value };
+                            onValue={value => {
+                              const l = { ...draft.location, [key]: value };
                               delete l.coordinates;
                               change('location', l);
                             }}
