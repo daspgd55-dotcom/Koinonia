@@ -65,7 +65,7 @@ async function linkedRegistration(row, session) {
     status: { $in: ['pending_email', 'pending_review', 'contacted', 'approved'] },
     'identityReview.churchId': row.church, 'church.authorityContact.authorized': true,
     'church.authorityContact.email': row.recipient.email,
-  }).select('reference church.name church.address church.commune church.city').session(session).lean();
+  }).select('reference church.name church.address church.commune church.city status approval identityReview.targetVersion').session(session).lean();
 }
 async function inspectTarget(churchId, session = null) {
   const church = await Church.findById(churchId)

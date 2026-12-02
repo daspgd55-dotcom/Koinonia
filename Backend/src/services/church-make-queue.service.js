@@ -8,6 +8,57 @@ const { randomBytes } = require('node:crypto'),
   queue = require('./mail-queue.service'),
   { hash } = require('./account-security.service'),
   { HttpError } = require('../utils/errors');
+function canRefreshRegistrationTarget(row, registration, church, target) {
+  const reviewedVersion = registration?.identityReview?.targetVersion,
+    reviewedAt = row.targetReview?.reviewedAt?.getTime?.() || new Date(row.targetReview?.reviewedAt || 0).getTime(),
+    approvedAt = new Date(registration?.approval?.at || 0).getTime();
+  return !!(
+    row.registration &&
+    registration?.status === 'approved' &&
+    registration.approval?.mode === 'existing' &&
+    registration.approval?.churchId &&
+    String(registration.approval.churchId) === String(row.church) &&
+    row.targetReview?.state === 'confirmed' &&
+    Number.isInteger(reviewedVersion) &&
+    row.targetReview.churchVersion === reviewedVersion &&
+    church.metadata?.version === reviewedVersion + 1 &&
+    reviewedAt > 0 &&
+    approvedAt >= reviewedAt &&
+    target.state === 'available'
+  );
+}
+async function refreshRegistrationTarget(row, registration, target, session) {
+  row.targetReview = {
+    state: 'confirmed',
+    fingerprint: target.fingerprint,
+    churchVersion: target.churchVersion,
+    name: target.name,
+    active: target.active,
+    teamSize: target.teamSize,
+    reviewedBy: registration.approval.by,
+    reviewedAt: registration.approval.at,
+    reason: 'Destino sincronizado con la aprobación de la inscripción vinculada.',
+  };
+  row.version++;
+  row.updatedBy = registration.approval.by;
+  await row.save({ session });
+  await require('../models/church-outreach-event.model').create(
+    [
+      {
+        invitation: row._id,
+        actor: registration.approval.by,
+        actorType: 'admin',
+        action: 'target_reviewed',
+        from: 'confirmed',
+        to: 'confirmed',
+        reason: 'Destino sincronizado con la aprobación de la inscripción vinculada.',
+        invitationVersion: row.version,
+        churchVersion: target.churchVersion,
+      },
+    ],
+    { session },
+  );
+}
 async function eligible(row, session, lock = true) {
   if (
     !row ||
@@ -19,7 +70,8 @@ async function eligible(row, session, lock = true) {
     !['awaiting_response', 'needs_clarification'].includes(row.response.state)
   )
     return false;
-  if (row.registration && !(await base.linkedRegistration(row, session))) return false;
+  const registration = row.registration ? await base.linkedRegistration(row, session) : null;
+  if (row.registration && !registration) return false;
   const c = await Church.findById(row.church).session(session).lean();
   if (!c || c.mergedInto || (await mail.suppressed(row.church, row.recipient.email, session)))
     return false;
@@ -30,9 +82,16 @@ async function eligible(row, session, lock = true) {
           .findById(row.contactKey)
           .session(session);
   if (row.registration && target.state === 'available' && target.dataStatus === 'draft') {
-    const registration = await base.linkedRegistration(row, session);
-    return !!registration && !contact?.noContact && row.targetReview?.state === 'confirmed' &&
-      target.fingerprint === row.targetReview.fingerprint;
+    if (contact?.noContact || row.targetReview?.state !== 'confirmed') return false;
+    if (target.fingerprint === row.targetReview.fingerprint) return true;
+    const refreshable = canRefreshRegistrationTarget(row, registration, c, target);
+    if (refreshable && session) await refreshRegistrationTarget(row, registration, target, session);
+    return refreshable;
+  }
+  const refreshable = canRefreshRegistrationTarget(row, registration, c, target);
+  if (refreshable) {
+    if (session) await refreshRegistrationTarget(row, registration, target, session);
+    return true;
   }
   return base.readiness(row, target, contact).preparationReady;
 }
@@ -307,15 +366,27 @@ async function canPrepareMany(messages, session = null) {
     const row = rowById.get(String(m.invitation)),
       church = row && churchById.get(String(row.church)),
       contact = row && contactById.get(row.contactKey),
+      registration = row?.registration ? await base.linkedRegistration(row, session) : null,
+      target = church && !church.mergedInto ? base.targetFromChurch(church) : null,
       other = (conflictByInvitation.get(String(m.invitation)) || []).some(
         (x) =>
           String(x._id) !== String(m._id) &&
           (x.state === 'reserved' || x.state === 'uncertain' || x.resultAt >= m.createdAt),
+      );
+    const registrationRefreshable = !!(
+        row && church && target && registration && !contact?.noContact &&
+        canRefreshRegistrationTarget(row, registration, church, target)
+      ),
+      ordinarilyReady = !!(
+        row && church && target && !contact?.noContact && !blockedMap.get(String(row.church) + '|' + row.recipient.email) &&
+        (row.registration && church.metadata?.dataStatus === 'draft'
+          ? row.targetReview?.state === 'confirmed' && row.targetReview?.fingerprint === target.fingerprint
+          : base.readiness(row, target, contact).preparationReady)
       ),
       ok =
         !!row &&
         row.initialChannel === 'make' &&
-        (!row.registration || await base.linkedRegistration(row, session)) &&
+        (!row.registration || !!registration) &&
         row.lifecycle === 'ready' &&
         row.expiresAt > now &&
         !row.trashedAt &&
@@ -325,9 +396,7 @@ async function canPrepareMany(messages, session = null) {
         !church.mergedInto &&
         !contact?.noContact &&
         !blockedMap.get(String(row.church) + '|' + row.recipient.email) &&
-        (row.registration && church.metadata?.dataStatus === 'draft'
-          ? row.targetReview?.state === 'confirmed' && row.targetReview?.fingerprint === base.targetFromChurch(church).fingerprint && !contact?.noContact
-          : base.readiness(row, base.targetFromChurch(church), contact).preparationReady) &&
+        (ordinarilyReady || registrationRefreshable) &&
         !other;
     result.set(String(m._id), ok);
   }

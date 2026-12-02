@@ -656,6 +656,56 @@ exports.approve = async (req, res) => {
     c.metadata.version++;
     c.updatedBy = req.user._id;
     await c.save({ session });
+    if (row.outreachInvitation) {
+      const OutreachInvitation = require('../models/church-outreach-invitation.model'),
+        outreach = await OutreachInvitation.findOne({
+          _id: row.outreachInvitation,
+          registration: row._id,
+          church: c._id,
+          initialChannel: 'make',
+          lifecycle: 'ready',
+          expiresAt: { $gt: new Date() },
+          trashedAt: null,
+        }).session(session);
+      if (outreach && !outreach.noContact?.requested) {
+        const target = await require('../services/church-outreach.service').inspectTarget(
+          c._id,
+          session,
+        );
+        if (target.state === 'available') {
+          outreach.targetReview = {
+            state: 'confirmed',
+            fingerprint: target.fingerprint,
+            churchVersion: target.churchVersion,
+            name: target.name,
+            active: target.active,
+            teamSize: target.teamSize,
+            reviewedBy: req.user._id,
+            reviewedAt: new Date(),
+            reason: 'Destino actualizado como parte de la aprobación de la inscripción.',
+          };
+          outreach.version++;
+          outreach.updatedBy = req.user._id;
+          await outreach.save({ session });
+          await require('../models/church-outreach-event.model').create(
+            [
+              {
+                invitation: outreach._id,
+                actor: req.user._id,
+                actorType: 'admin',
+                action: 'target_reviewed',
+                from: 'confirmed',
+                to: 'confirmed',
+                reason: 'Destino sincronizado al aprobar la inscripción vinculada.',
+                invitationVersion: outreach.version,
+                churchVersion: target.churchVersion,
+              },
+            ],
+            { session },
+          );
+        }
+      }
+    }
     await Church.updateOne(
       { _id: c._id },
       {
